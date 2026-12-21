@@ -53,6 +53,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | Pending | Test computability of the D2-04 family and one-observation access. Preserve distinctions between represented input models and the full brief. | pending D3 |
 | [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | Pending | Audit D2-04 and independently reproduce its rational inequalities. | independent of D2 |
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | Pending | Check D1-04 compressed certificates, the oracle and actual costs. | independent of D1 |
+| [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | Pending | Control log-grid dependence on n and precision via local interpolation and finite moments. Track exponential dependence on M and support queries. | pending D3 |
 
 ## Research avenues
 
