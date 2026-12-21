@@ -121,6 +121,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T37 | Count repeated prefix summands for the actual short-row selection, cap attempts on all paths and connect to the Resource draw schedule. | Compiled, pending replay | scans | [T37_scans_01](attempts/T37_scans_01.md) |
 | T38 | Prove a complete probability implication from a pilot and the concrete program to simultaneous asymptotic tests, with explicit conditions on the per-cell inputs and the quiet branch. | Compiled, pending replay | coord | [T38_coord_22](attempts/T38_coord_22.md) |
 | A23 | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. | Active | screenaudit | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) |
+| W11 | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. | Active | samplingpaper | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) |
 
 ## Research avenues
 
@@ -242,6 +243,7 @@ During research, add each distinct approach as it is identified, including those
 | Arithmetic on short prefix rows | T37 | [T37_scans_01](attempts/T37_scans_01.md) | Compiled, pending replay | Count repeated prefix summands for the actual short-row selection, cap attempts on all paths and connect to the Resource draw schedule. |
 | Simultaneous screened program | T38 | [T38_coord_22](attempts/T38_coord_22.md) | Compiled, pending replay | Prove a complete probability implication from a pilot and the concrete program to simultaneous asymptotic tests, with explicit conditions on the per-cell inputs and the quiet branch. |
 | Review screened confidence and finite inputs | A23 | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) | Pending | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. |
+| Sampling manuscript | W11 | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) | Pending | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
