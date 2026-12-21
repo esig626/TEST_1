@@ -65,6 +65,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D6-01](attempts/D6-01.md) | D6 | coordinator | 2026-12-22, afdb149 | Pending | Repeat the complete T2 check at 93d07b3 in a fresh detached worktree of this repository. Only use the pinned toolchain and prepared dependencies. | fresh referee pending |
 | [D7-01](attempts/D7-01.md) | D7 | avenues reviewer | 2026-12-22, 2825003 | Pending | Challenge current assumptions and search for untried direct methods in the primary literature. Interim review, no closure verdict. | fresh independent search |
 | [D3-15](attempts/D3-15.md) | D3 | impossibility | 2026-12-22, 37968fc | 08a–d sketch | Bounded projected rank audit. Full rank remains. | D1-08 audit |
+| [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | Pending | Review Plan.analytical, including the cost of all primitive operations and the interpretation of the integration slots. | independent of coordinator |
 
 ## Research avenues
 
