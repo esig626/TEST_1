@@ -4,6 +4,8 @@ import Statement.PilotLimits
 import Statement.WorkDeliver
 import Statement.RadixCost
 import Statement.ResourcePay
+import Statement.Short
+import Statement.PilotJoint
 
 /-! Equality-sensitive sample tests, screening, direct estimates, integer
 execution on fair tapes, polynomial bounds for the specified schedules. -/
@@ -163,10 +165,11 @@ theorem execution :
     Experiment.OrderClaims.{u} ∧ Pilot.ScreenClaims.{u} ∧ Pilot.GridClaims.{u} ∧
     Cap.AccuracyClaims.{u} ∧ Interval.PairClaims ∧ Table.Assembly.{u} ∧
     Work.ProgramClaims.{u} ∧ Work.Register.Guarantees ∧ Work.Radix.Guarantees ∧
-    Resource.Input.Measured ∧ Resource.Input.Payment :=
+    Resource.Input.Measured ∧ Resource.Input.Payment ∧ Work.Short.Guarantees ∧ Pilot.Joint.{u} :=
   ⟨Experiment.order_tests, Pilot.screen, Pilot.screened_grids, Cap.accurate_tree,
     Interval.pair_law, Table.assembly, Work.deliver, Work.Register.guarantees,
-    Work.Radix.guarantees, Resource.Input.measured, Resource.Input.payment⟩
+    Work.Radix.guarantees, Resource.Input.measured, Resource.Input.payment,
+    Work.Short.guarantees, Pilot.joint⟩
 
 end
 end MinimaxTesting
