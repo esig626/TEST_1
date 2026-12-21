@@ -2,7 +2,7 @@
 
 ## Abstract
 
-Two arrays of experiments agree at **every** sample size and label count on the entire optimized Rényi mixture bound as a scalar. At every positive exponential growth rate γ, their minimax probabilities of correct identification have exponents γ and γ/2. The bound gives γ/2 for both. At linear growth the success exponent of every valid lower bound on error is zero. These statements isolate a loss of information that occurs before any numerical evaluation or tensorisation.
+Two arrays of experiments agree at **every** sample size and label count on the entire optimized Rényi mixture bound as a scalar. At every positive exponential growth rate γ, their minimax probabilities of correct identification have exponents γ and γ/2. The bound gives γ/2 for both. At linear growth every sequence of bounds $0\le v_n\le e_n^\star$ gives $-\log(1-v_n)/n\to0$. These statements isolate a loss of information that occurs before any numerical evaluation or tensorisation.
 
 ## Setting and results
 
@@ -30,7 +30,7 @@ $$\sum_i w_i\,|G(i)|/k\le1,$$
 
 where $G(i)$ is the group containing $i$. The two Hölder bounds from the starting theorem apply separately to each binary test. Each optimized contribution at $a=1-1/k$ is bounded above by the corresponding acceptance probability under the mixture. This holds for every mixture, so $U_A\ge1/k$. The tests can all accept within a group. They need not be the outputs of a common decision rule.
 
-For a common decision rule under A, sum the diagonal success probabilities over the labels. Within a group the observation law is identical. On the all-blank outcome, the total over all groups is at most one by normalization. Off this outcome, each group contributes at most $1/k$, because its decision weights sum to at most one there. Thus the total is at most two. The smallest diagonal success is at most $2/M$, and uniform guessing guarantees $1/M$. Under D, give each label in the disclosed group mass $1/k$, assigning any surplus to a fixed label. This gives $S_D\ge1/k$. The converse gives $S_D\le U_D\le1/k$.
+For a common decision rule under A, sum the diagonal success probabilities over the labels. Within a group the observation law is identical. On the all-blank outcome, the total over all groups is at most one by normalization. Off this outcome, each group contributes at most $1/k$, because its decision weights sum to at most one there. Thus the total is at most two. The smallest diagonal success is at most $2/M$, and uniform guessing guarantees $1/M$. Under D, read the first observation and give each label in the reported group mass $1/k$, assigning any surplus to a fixed label. Use a fixed output on impossible samples. This gives $S_D\ge1/k$. The converse gives $S_D\le U_D\le1/k$.
 
 For $\log M_n/n\to r$ and $M_n\to\infty$, the bounds on $S_A$ give exponent $r$ by squeezing. The inequalities $\sqrt M\le k\le2\sqrt M$ give exponent $r/2$ for $1/k$. The ceiling in either growth law changes the logarithm by at most $\log 2$ on its eventual tail. This proves Theorem 1.
 
