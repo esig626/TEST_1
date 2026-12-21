@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,24 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Construct nonnegative consistent dyadic bin probabilities from finite precision cumulative queries and bound tensor and proposal perturbation. |
 | Dependencies and their verification status | T2 per-pair order, T9 proposal, T12 rounded integral control. |
 
-## Claims
+## Claims and attempt history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T13-L, sketch.** For a distribution $w$ on $C$ ordered letters let $F(j)=\sum_{i<j} w_i$. Fix a reply function $a$ on all prefixes with $a(0)=0$, $a(C)=1$ and $|a(j)-F(j)|\le\delta$ everywhere, $\delta\ge0$. The replies must be fixed independently of the sampling coins. Set
+$$G(j)=\frac{a(j)+2j\delta}{1+2C\delta},\qquad v_i=G(i+1)-G(i).$$
+The endpoint increment before normalization lies between $w_i$ and $w_i+4\delta$. Thus $v$ is a probability law and $\sum_i |v_i-w_i|\le6C\delta$. Prefix lookups for $v$ take a single lookup for $a$, even if the raw replies decrease. A telescoping comparison, replacing one coordinate at a time, gives
+$$\left|\mathbb E_{v^n}f-\mathbb E_{w^n}f\right|\le 6nC\delta B$$
+for every $|f|\le B$. Different pair orders may give unrelated approximate laws. [T16](T16_coord_11.md) compares each separately to its true law.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T13-R, sketch outside the real-valued replay.** Initial target corrected after [A12](A12_sampling_01.md). If $\delta=2^{-s}$ and $a(j)$ is an integer multiple of $\delta$, the corrected masses have common denominator $2^s+2C$. They can be non-dyadic. Exact integer sampling accommodates this. If dyadic outputs are desired, choose $D=2^s-2C>0$, request absolute error at most $1/(2D)$, round to the nearest multiple of $1/D$ and use $\delta=1/D$. The resulting denominator is $2^s$. The error bounds use the actual $\delta$. Impossible slots can get positive mass, so the true overlap must be tested for zero separately.
 
-## Attempt history
+## Accuracy and cost
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+For the T12 grid $C=(d+2)^M$, $B=M^n$ and the sum over ordered pairs, take $Q=1/\eta$ a positive integer. If a positive one-letter overlap is at least $2^{-b}$, $L=2^{-bn}\le A$ as in [C1](C1_cert_01.md). With dyadic replies the choice
+$$s=bn+\left\lceil\log_2(6nCM^{n+2}Q)\right\rceil$$
+makes $6nCM^{n+2}\delta\le\eta L$. This suffices for the prefix term only. A prefix query is the probability of a single measurable one-draw event in [T15](T15_pushforward_01.md). Each correction uses a constant number of operations on $O(s+\log C)$ bits, at most quadratic work in this bit count by schoolbook arithmetic. No extra optimization variables. Enumeration would require $C$ values. [T14](T14_convolution_01.md) gives preparation and repeated query counts for lazy access. The cost of producing a certified oracle answer is external. With $Q=440M^3$, precision grows as $O(bn+n^2+e^{n\gamma}\log(d+2))$ on the exponential grid and $O(bn+n\log n+n\log(d+2))$ on the linear grid at fixed $\gamma>0$. The level bounds are in [T12](T12_coord_09.md).
 
-## Tightness and cost
+This does not prove a risk comparison by itself. Test 1, upper and lower limits of both exponents, and both rate sets including their boundaries on both grids still require the successful output comparison of T16 and P1. See [I3](I3_formal_02.md) for the original mixture's separate success exponent gap. No impossibility claim.
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+## Verification and outcome
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Exact statements under `MinimaxTesting.Prefix` are [mass_bounds, law and law_error](../../Statement/PrefixLaw.lean) at `e9fa8d9` with import-only update `e6d5475`, and [perturb and prefix_error](../../Statement/PrefixProduct.lean) at `807b689`. Compiled on the [pinned toolchain](../ENVIRONMENT.md). [A12](A12_sampling_01.md) independently checked errors including decreasing replies, with exact diagnostic code. Await joint verification of T13–16 via `bash scripts/verify.sh theorem Statement.Sampling MinimaxTesting.sampling`. No axiom or replay verdict yet.
