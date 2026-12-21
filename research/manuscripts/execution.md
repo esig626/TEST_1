@@ -160,7 +160,7 @@ B&=1+n(s+2+h)+nd\,\ell(J+1)+(n+2)\ell(M).
 \end{aligned}
 $$
 
-The $N$ stages have at most $H$ row choices. Each positive row total $m$ is at most $2^B$. Indeed the letter and increment bounds are $D$ and $D^{t+1}$, the terminal total is at most $WM^n$, and the pool total is at most $2WM^{n+2}$. Use $D\le2^{s+2+h}$ to obtain the common bound. Subtotals of each nonnegative row obey the same bound. A stored total can require **$B+1$ bits**.
+The $N$ stages have at most $H$ row choices. Each positive row total $m$ is at most $2^B$. Indeed the letter and increment bounds are $D$ and $D^{t+1}$, the terminal total is at most $WM^n$, and the pool total is at most $2WM^{n+2}$. Use $D\le2^{s+2+h}$ to obtain the common bound. Subtotals of each nonnegative row obey the same bound. Allow **$B+1$ bits** for a stored total under this non-strict bound.
 
 Reserve $R$ blocks of $B$ independent fair bits for each row. For a total $m$ use the first $a=\lceil\log_2 m\rceil$ bits per trial as a uniform integer below $2^a$, with the [first bit least significant](../../Statement/RandomBlocks.lean#L31). Accept the first integer strictly below $m$ and invert the cumulative weights. When $m=1$ the empty prefix suffices. Exhaustion aborts the run before lookup. The sample space contains exactly $2^{HBR}$ tapes, including unused bits. The rejection and strict inversion rule appears in [Saad, Freer, Rinard and Mansinghka, §4, Algorithm 3](https://arxiv.org/pdf/2003.03830#page=5). Here we cap the trials and query the letter prefix only inside the selected block.
 
