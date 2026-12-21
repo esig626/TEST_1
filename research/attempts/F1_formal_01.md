@@ -1,6 +1,6 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+The frozen finite-sample theorem for arbitrary universes. See the [shared board](../BOARD.md).
 
 ## Assignment
 
@@ -17,20 +17,32 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+| F1-R | For every frozen experiment and rule the per-label error is one minus the diagonal success, the global and minimax risks lie in [0,1], and the last accuracy inequality holds. | sketch | `Statement.FormalRules` | Statement |
+| F1-S | For every experiment there are common weights bounding the weighted success of every rule above by 1 minus the minimax risk. | sketch | `Statement.FormalMinimax`, separating the open lower orthant from the attainable error vectors | F1-R and Mathlib geometric Hahn–Banach |
+| F1-D | For every experiment and every dominating probability measure the entire first conjunct of `MixtureTheorem` holds. | sketch | `Statement.FormalDual`, identify the product density on measurable rectangles and split maximizer ties uniformly | F1-S and finite product Fubini |
+| F1-H | For each order greater than one, arbitrary two probability measures and a decision with true error bounded by ε in (0,1], its full contribution is at most its selection probability under the auxiliary law. | sketch | `Statement.FormalHolder`, apply extended Hölder to the selection and its complement with each absolute continuity checked separately | F1-R and Mathlib Hölder |
+| F1-C | The full frozen mixture converse is at most the minimax risk for all frozen experiments. | sketch | `Statement.FormalConverse`, sum the per-decision bounds after taking each order supremum, then take the weight supremum | F1-H |
+| F1-A | For every frozen experiment the full mixture converse is at least one minus the square root of the minimax success. | sketch | Order two at least favourable weights, using a posterior decision rule to control the weighted second moments | F1-S and F1-C |
+| F1 | `MinimaxTesting.MixtureTheorem.{u}` for every universe u | sketch | Assemble the preceding claims | F1-D, F1-C, F1-A and F1-R |
+
+Labels remain provisional until both replays, the audit and independent review are complete.
 
 ## Attempt history
 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
 | --- | --- | --- | --- | --- |
 
+| 2026-12-21, 30dd52e | Published F1 claim. | Began direct verification without assumptions on sample space or law. | Toolchain and cache being prepared. | Supplied sketch. |
+| 2026-12-21, 7dd9e57 | Wrote rules, convex separation and measured maximization. | Direct Lean elaboration passed, with one deprecated name corrected in the source. | Replay and independent review pending. | F1-R, F1-S, F1-D remain sketches under the brief. |
+| 2026-12-21, after 7dd9e57 | Used extended Hölder to avoid any finite-moment premise. | Corrected real and extended power cast directions, direct elaboration passed for F1-H. | F1-C and F1-A under development. | No change to frozen operands or order domain. |
+
 ## Tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+F1 is the frozen benchmark. No tensorization, cost guarantee, or asymptotic theorem is claimed here.
 
 | Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
+| Finite sample guarantee for all $n,M$ | F1-C, F1-A and F1-R | No alternative bound | Formal and independent verification pending |
 | Decay rate of $e_n^\star$ | | | |
 | Decay rate of $1-e_n^\star$ | | | |
 | Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
