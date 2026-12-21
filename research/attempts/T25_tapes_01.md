@@ -1,6 +1,6 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Brief](../BRIEF.md) · [One-row proof](../../Statement/TapesRow.lean)
 
 ## Assignment
 
@@ -12,54 +12,30 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. |
 | Dependencies and their verification status | T18 RandomSampler and RandomTree. T21 tape_row uses the same unnormalized subweights. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+The coordinator published this attempt at `fa3a4a5`. All mathematical claims here remain **sketch** pending independent review, the transitive axiom check and both replays.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+### T25-R · sketch · padding and one successful draw
 
-## Attempt history
+Fix natural numbers $H,B,R$. The uniform tape for an adaptive execution is
+$\mathrm{Fin}\ H\to\mathrm{Fin}\ R\to\mathrm{Fin}\ B\to\mathrm{Fin}\ 2$,
+of size $2^{HBR}$. A node with $C$ branches fixes weights $w_i\in\mathbb N$, a cumulative table $p$ satisfying T18's `IsPrefix` with $p(C)>0$, and a width $b\le B$. Its input is one block of $R$ trials with $B$ bits each. In every trial use the first $b$ bits. Splitting each trial by `Fin.appendEquiv` identifies the full block bijectively with a block of width $b$ and a block of width $B-b$. Uniform averaging over the second component leaves the first component uniform, including at $R=0$ or $b=0$.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+Run `Random.sample` on the restricted block. By T18 either the result is failure or a valid index $i$ with $w_i>0$. The sampler reads at most $BR$ bits. For any $f:\mathrm{Fin}\ C\to\mathbb R$, give failure value zero. Decompose the test into indicators of the distinct successful outputs and sum over all tapes to obtain
+$$\operatorname{mean}(f)=\sum_i \operatorname{Random.subLaw}(C,p,b,R,i) f(i).$$
+This identity uses the actual counts of the bounded lookup. It requires no lower or upper bound on $2^b$ relative to $p(C)$. Such bounds are needed for approximation by the ideal integer law.
 
-## Tightness and cost
+2026-12-21. Initial elaboration of T25-R required rewriting the product denominator in the correct order and exposing the projection of the input block. The corrected `bash .lake/obj TapesRow` exited 0 with no diagnostics. No mathematical obstruction arose.
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+## Independent audit and verification
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+All declarations use namespace `MinimaxTesting.Tapes` in the [pinned environment](../ENVIRONMENT.md). See the linked declaration for each exact theorem type. Development checks use the Pi's serialized launcher.
+
+| Claim | Module and declarations | Source revision | Development check |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| T25-R | [TapesRow](../../Statement/TapesRow.lean) · `size`, `split_mean`, `cut_mean`, `call_spec`, `row_mean` | Pending publication | exit 0 |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+## Handover
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Compose these one-row identities over a depth-$H$ adaptive tree with early leaves, accounting for actual bit use and the omitted failure atom. The connection to concrete proposal generation and all statistical tests remains separate.
