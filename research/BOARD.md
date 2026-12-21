@@ -15,7 +15,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Active | obstruction | [I1_obstruction_01](attempts/I1_obstruction_01.md) |
 | I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Unclaimed | | |
 | E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Active | coord | [E1_coord_01](attempts/E1_coord_01.md) |
-| L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Unclaimed | | |
+| L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Active | coord | [L1_coord_01](attempts/L1_coord_01.md) |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Active | coord | [N1_coord_01](attempts/N1_coord_01.md) |
 
 ## Research avenues
@@ -29,6 +29,7 @@ During research, add each distinct approach as it is identified, including those
 | Success exponent and oracle obstructions | I1 | [I1_obstruction_01](attempts/I1_obstruction_01.md) | Pending | Challenge all tests under both laws and specify access and recovery. |
 | Finite inversion and limits | N1 | [N1_coord_01](attempts/N1_coord_01.md) | Pending | Formalise sharp finite implications of the two-sided guarantee and limit equivalences for arbitrary arrays. Investigate sample sets. |
 | Realizability and exponential grids | E1 | [E1_coord_01](attempts/E1_coord_01.md) | Pending | Determine rate sets via the grid of ceiling cells and realize unrestricted risks. |
+| Linear grids and uniform success floor | L1 | [L1_coord_01](attempts/L1_coord_01.md) | Pending | Determine rate sets for the linear grid and the subexponential squeeze. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
