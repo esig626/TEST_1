@@ -58,6 +58,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | Pending | Formalise the conditional separation in N1–2, without narrowing formal coverage of the main question. | pending D3 |
 | [D3-12](attempts/D3-12.md) | D3 | coordinator | 2026-12-22, ad47fee | Pending | Check N1–N4 against the full cost and access rules. Distinguish arbitrary one-observation oracles from numerical implementation. | independent of D2 |
 | [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | Pending | Resolve the sample enumeration objection in D1-04 by a law-specific scale partition. Charge access explicitly and bound conditional finite work. | pending independent audit |
+| [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | Pending | Seek joint polynomial work or identify the structural bottleneck in the finite alphabet algorithm. Preserve full common optimisation. | pending independent audit |
 
 ## Research avenues
 
