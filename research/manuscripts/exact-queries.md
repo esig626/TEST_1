@@ -2,17 +2,17 @@
 
 ## Abstract
 
-At two labels and two independent observations, no fixed finite number of adaptive scalar integrals of the observation and its normalized likelihoods suffices uniformly for the finite square-root guarantee. We prove this in a model where the equal mixture is the integration measure and its atom masses are hidden. For a family with d levels, $4(k+2)<d$ rules out k queries. A fixed list of $2d$ queries recovers the exact minimax risk on this family.
+At two labels and two independent observations, no fixed finite number of deterministically chosen adaptive scalar integrals of the observation and its normalized likelihoods suffices uniformly for the finite square-root guarantee. We prove this in a model where the equal mixture is the integration measure and its atom masses are hidden. For a family with d levels, $4(k+2)<d$ rules out k queries. A fixed list of $2d$ queries recovers the exact minimax risk on this family.
 
 ## Access and experiment
 
-The unknown label c is a bit. A single draw consists of a level i and a bit b. The level has distribution w on $d$ indices, independently of c. Given i, the bit equals c with probability $1-r_i$ and differs with probability $r_i$, where $0\le r_i\le1/2$. Denote the two laws by $R_c$. There are two independent draws. Let $e(w)$ denote the [unrestricted minimax risk](../../Statement.lean#L69-L75), with a single measurable randomized rule and no prior on the true bit.
+The unknown label c is a bit. A single draw consists of a level i and a bit b. The level has arbitrary real probability weights w on $d$ indices, independently of c. Given i, the bit equals c with probability $1-r_i$ and differs with probability $r_i$, where $0\le r_i\le1/2$. Denote the two laws by $R_c$. There are two independent draws. Let $e(w)$ denote the [unrestricted minimax risk](../../Statement.lean#L69-L75), with a single measurable randomized rule and no prior on the true bit.
 
-Let $\mu=(R_0+R_1)/2$. One query selects any real function q of a single observation x and the vector $f=(dR_0/d\mu,dR_1/d\mu)$ evaluated there. The response is the exact real number $\int q(x,f(x))\,d\mu(x)$. A deterministic tree of depth k chooses each query using earlier answers, with arbitrary real postprocessing. The tree may know d and the levels r. It has no separate access to w, the raw masses of μ, draws or entire function-valued responses.
+Let $\mu=(R_0+R_1)/2$. One query selects any real function q of a single observation x and the vector $f=(dR_0/d\mu,dR_1/d\mu)$ evaluated there. The response is the exact real number $\int q(x,f(x))\,d\mu(x)$. A deterministic tree of depth k chooses each query using earlier answers, with arbitrary real postprocessing. This covers procedures using at most k queries by padding early stops with zero queries. The tree may know d and the levels r. It has no separate access to w, the raw masses of μ, draws or entire function-valued responses.
 
 ## Theorem 1. Separation
 
-Suppose $c_0>0$ and $2(k+2)<c_0 d$. There exist public levels r and one distribution w such that for every depth-k tree there is a distribution v with the same output and $e(w)<c_0 e(v)$. In particular, if $4(k+2)<d$, some choice of the levels makes the condition
+Suppose $c_0>0$ and $2(k+2)<c_0 d$. There exist public levels r and one distribution w such that for every depth-k tree there is a distribution v with the same output and $e(w)<c_0 e(v)$. The ratio inequality alone need not imply distinct risks when $c_0>1$. In particular, if $4(k+2)<d$, some choice of the levels makes the condition
 $$1-\sqrt{1-e(w)}\le y\le e(w)$$
 impossible for a single k-query procedure to guarantee for all w.
 
@@ -20,7 +20,7 @@ impossible for a single k-query procedure to guarantee for all w.
 
 The exact risk is
 $$e(w)=\sum_{i,j}w_iw_j\min(r_i,r_j).$$
-Conditional on two levels, choosing the bit at the more reliable level maximizes success for a uniform auxiliary prior. For equal reliabilities either bit can be used. The resulting rule has equal errors under both labels. The uniform average is a lower bound on worst-case error for every rule, establishing the identity for the minimax problem.
+Conditional on two levels, choosing the bit at the more reliable level maximizes success for a uniform auxiliary prior. For equal reliabilities always use the first observation. Indeed when the two error probabilities are $p\le q$, the likelihood differences favoring the first bit are $1-p-q$ on agreement and $q-p$ on disagreement. The resulting rule has equal errors under both labels. The uniform average is a lower bound on worst-case error for every rule, establishing the identity for the minimax problem.
 
 Index the levels by $0,\ldots,d-1$. Set $t_i=(d+2)^{i+1}$, $z_i=1/t_i$, $r_i=z_i^2$, $Z=\sum_i t_i$ and $w_i=t_i/Z$. Each diagonal contribution is $1/Z^2$, and each off-diagonal contribution is at most $1/((d+2)Z^2)$. Thus $e(w)\le 2d/Z^2$.
 
@@ -36,7 +36,7 @@ There is a fixed nonadaptive tree with $2d$ queries that recovers the risk for a
 $$\sum_{i,j}\min(s_i m_j,m_i s_j).$$
 This is the risk identity above, including zero weights. No division is needed.
 
-The obstruction is to exact scalar query budgets that ignore the hidden dimension. It does not exclude methods with an explicit precision scale, a different integration measure disclosing the masses, or randomized success guarantees. Theorem 2 supplies sufficient additional information on this family. No minimality or growth-path conclusion is asserted.
+The obstruction is to exact scalar query budgets independent of the known dimension d. It does not exclude methods with an explicit precision scale, a different integration measure disclosing the masses, or randomized success guarantees. Theorem 2 supplies sufficient additional information on this family. No minimality or growth-path conclusion is asserted.
 
 ## Verification
 
