@@ -20,6 +20,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T2 | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. | Active | coord | [T2_coord_01](attempts/T2_coord_01.md) |
 | A1 | Review T1, I1, I2, realization and finite transfer at their recorded revisions. | Active | audit | [A1_audit_01](attempts/A1_audit_01.md) |
 | T3 | Build and cost the exact power norm transform from individual moments. | Active | construct | [T3_construct_02](attempts/T3_construct_02.md) |
+| X1 | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. | Active | coord | [X1_coord_01](attempts/X1_coord_01.md) |
 
 ## Research avenues
 
@@ -40,6 +41,7 @@ During research, add each distinct approach as it is identified, including those
 | Adaptive scalar queries and precision | I1.3–4 | [obstruction](attempts/I1_obstruction_01.md) | Sketch | Compare the oracle with T1 and T2 |
 | Independent attack and literature review | A1 | [A1_audit_01](attempts/A1_audit_01.md) | Pending | Review T1, I1, I2, realization and finite transfer at their recorded revisions. |
 | Mixed moments and polynomial approximation | T3 | [T3_construct_02](attempts/T3_construct_02.md) | Pending | Build and cost the exact power norm transform from individual moments. |
+| Extended logarithmic rates | X1 | [X1_coord_01](attempts/X1_coord_01.md) | Pending | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
