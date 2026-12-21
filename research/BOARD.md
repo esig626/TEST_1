@@ -106,6 +106,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A17 | Compare the verified and in-progress results with the full brief, independently test for missing mathematical implications and computational gaps, and recommend concrete next work. | Active | scope | [A17_scope_01](attempts/A17_scope_01.md) |
 | T30 | Prove equality-sensitive necessary and sufficient tests for each sample size by varying the order of the one-letter Fourier kernel and proving uniform convergence with a finite order gap. | Active | coord | [T30_coord_18](attempts/T30_coord_18.md) |
 | W10 | Write a preprint on the verified deterministic query lower bounds, including absolute and relative accuracy on both paths and the surviving coarse comparison. | Active | cost | [W10_cost_01](attempts/W10_cost_01.md) |
+| T31 | Verify a polynomial precision screening method preserving tests 2–4 even when an unbounded one-draw scale precludes uniform finite relative accuracy. | Active | coord | [T31_coord_19](attempts/T31_coord_19.md) |
 
 ## Research avenues
 
@@ -212,6 +213,7 @@ During research, add each distinct approach as it is identified, including those
 | Interim requirements review | A17 | [A17_scope_01](attempts/A17_scope_01.md) | Pending | Compare the verified and in-progress results with the full brief, independently test for missing mathematical implications and computational gaps, and recommend concrete next work. |
 | Exact finite sample membership through all orders | T30 | [T30_coord_18](attempts/T30_coord_18.md) | Pending | Prove equality-sensitive necessary and sufficient tests for each sample size by varying the order of the one-letter Fourier kernel and proving uniform convergence with a finite order gap. |
 | Deterministic scalar precision paper | W10 | [W10_cost_01](attempts/W10_cost_01.md) | Pending | Write a preprint on the verified deterministic query lower bounds, including absolute and relative accuracy on both paths and the surviving coarse comparison. |
+| Pilot overlap calls without a scale promise | T31 | [T31_coord_19](attempts/T31_coord_19.md) | Pending | Verify a polynomial precision screening method preserving tests 2–4 even when an unbounded one-draw scale precludes uniform finite relative accuracy. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
