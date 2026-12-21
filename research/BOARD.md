@@ -52,6 +52,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | W4 | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. | Active | coord | [W4_coord_04](attempts/W4_coord_04.md) |
 | V4 | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. | Active | referee | [V4_referee_04](attempts/V4_referee_04.md) |
 | A7 | Audit L2 deterministic cost lower bound, R2 thresholds, RateAndOracle and T9 normalization. | Active | scope | [A7_scope_01](attempts/A7_scope_01.md) |
+| I8 | On finite alphabets obtain a TV-controlled positive probability matching every test in a finite-dimensional space from truncated discrepancy bounds. Extend to second moments if possible. | Active | correct | [I8_correct_01](attempts/I8_correct_01.md) |
 
 ## Research avenues
 
@@ -104,6 +105,7 @@ During research, add each distinct approach as it is identified, including those
 | Fourier theorem and sample-size manuscript | W4 | [W4_coord_04](attempts/W4_coord_04.md) | Pending | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. |
 | Referee for Fourier theorem | V4 | [V4_referee_04](attempts/V4_referee_04.md) | Pending | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. |
 | Scope and cost audit | A7 | [A7_scope_01](attempts/A7_scope_01.md) | Pending | Audit L2 deterministic cost lower bound, R2 thresholds, RateAndOracle and T9 normalization. |
+| Correction preserving exact query replies | I8 | [I8_correct_01](attempts/I8_correct_01.md) | Pending | On finite alphabets obtain a TV-controlled positive probability matching every test in a finite-dimensional space from truncated discrepancy bounds. Extend to second moments if possible. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
