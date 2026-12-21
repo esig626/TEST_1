@@ -41,6 +41,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | Pending | Investigate reverse-branch discontinuities and whether they survive common optimisation and arbitrary support and moment queries. | pending D3 |
 | [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | Pending | Verify D1-02 in Lean. Start with a sufficient statistic and an exact transform, then give explicit inversion and accounting. | scope and later fresh auditor |
 | [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | Pending | Control forward tails at boundary weights with order slack. Seek certified termination for D1-03. | pending separate D3 |
+| [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | Pending | Test D2-02 under convergence of joint data and all one-observation pair moments. Seek continuity or a surviving obstruction. | pending D3 |
 
 ## Research avenues
 
