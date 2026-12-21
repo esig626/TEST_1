@@ -2,7 +2,7 @@
 
 ## Abstract
 
-We give a finite accuracy certificate for a lower bound on the minimax error of identifying one of M arbitrary laws from n independent observations. A single positive pair overlap sets the precision needed even when the risk is very small. Vanishing of all overlaps characterizes zero risk. For positive risk a finite table of individual-observation moments with certified entrywise errors suffices. We give the size of the raw table, a grid comparison for the optimization, and the resulting stopping rule. The certificate requires access to the moments at the specified accuracy. We give no polynomial running time guarantee.
+We give a finite accuracy certificate for a lower bound on the minimax error of identifying one of M arbitrary laws from n independent observations. A single positive pair overlap gives a sufficient precision scale even when the risk is very small. Vanishing of all off-diagonal overlaps characterizes zero risk. For positive risk a finite table of individual-observation moments with certified entrywise errors suffices. We give the size of the raw table, a grid comparison for the optimization, and the resulting stopping rule. The certificate requires access to the moments at the specified accuracy. We give no polynomial running time guarantee.
 
 ## Setting and score
 
@@ -15,7 +15,9 @@ The finite computation below uses only individual-observation integrals. The mea
 
 Call an output y acceptable here when
 $$1-\sqrt{1-r}\le y\le r,\qquad 1-y\le3(1-r).$$
-The verified transfer theorem gives the following consequence for the approved scores below. Along both $M=\lceil e^{n\gamma}\rceil$ and $M=\lceil n\gamma\rceil$ at every $\gamma>0$, the lower and upper error exponents and the lower and upper success exponents agree with those of the optimal rule, using $-\log 0=+\infty$. Both sets of rates giving convergence to zero and to one agree, including boundary membership. This holds for a fixed arbitrary array of experiments indexed by admissible cells $(n,M)$, with the same array when varying $\gamma$.
+We call y [approved](../../Statement/ScorePrecision.lean#L12-L13) when there is an admissible experiment with these same $n,M,r,B$ and Fourier score t satisfying $0\le t-y\le r/(4M)$. In particular it suffices to check this margin using the current experiment and $t=T$.
+
+The verified transfer theorem applies when approval holds eventually along the chosen growth law. Ignore any initial indices with $n<1$ or $M<2$. Along both $M=\lceil e^{n\gamma}\rceil$ and $M=\lceil n\gamma\rceil$ at every $\gamma>0$, the lower and upper error exponents and the lower and upper success exponents agree with those of the minimax risk r and success $1-r$, using $-\log 0=+\infty$. Both sets of rates giving convergence to zero and to one agree, including boundary membership. This holds for a fixed arbitrary array of experiments indexed by admissible cells $(n,M)$, with the same array when varying $\gamma$.
 
 ## Theorem 1. Zero risk and the scale of an enclosure
 

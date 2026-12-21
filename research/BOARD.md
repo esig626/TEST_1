@@ -63,7 +63,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T11 | Bound the error probability for one proposal vector per iteration by pathwise regret and elementary finite martingale moments. | Active | coord | [T11_coord_07](attempts/T11_coord_07.md) |
 | I12 | Seek incompatible coarse finite answers under deterministic exact unary queries with a shared positive scale by altering low-order agreement moments. | Active | coord | [I12_coord_08](attempts/I12_coord_08.md) |
 | I13 | Quantify indistinguishability under deterministic adaptive scalar probes on words, with optional exact two-position marginal matching. | Active | agree | [I13_agree_03](attempts/I13_agree_03.md) |
-| A9 | Reconstruct and challenge I10 projection, permutation, variance and correction, then I11 and I13 as available. | Active | discrepancy | [A9_discrepancy_01](attempts/A9_discrepancy_01.md) |
+| A9 | Reconstruct and challenge I10 projection, permutation, variance and correction, then I11 and I13 as available. | Review recorded | discrepancy | [A9_discrepancy_01](attempts/A9_discrepancy_01.md) |
 | I14 | Use masks to realize the finite adaptive query lower bound for high absolute accuracy on the actual unrestricted risk at n=2. | Active | agree | [I14_agree_04](attempts/I14_agree_04.md) |
 | T12 | Replace pair-dependent truncation by a common relative grid of capped densities. Control the score and proposal mass before the two-coordinate convolution. | Active | coord | [T12_coord_09](attempts/T12_coord_09.md) |
 | W6 | Present the single-draw overlap tests, finite moment enclosure and relative grid guarantees of the certified target. | Active | coord | [W6_coord_06](attempts/W6_coord_06.md) |
@@ -174,6 +174,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | Pending | Exact adaptive queries |
 | L2, R2, T9, I8 | sketch | [A7](attempts/A7_scope_01.md) | Scope reviewed | See audit | Pending | Open |
 | I9, T10 | sketch | [A8](attempts/A8_methods_01.md) | No open objection to the stated scope | Exact rational checks | Pending | I10 and T11 require separate audits |
+| I10, I11, I13 and I14 through `3c4d557` | sketch | [A9](attempts/A9_discrepancy_01.md) | Mask cardinality clarified | Three exact diagnostics | Pending | Limited to fine accuracy |
 
 ## Handover
 
