@@ -77,6 +77,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T13 | Construct nonnegative consistent dyadic bin probabilities from finite precision cumulative queries and bound tensor and proposal perturbation. | Active | coord | [T13_coord_10](attempts/T13_coord_10.md) |
 | V7 | Review boundaries.md at 5752cc9 against RateAndOracle and primary sources. | Active | referee | [V7_referee_07](attempts/V7_referee_07.md) |
 | V8 | Review exact-queries.md at 5752cc9 against RateAndOracle and primary sources. | Active | referee | [V8_referee_08](attempts/V8_referee_08.md) |
+| A11 | Check all finite and path quantifiers for I14 budget, I15 tail, I16 absolute precision, I17 relative precision and their common replay type. | Active | cost | [A11_cost_02](attempts/A11_cost_02.md) |
 
 ## Research avenues
 
@@ -154,6 +155,7 @@ During research, add each distinct approach as it is identified, including those
 | Prefix distribution approximation | T13 | [T13_coord_10](attempts/T13_coord_10.md) | Pending | Construct nonnegative consistent dyadic bin probabilities from finite precision cumulative queries and bound tensor and proposal perturbation. |
 | Boundary realization referee | V7 | [V7_referee_07](attempts/V7_referee_07.md) | Pending | Review boundaries.md at 5752cc9 against RateAndOracle and primary sources. |
 | Exact-query referee | V8 | [V8_referee_08](attempts/V8_referee_08.md) | Pending | Review exact-queries.md at 5752cc9 against RateAndOracle and primary sources. |
+| Exact scalar cost review | A11 | [A11_cost_02](attempts/A11_cost_02.md) | Pending | Check all finite and path quantifiers for I14 budget, I15 tail, I16 absolute precision, I17 relative precision and their common replay type. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
