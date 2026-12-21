@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,29 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Lift the actual successful tape sets to an array with direct Fourier accuracy on every active cell, finite guarantees with a promised floor and explicit quiet cells. |
 | Dependencies and their verification status | T38, T27, T33 and T39. Include unchanged Execution in a stronger joint replay. |
 
-## Claims
+## Claims and attempt history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T40-F, sketch.** [A23](A23_screenaudit_01.md) identified a limitation of T38. Replacing a rejected tape by zero and testing the numerical output alone might classify it as acceptable on a sufficiently small-risk cell. Keep the actual option-valued answer until after the acceptance event has been established. [JointLaw](../../Statement/JointLaw.lean) at `c160180` requires every sound answer to be present with a positive integer denominator. A nonexceptional cell then has [T22](T22_allcells_01.md) `Bounds` and the specific Fourier guarantee of [T27](T27_coord_17.md). Alternatively a designated quiet cell can output $0/1$ under the weaker screened comparison.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T40-D, sketch.** [JointDecision](../../Statement/JointDecision.lean) at `c160180` proves two results for the same algorithm with $L>0,Q\ge440M^3$. First, given the promise of T38-Z, the precision is $b_0+2$ and the quiet branch returns $0/1$ only when risk and Fourier score are both zero. The stronger conclusion then holds without exception on the good event, including the quiet branch. Second, for arbitrary laws take precision $b=\ell(4M)+n^2+s$. Only a cell on which all replies are at most $2^{1-b}$ can use the weaker fallback. All active cells have `Delivered` with $K=2Ln(n+1)M(M+1)$, even in the second case. The pilot decision is separate from the confidence parameter. No test for exact positivity from finite additive replies was obtained without a promise.
 
-## Attempt history
+**T40-A, sketch.** [JointAccess](../../Statement/JointAccess.lean) at `97fd3c2` constructs dyadic witnesses for every input by flooring exact probabilities. A CDF value is the probability of a single letter event as in [T15](T15_pushforward_01.md). The previously checked `Counts.replies_spec` also permits clipping and nearest rounding from an extra bit of fixed input accuracy. These are statements about access to integrals, without asserting computability of arbitrary measures.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+**T40-G, sketch.** [JointGrid](../../Statement/JointGrid.lean) at `c160180` chooses the common quantile coupling for any array of finite laws before specifying any claimed accuracy. The failure sets for the actual answers are contained in the preimages of the exceptional index sets. A single measurable set of mass at least $1-1/(2L)$ gives `Sound` at every admissible cell. This set need not equal a particular set of unrejected tapes used earlier. Almost surely all sufficiently large rows have `Sound` at every label count. The same sample point therefore handles all positive real rates simultaneously under both grids. Sample-size enclosures also hold on the high probability event, for every path with no allowed quiet exceptions on admissible cells. A quiet fallback outside that promise has the separate fixed-tolerance test of [T31](T31_coord_19.md).
 
 ## Tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+For each array fix a law family at each legal cell before varying the rate. T40-G includes both lower and upper exponents of error and success with the extended zero convention, both endpoint tests including all boundary memberships and ordinary convergence to intermediate values. This applies at both growth laws in the general mode, even when a positive quiet risk violates the finite lower comparison. All four tests hold in promised mode on the stated event. The deterministic analytical comparisons of [W4](../manuscripts/fourier.md) always hold, with the original benchmark's exponential success loss established in [W3](../manuscripts/mixture-gap.md).
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+Use [T39](T39_coord_23.md) for the per-tape charges, plus at most $M(M-1)$ dyadic comparisons and overlap queries at the pilot precision. For [T36](T36_coord_21.md), substitute $\ell(4M)+n^2+s$ or $b_0+2$ for the scale, the K above for the failure budget and $440M^3$ plus any chosen extra Q for accuracy. Terms are polynomial in $n,M,L,s$ and extra Q in general mode, replacing s by $b_0$ in promised mode. This is exponential for the exponential grid and polynomial on the linear grid for polynomial auxiliary inputs. The explicit formula and optimizer dimensions are unchanged. The probability space does not require building a joint array on a machine.
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+## Independent audit, verification and outcome
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+| Claim | Exact source | Status |
+| --- | --- | --- |
+| T40-F | [`Joint.positive_good`](../../Statement/JointLaw.lean) | Compiled |
+| T40-D | [`Joint.fixed` and `Joint.free`](../../Statement/JointDecision.lean) | Compiled |
+| T40-A | [`Joint.access : Joint.Access`](../../Statement/JointAccess.lean) | Compiled |
+| T40-G | [`Joint.joint_grid : Joint.JointGrid`](../../Statement/JointGrid.lean) | Compiled |
 
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+[A24](A24_chargeaudit_01.md) checks the revised events. Run `bash scripts/verify.sh theorem Statement.Resolution MinimaxTesting.resolution` at `97fd3c2` in the [pinned environment](../ENVIRONMENT.md). [Resolution](../../Statement/Resolution.lean) includes every prior [Execution](../../Statement/Execution.lean) conjunct unchanged. The original Execution waiter was withdrawn before it acquired the build lock. No partial check counts as certification. Both replays pending.

@@ -120,14 +120,14 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A22 | Independently revisit the unsuccessful and partial avenues, search for missed methods and identify which requirements remain exposed after the later constructive work. | Review recorded | avenues | [A22_avenues_01](attempts/A22_avenues_01.md) |
 | T37 | Count repeated prefix summands for the actual short-row selection, cap attempts on all paths and connect to the Resource draw schedule. | Compiled, pending replay | scans | [T37_scans_01](attempts/T37_scans_01.md) |
 | T38 | Prove a complete probability implication from a pilot and the concrete program to simultaneous asymptotic tests, with explicit conditions on the per-cell inputs and the quiet branch. | Compiled, pending replay | coord | [T38_coord_22](attempts/T38_coord_22.md) |
-| A23 | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. | Active | screenaudit | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) |
-| W11 | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. | Active | samplingpaper | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) |
-| W12 | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. | Active | tapepaper | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) |
-| T39 | Combine table, sampler, decoding, gain and payout into one counted execution with a polynomial charge on every path, without assuming typical inputs. | Active | coord | [T39_coord_23](attempts/T39_coord_23.md) |
-| T40 | Lift the actual successful tape sets to an array with direct Fourier accuracy on every active cell, finite guarantees with a promised floor and explicit quiet cells. | Active | coord | [T40_coord_24](attempts/T40_coord_24.md) |
-| A24 | Challenge the T39 combined arithmetic implementation and T40 confidence event including finite promised separation, general pilot fallback and array claims. | Active | chargeaudit | [A24_chargeaudit_01](attempts/A24_chargeaudit_01.md) |
-| V11 | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. | Active | samplecheck | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) |
-| V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | Active | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
+| A23 | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. | Review recorded | screenaudit | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) |
+| W11 | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. | Fresh review | samplingpaper | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) |
+| W12 | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. | Fresh review | tapepaper | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) |
+| T39 | Combine table, sampler, decoding, gain and payout into one counted execution with a polynomial charge on every path, without assuming typical inputs. | Compiled, pending replay | coord | [T39_coord_23](attempts/T39_coord_23.md) |
+| T40 | Lift the actual successful tape sets to an array with direct Fourier accuracy on every active cell, finite guarantees with a promised floor and explicit quiet cells. | Compiled, pending replay | coord | [T40_coord_24](attempts/T40_coord_24.md) |
+| A24 | Challenge the T39 combined arithmetic implementation and T40 confidence event including finite promised separation, general pilot fallback and array claims. | Review recorded | chargeaudit | [A24_chargeaudit_01](attempts/A24_chargeaudit_01.md) |
+| V11 | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. | In review | samplecheck | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) |
+| V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | In review | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
 
 ## Research avenues
 
@@ -248,14 +248,14 @@ During research, add each distinct approach as it is identified, including those
 | Disposition of the early attempts | A22 | [A22_avenues_01](attempts/A22_avenues_01.md) | Review recorded | Independently revisit the unsuccessful and partial avenues, search for missed methods and identify which requirements remain exposed after the later constructive work. |
 | Arithmetic on short prefix rows | T37 | [T37_scans_01](attempts/T37_scans_01.md) | Compiled, pending replay | Count repeated prefix summands for the actual short-row selection, cap attempts on all paths and connect to the Resource draw schedule. |
 | Simultaneous screened program | T38 | [T38_coord_22](attempts/T38_coord_22.md) | Compiled, pending replay | Prove a complete probability implication from a pilot and the concrete program to simultaneous asymptotic tests, with explicit conditions on the per-cell inputs and the quiet branch. |
-| Review screened confidence and finite inputs | A23 | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) | Pending | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. |
-| Sampling manuscript | W11 | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) | Pending | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. |
-| Finite tapes and joint probability manuscript | W12 | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) | Pending | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. |
-| Complete pathwise arithmetic | T39 | [T39_coord_23](attempts/T39_coord_23.md) | Pending | Combine table, sampler, decoding, gain and payout into one counted execution with a polynomial charge on every path, without assuming typical inputs. |
-| Confidence event for the actual integer program | T40 | [T40_coord_24](attempts/T40_coord_24.md) | Pending | Lift the actual successful tape sets to an array with direct Fourier accuracy on every active cell, finite guarantees with a promised floor and explicit quiet cells. |
-| Path budgets and the stronger probability event | A24 | [A24_chargeaudit_01](attempts/A24_chargeaudit_01.md) | Pending | Challenge the T39 combined arithmetic implementation and T40 confidence event including finite promised separation, general pilot fallback and array claims. |
-| Fresh sampling referee | V11 | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) | Pending | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. |
-| Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | Pending | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
+| Review screened confidence and finite inputs | A23 | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) | Review recorded | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. |
+| Sampling manuscript | W11 | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) | Fresh review | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. |
+| Finite tapes and joint probability manuscript | W12 | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) | Fresh review | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. |
+| Complete pathwise arithmetic | T39 | [T39_coord_23](attempts/T39_coord_23.md) | Compiled, pending replay | Combine table, sampler, decoding, gain and payout into one counted execution with a polynomial charge on every path, without assuming typical inputs. |
+| Confidence event for the actual integer program | T40 | [T40_coord_24](attempts/T40_coord_24.md) | Compiled, pending replay | Lift the actual successful tape sets to an array with direct Fourier accuracy on every active cell, finite guarantees with a promised floor and explicit quiet cells. |
+| Path budgets and the stronger probability event | A24 | [A24_chargeaudit_01](attempts/A24_chargeaudit_01.md) | Review recorded | Challenge the T39 combined arithmetic implementation and T40 confidence event including finite promised separation, general pilot fallback and array claims. |
+| Fresh sampling referee | V11 | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) | In review | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. |
+| Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | In review | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
@@ -305,7 +305,8 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T28–29, T32–33 | sketch | [A19](attempts/A19_runtime_01.md) | Row and path laws, assembly | Exact diagnostics | Pending | Fixed replies |
 | T34 | sketch | [A20](attempts/A20_runtime_02.md) | Unreduced registers and eager gain scans | Exact diagnostics | Pending | Repeated sums charged |
 | T35–37 | sketch | [A21](attempts/A21_costview_01.md) | Radix, counters, full short scans | Exact diagnostics | Pending | External integration excluded |
-| T38 | sketch | [A23](attempts/A23_screenaudit_01.md) | Law of screened program | In progress | Pending | No finite guarantee on quiet cells without a promise |
+| T38 | sketch | [A23](attempts/A23_screenaudit_01.md) | Law of screened program | Exact diagnostics | Pending | No finite guarantee on quiet cells without a promise |
+| T39–40 | sketch | [A24](attempts/A24_chargeaudit_01.md) | Combined counter and completion before projection | Exact arithmetic | Pending | External costs remain separate |
 
 ## Handover
 
@@ -333,9 +334,9 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T28, T29, T32 | [Interval](attempts/T28_interval_01.md), [forward](attempts/T29_table_01.md) and [assembly](attempts/T32_table_02.md) at `dd40e7f` | A19 accepted | Both included in Execution. |
 | T33–34 | [Loop](attempts/T33_coord_20.md), [state](attempts/T34_register_01.md) | A19 and A20 accepted after sharing the observed draws | Recompiled through WorkDeliver and Registers. Joint replay pending. |
 | T35–37 | [Decoder](attempts/T35_radix_01.md), [counters](attempts/T36_coord_21.md), [scans](attempts/T37_scans_01.md) | A21 accepted the schedule model | Separate external costs and implementation estimates from the checked counters. |
-| T38 | [Screened law](attempts/T38_coord_22.md) at `7ecae1c` | A23 in progress | The joint target [Execution](../Statement/Execution.lean) at `33ce96d` covers T27–38. |
+| T38 | [Screened law](attempts/T38_coord_22.md) at `7ecae1c` | A23 accepted with event clarification | The joint target [Execution](../Statement/Execution.lean) at `33ce96d` covers T27–38. |
 | A22 | [Reassessment](attempts/A22_avenues_01.md) | No gap identified in the analytical comparisons | Optional sketches do not count as formal results. Resolve the computation and document the final disposition of each approach. |
-| T39–40 | [Counter](attempts/T39_coord_23.md) and [confidence](attempts/T40_coord_24.md) | A23 identified the difference between screened and successful tape events | Charge each run and track the stronger event before taking the output projection. |
+| T39–40 | [Counter](attempts/T39_coord_23.md) and [confidence](attempts/T40_coord_24.md) | A24 accepted in the stated cost model | [Resolution](../Statement/Resolution.lean) at `97fd3c2` retains all Execution conjuncts, adds the joint event and the complete charged run. Both replays queued. |
 
 ### Active verification queue
 
@@ -344,7 +345,7 @@ The command in each log header is the reproduction command. Use the [pinned envi
 * W1–8 clean repeats passed. W7–8 share a [clean log](logs/clean-rate-oracle-4a2bb88.log). W6 has a [compact log](logs/clean-certified-119f6cb.log) and a [lossless copy](logs/clean-certified-119f6cb.log.gz).
 * The [first Computation replay](logs/computation-4639118.log) at `4639118` succeeded in `.lake/fresh`. Its printed type includes the Sampling and Arithmetic conjunctions. The repeat uses `.lake/validation`.
 * After the Computation export, `.lake/repeats` launches `.lake/clean-second` for four repeat checks. The independent detached checkout `.lake/validation` runs RateAndOracle at `4a2bb88` and Computation at `4639118`. The independent checkout `.lake/recheck` runs Streaming and CostObstruction at `e6d5475`. Inspect `.lake/clean-{rate-oracle,streaming,cost-obstruction,computation}.log`. These use the unchanged verification script and pinned packages. The local launcher `.lake/replay-one` uses a shared lock from build through export. There is no swap. Avoid concurrent large exports. Do not count partial logs or individual .olean files as evidence of a replay.
-* The queued Execution check at `33ce96d` had not started and its waiter was withdrawn to include the T39–40 extension in the same export. Keep the complete existing [Execution](../Statement/Execution.lean) theorem in the joint target. First use `.lake/fresh`, then repeat in `.lake/validation` after clean Computation. The existing independent repeats are unaffected.
+* While the original Execution check was still waiting for the lock it was superseded by [Resolution](../Statement/Resolution.lean), including the whole type of [Execution](../Statement/Execution.lean) and T39–40. At `97fd3c2` use `bash scripts/verify.sh theorem Statement.Resolution MinimaxTesting.resolution`. The launcher `.lake/resolve-joint` uses the detached checkout `.lake/fresh` for the first run after previous exports, then `.lake/validation` for a separate repeat following both Resolution and clean Computation. The logs are `.lake/resolution.log` and `.lake/clean-resolution.log`. A low-priority Lake build at the same clean revision can populate the cache while the other checkout is compiling. This build alone counts for no verification.
 
 ## Manuscripts and final review
 
@@ -360,5 +361,7 @@ The command in each log header is the reproduction command. Use the [pinned envi
 | [Exact queries](manuscripts/exact-queries.md) revised at `b30b89c` | [I7](attempts/I7_coord_04.md) | None | [V8](attempts/V8_referee_08.md) | [Clean repeat](logs/clean-rate-oracle-4a2bb88.log) | V8 accepted corrections | Validated |
 | [Optimizer](manuscripts/optimizer.md) at `07789c2` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | V9 accepted corrections | Pending repeat |
 | [Query cost](manuscripts/query-cost.md) revised at `5c9de2f` | [W10](attempts/W10_cost_01.md), [joint type](../Statement/CostObstruction.lean) | None | [V10](attempts/V10_referee_10.md) | Queued at `e6d5475` | V10 accepted | Pending repeat |
+| [One-observation sampling](manuscripts/sampling.md) at `f7e021a` | [W11](attempts/W11_samplingpaper_01.md), [Computation](../Statement/Computation.lean) | None | [V11](attempts/V11_samplecheck_01.md) | Queued at `4639118` | Review in progress | Pending |
+| [Finite tapes](manuscripts/tapes.md) at `d930a05` | [W12](attempts/W12_tapepaper_01.md), [Computation](../Statement/Computation.lean) | None | [V12](attempts/V12_tapecheck_01.md) | Queued at `4639118` | Review in progress | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
