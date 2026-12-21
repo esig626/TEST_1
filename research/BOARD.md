@@ -35,6 +35,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | P1 | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. | Active | coord | [P1_coord_01](attempts/P1_coord_01.md) |
 | T5 | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. | Active | construct | [T5_construct_04](attempts/T5_construct_04.md) |
 | V2 | Review the two verified results in moments.md at 9c33f75. | Active | referee | [V2_referee_02](attempts/V2_referee_02.md) |
+| C1 | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. | Active | cert | [C1_cert_01](attempts/C1_cert_01.md) |
 
 ## Research avenues
 
@@ -70,6 +71,7 @@ During research, add each distinct approach as it is identified, including those
 | Accuracy for approximate scores | P1 | [P1_coord_01](attempts/P1_coord_01.md) | Pending | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
 | Explicit radial cutoff | T5 | [T5_construct_04](attempts/T5_construct_04.md) | Pending | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. |
 | Fresh referee for moment theorem | V2 | [V2_referee_02](attempts/V2_referee_02.md) | Pending | Review the two verified results in moments.md at 9c33f75. |
+| Single-observation zero and scale tests | C1 | [C1_cert_01](attempts/C1_cert_01.md) | Pending | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
