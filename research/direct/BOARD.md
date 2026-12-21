@@ -61,6 +61,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | Pending | Seek joint polynomial work or identify the structural bottleneck in the finite alphabet algorithm. Preserve full common optimisation. | pending independent audit |
 | [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | 06a–e sketch | Finite-alphabet cost audit. Correct dyadic storage by one bit per factor. | D1-06 audit |
 | [D3-14](attempts/D3-14.md) | D3 | scope | 2026-12-22, 5feb443 | Pending | Check D1-07 and its single-law scale cutoff, and review the D4-04 conditional theorem when published. | independent of coordinator |
+| [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | Pending | Prove an analytical expression count for T2 with a concrete single-letter input interface. Keep implementation obligations separate. | pending D3 |
 
 ## Research avenues
 
