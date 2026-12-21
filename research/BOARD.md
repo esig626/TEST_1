@@ -98,6 +98,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T25 | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. | Active | tapes | [T25_tapes_01](attempts/T25_tapes_01.md) |
 | W9 | Write a manuscript from the verified Streaming theorem including exact hypotheses, proof maps and the mathematical distinction between conditional concentration and unconditional estimation. | Active | optimizer | [W9_optimizer_01](attempts/W9_optimizer_01.md) |
 | T26 | Construct a bounded decision tree for every positive-scale cell whose output law is exactly the capped recursion. Prove a fixed upper bound on the fair bit budget. | Active | coord | [T26_coord_16](attempts/T26_coord_16.md) |
+| A16 | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. | Active | execution | [A16_execution_01](attempts/A16_execution_01.md) |
 
 ## Research avenues
 
@@ -196,6 +197,7 @@ During research, add each distinct approach as it is identified, including those
 | Operational meaning of adaptive finite random tapes | T25 | [T25_tapes_01](attempts/T25_tapes_01.md) | Pending | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. |
 | Verified normalized proposal, finite optimization and quantization | W9 | [W9_optimizer_01](attempts/W9_optimizer_01.md) | Pending | Write a manuscript from the verified Streaming theorem including exact hypotheses, proof maps and the mathematical distinction between conditional concentration and unconditional estimation. |
 | Realization of the complete sampler on finite tapes | T26 | [T26_coord_16](attempts/T26_coord_16.md) | Pending | Construct a bounded decision tree for every positive-scale cell whose output law is exactly the capped recursion. Prove a fixed upper bound on the fair bit budget. |
+| Audit realization of probability and output laws | A16 | [A16_execution_01](attempts/A16_execution_01.md) | Pending | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
