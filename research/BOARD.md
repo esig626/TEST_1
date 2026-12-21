@@ -6,7 +6,7 @@
 
 ## Work available
 
-When research begins, assign T1 and I1 to different agents at the outset. Run both in parallel. I2 examines what information would resolve any obstruction. Each claim goes to an auditor independent of its authors.
+T1 and I1 started in parallel in separate contexts. I2 examines what information would resolve each obstruction. Each claim goes to an auditor independent of its authors.
 
 | ID | Question or deliverable | State | Agent | Attempt records |
 | --- | --- | --- | --- | --- |
@@ -18,6 +18,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Active | coord | [L1_coord_01](attempts/L1_coord_01.md) |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Active | coord | [N1_coord_01](attempts/N1_coord_01.md) |
 | T2 | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. | Active | coord | [T2_coord_01](attempts/T2_coord_01.md) |
+| A1 | Review T1, I1, I2, realization and finite transfer at their recorded revisions. | Active | audit | [A1_audit_01](attempts/A1_audit_01.md) |
 
 ## Research avenues
 
@@ -33,6 +34,10 @@ During research, add each distinct approach as it is identified, including those
 | Linear grids and uniform success floor | L1 | [L1_coord_01](attempts/L1_coord_01.md) | Pending | Determine rate sets for the linear grid and the subexponential squeeze. |
 | Adaptive integration and sampling | T2 | [T2_coord_01](attempts/T2_coord_01.md) | Pending | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. |
 | Clipped Chernoff tilt | I2 | [I2_obstruction_02](attempts/I2_obstruction_02.md) | Pending | Recover linear error exponents and compare exponential rates. |
+| Identical scalar mixture with different success exponents | I1.1 | [obstruction](attempts/I1_obstruction_01.md) | Sketch | Audit optimization and matching |
+| Survival counts and moment matching | I1.2 | [obstruction](attempts/I1_obstruction_01.md) | Sketch | Check both triangular arrays |
+| Adaptive scalar queries and precision | I1.3–4 | [obstruction](attempts/I1_obstruction_01.md) | Sketch | Compare the oracle with T1 and T2 |
+| Independent attack and literature review | A1 | [A1_audit_01](attempts/A1_audit_01.md) | Pending | Review T1, I1, I2, realization and finite transfer at their recorded revisions. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
@@ -54,6 +59,10 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 | Claim and record | Claim label | Independent auditor | Derivation, challenge and sources | Independent computation, if applicable | Lean declaration, axiom audit and independent replay | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
+| T1-A–F at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
+| I1.1–4 at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
+| I2.1–3 at `6f558f6` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
+| E1/L1 realization and N1 transfer at `c815492` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
 
 ## Handover
 
