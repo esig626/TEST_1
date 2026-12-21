@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,30 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Prove explicit joint polynomial bounds for precision, queries, memory widths and work counters, separating the costs of external one-letter access. |
 | Dependencies and their verification status | T19–20 precision, T28–29 and T32–35 implementation costs. Pending full verification. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T36-P, sketch.** [ResourcePoly](../../Statement/ResourcePoly.lean) and [ResourceShape](../../Statement/ResourceShape.lean) at `1f24cdb` prove closure under sums, products, fixed powers, binary widths and polynomial substitutions. An input $a=(n,M,b,K,Q)$ may be replaced by the simultaneous schedule with confidence parameter $2Kn(n+1)M(M+1)$ and accuracy parameter $440M^3+Q$. The pilot substitution also replaces b by $\ell(4M)+n^2+b$ where the original b now represents tolerance bits. [ResourceSchedule](../../Statement/ResourceSchedule.lean) at `764983a` and [ResourceBounds](../../Statement/ResourceBounds.lean) at `d6675dd` give an explicit sum of the budgets for these three schedules, including $M^2$ pilot replies of $\ell(4M)+n^2+b+2$ bits. Initially those two factors were charged separately. [A21](A21_costview_01.md) identified the missing product.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T36-C, sketch.** The setup, calls and slot inequalities include all off-diagonal pairs and the terminal scan. The first setup inequality proof omitted nonnegativity of $nd$ when collecting residual terms. Adding that fact fixed the proof without changing a budget. Caps for the gain and integer widths cover the full scan version of [T34](T34_register_01.md). [ResourcePay](../../Statement/ResourcePay.lean) at `41e65db` bounds both products in the truncated subtraction and the final numerator and positive denominator whenever the program completes. The required upper bound on the pool total is `Table.PoolSpec.le`. Its use requires the fixed replies in T33. One cannot reject a long execution simply because its estimate is inaccurate.
 
-## Attempt history
+## Cost model and tightness
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+Let $U=(d+1)^2$, $V=(nd+1)^2$ and $g(v)=v(2+\ell(v))$. The explicit budgets consist of the following quantities.
 
-## Tightness and cost
+* Preparation reserves $M^2[3U+(n+2)V+1]+4(nd+1)+n+1$ slots. Add $2M^2nVU+4(nd+1)+n+s+M+2$ to this for the setup charge. Prefix calls and random bits have the separate [T33](T33_coord_20.md) bounds.
+* For each of N iterations use $g(M^2)+g(V)+ng(U)+nM\ell(d+2)+(2n+2)(R+1)$ for row summands, interval search and capped choices. Add $Mn(d+M+20)$ for [T35](T35_radix_01.md), $100(M+1)^4(\ell(MQ^2)+1)$ for gain arithmetic and one for the iteration. [T37](T37_scans_01.md) follows the actual short-row calls, including an aborted run.
+* With $L=\ell(2M^2Q^4)$ the main width terms are $1+4(M+2)^2[L(N+1)+B]$ for trial arithmetic and $L[N(N+1)+N+1]+1$ for the accumulator. See [`operandBits`](../../Statement/ResourceSchedule.lean) for the sum P including indices and the other widths. The unit budget adds preparation, calls, all iterations, tape length and P. The work schedule multiplies units by $P^2$ and the storage schedule multiplies the number of retained integer slots by P and adds the padded tape.
+* The checked assertions concern explicit counters, arithmetic identities and polynomial functions. Interpreting them as big-O bit costs assumes random access to packed arrays, shared forward tables, row indices computed arithmetically, bounded-size control operations and schoolbook arithmetic on the stated widths. External oracle computation, memory internal to that oracle, Lean elaboration and materializing a tree of all outcomes are excluded. Nothing here measures compiled machine time. A prefix request includes the pair, grid, precision and integer index. Fixed accurate dyadic replies are needed, chosen before the random tape. The pilot comparison uses dyadic replies too for the bit interpretation.
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+For some single k the sum is bounded by $(n+M+b+K+Q+2)^k$ even after both substitutions. Thus the upper bounds become $(n+\lceil e^{n\gamma}\rceil+b+K+Q+2)^k$ and $(n+\lceil n\gamma\rceil+b+K+Q+2)^k$. With polynomial auxiliary inputs the first is exponential in n and the second polynomial for fixed $\gamma>0$. Arbitrary b can dominate either. See A21 for more detailed schedule diagnostics. The constants can make even tiny cells infeasible. The law-based formula remains [W4](../manuscripts/fourier.md). Neither a fixed-precision test of zero nor a universal exact oracle algorithm follows. [W5](../manuscripts/precision.md) gives the relevant limitation.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+The four tests, original mixture gap and finite confidence qualifications are those of [T33](T33_coord_20.md) on both grids. The budget theorem itself does not prove an approximation guarantee. [T38](T38_coord_22.md) separates scale-free tests 2–4 from the promised finite branch.
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+## Audit, formal verification and outcome
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+| Claim | Exact checked target in source | Review and verification |
+| --- | --- | --- |
+| T36-P,C | [`Resource.Input.measured : Measured`](../../Statement/ResourceBounds.lean) at `d6675dd` | [A21](A21_costview_01.md), compiled |
+| T36-C | [`Resource.Input.payment : Payment`](../../Statement/ResourcePay.lean) at `41e65db` | [A21](A21_costview_01.md), compiled |
 
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Both are conjuncts of [`MinimaxTesting.execution`](../../Statement/Execution.lean) at `33ce96d`. Run `bash scripts/verify.sh theorem Statement.Execution MinimaxTesting.execution` with the [pinned tools](../ENVIRONMENT.md). Axiom and independent replay pending.
