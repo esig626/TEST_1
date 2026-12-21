@@ -1,0 +1,11 @@
+PASS all-A and success
+PASS private mass
+PASS slope and total
+PASS tail bound
+PASS Taylor
+PASS power loss
+PASS strict gap
+PASS small orders
+PASS vertex
+PASS requested accuracy
+exit 0

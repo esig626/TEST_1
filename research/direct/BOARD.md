@@ -33,17 +33,17 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-01](attempts/D1-01.md) | D1 | construction | 2026-12-22, 5e18339 | 01a–d sketch | Clipped Fourier inversion. Uniform stopping and joint cost unresolved. | D3-04 |
 | [D2-01](attempts/D2-01.md) | D2 | impossibility | 2026-12-22, 5e18339 | I1–6 sketch | Finite output obstruction only. Continue with D2-02. | D3-04 |
 | [D1-02](attempts/D1-02.md) | D1 | coordinator | 2026-12-22, 30661d8 | T1-sketch | Exact transformed law. Audit inversion and cost separately. | D3 pending |
-| [D3-01](attempts/D3-01.md) | D3 | coordinator | 2026-12-22, 547a3f1 | Pending | Audit the requested sources, Sibson and product restrictions. Follow connections to transform inversion. | second reading pending |
-| [D3-02](attempts/D3-02.md) | D3 | coordinator | 2026-12-22, 01b81f3 | Pending | Audit the supplied fixed-mixture checks including the cell obstruction. Track the effect of optimisation. | second reading pending |
-| [D3-03](attempts/D3-03.md) | D3 | coordinator | 2026-12-22, d396206 | Pending | Audit the tangent restriction for both directions. Test whether the loss admits a signed residual correction. | second reading pending |
-| [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | Pending | Audit D1-01 and D2-01 independently. Check the supplied diagnostics and primary references independently of the coordinator. | independent of D1 and D2 |
-| [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | Pending | Test convexity and duality for the order optimisation after D1-01. Control the cost of the fully optimised constraint. | pending independent audit |
+| [D3-01](attempts/D3-01.md) | D3 | coordinator | 2026-12-22, 547a3f1 | L1 sketch | Source audit. Verdú equation locator indirect. | D3-04 |
+| [D3-02](attempts/D3-02.md) | D3 | coordinator | 2026-12-22, 01b81f3 | B3 sketch | Fixed mixture loss and a completion with equal optimised values. | D3-04 |
+| [D3-03](attempts/D3-03.md) | D3 | coordinator | 2026-12-22, d396206 | C2 sketch | Optimised product tangents have strict residuals in both directions. | D3-04 |
+| [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | A1 B1 B2 C1 sketch | Reviewed 01a–d and I1–6. Clipping can cost exponentially even at fixed M. | D3-01 to D3-03 |
+| [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | 03a–d sketch | Conditional grid reduction. Exponential weight search and inner estimates remain. | pending D3 |
 | [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | J1–4 sketch | Total variation obstruction. Check the numerical side conditions and derivatives. | D3-06 |
 | [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | T1-sketch | Check value_eq. No cost claim. | D3 pending |
 | [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | Pending | Control forward tails at boundary weights with order slack. Seek certified termination for D1-03. | pending separate D3 |
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | Pending | Test D2-02 under convergence of joint data and all one-observation pair moments. Seek continuity or a surviving obstruction. | pending D3 |
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | Pending | Check the exact Lean type and derivation for D4-01 and D1-02 at 82dd235. Challenge hidden computations in the inverse and cost. | independent review of T1 |
-| [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | Pending | Rederive J1–4 from D2-02 and check numerical side conditions by integer arithmetic. | independent of D2 |
+| [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | J-audit sketch | Independent integer certificates and full-weight checks of J1–4. | D2-02 audit |
 | [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | Pending | Replace the implicit inverse of D1-02 with an explicit regularised Fourier integral using sufficient densities. Track precision and costs. | pending independent review |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | Pending | Test discontinuities at n=2 while preserving all single-observation mixture moments. Probe correlations of rare likelihood drops. | pending independent review |
 
