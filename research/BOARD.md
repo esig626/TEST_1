@@ -123,6 +123,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A23 | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. | Active | screenaudit | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) |
 | W11 | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. | Active | samplingpaper | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) |
 | W12 | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. | Active | tapepaper | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) |
+| T39 | Combine table, sampler, decoding, gain and payout into one counted execution with a polynomial charge on every path, without assuming typical inputs. | Active | coord | [T39_coord_23](attempts/T39_coord_23.md) |
 
 ## Research avenues
 
@@ -246,6 +247,7 @@ During research, add each distinct approach as it is identified, including those
 | Review screened confidence and finite inputs | A23 | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) | Pending | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. |
 | Sampling manuscript | W11 | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) | Pending | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. |
 | Finite tapes and joint probability manuscript | W12 | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) | Pending | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. |
+| Complete pathwise arithmetic | T39 | [T39_coord_23](attempts/T39_coord_23.md) | Pending | Combine table, sampler, decoding, gain and payout into one counted execution with a polynomial charge on every path, without assuming typical inputs. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
