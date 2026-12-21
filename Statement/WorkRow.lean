@@ -52,7 +52,8 @@ theorem pick_then [Fintype ι] (e : Fin C ≃ ι) (w : ι → ℕ)
       exact (hc i (h₁ x i hh)).2 f
 
 def observe {β : Type} (g : α → β) (a : σ → Result α) (x : σ) : Result β :=
-  ((a x).1.map g,(a x).2)
+  let r := a x
+  (r.1.map g,r.2)
 
 omit [Nonempty σ] in
 theorem Runs.map {β : Type} (g : α → β) {a : σ → Result α} {L : (α → ℝ) → ℝ}
@@ -62,7 +63,7 @@ theorem Runs.map {β : Type} (g : α → β) {a : σ → Result α} {L : (α →
   rw [← h.2]
   apply congrArg mean
   funext x
-  unfold observe
+  simp only [observe]
   cases (a x).1 <;> rfl
 
 end

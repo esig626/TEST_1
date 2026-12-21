@@ -1,0 +1,33 @@
+$ bash scripts/verify.sh theorem Statement.Certified MinimaxTesting.Experiment.certified
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+119f6cb6e37431160599e810df9c12c17068fc8576dab0bb86c496c3776e1fec
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [5440/5484] Replayed Statement.PowerScalar
+warning: Statement/PowerScalar.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+[Excerpt. The full unmodified output is in clean-certified-119f6cb.log.gz. SHA-256 after decompression follows.]
+08b66d4af717de253d838d66401f4a15f190aeccb8f449b5783e43585d3b9cb3
+[End of excerpt notice. Audit and replay messages follow.]
+Build completed successfully (6590 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Experiment.certified in Statement.Certified depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl _private.Init.Grind.Ring.Kronecker.0.Lean.Grind.CommRing.PPoly.natAbs_coeff_le._proof_1_3: lean4lean took 1024
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 2251
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1568
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 1489
+[anonymous]:thmDecl MeasureTheory.hasFDerivAt_convolution_right_with_param: lean4lean took 1079
+[anonymous]:thmDecl VectorFourier.hasFTaylorSeriesUpTo_fourierIntegral: lean4lean took 1214
+[anonymous]:thmDecl ContinuousMultilinearMap.hasFTaylorSeriesUpTo_iteratedFDeriv: lean4lean took 1441
+[anonymous]:thmDecl VectorFourier.norm_iteratedFDeriv_fourierPowSMulRight: lean4lean took 1293
+[anonymous]:thmDecl VectorFourier.fourierIntegral_iteratedFDeriv: lean4lean took 1551
+checked 53564 declarations
+Replayed MinimaxTesting.Experiment.certified in both kernels. Audit its mathematical scope separately.
+exit=0
