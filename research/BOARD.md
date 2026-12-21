@@ -72,6 +72,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I16 | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. | Active | agree | [I16_agree_05](attempts/I16_agree_05.md) |
 | A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Active | online | [A10_online_01](attempts/A10_online_01.md) |
 | W7 | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. | Active | coord | [W7_coord_07](attempts/W7_coord_07.md) |
+| W8 | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. | Active | coord | [W8_coord_08](attempts/W8_coord_08.md) |
 
 ## Research avenues
 
@@ -144,6 +145,7 @@ During research, add each distinct approach as it is identified, including those
 | Precision failure along both growth paths | I16 | [I16_agree_05](attempts/I16_agree_05.md) | Pending | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. |
 | Independent online and quantization review | A10 | [A10_online_01](attempts/A10_online_01.md) | Pending | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. |
 | Threshold and boundary manuscript | W7 | [W7_coord_07](attempts/W7_coord_07.md) | Pending | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. |
+| Exact query manuscript | W8 | [W8_coord_08](attempts/W8_coord_08.md) | Pending | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
