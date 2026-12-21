@@ -75,6 +75,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-10](attempts/D1-10.md) | D1 | construction | 2026-12-22, 45475e2 | Pending | Test the signed-direction compression route from D7-01 V1 with a certified tail cutoff. Address power amplification and uniform optimisation. | pending D3 |
 | [D3-19](attempts/D3-19.md) | D3 | scope | 2026-12-22, e168ff4 | Pending | Check V1 and V2 in D7-01 and D2-07 against the papers cited. Assess alternative compression and endpoint implications. | independent of avenues reviewer |
 | [D1-11](attempts/D1-11.md) | D1 | coordinator | 2026-12-22, 45e8f03 | Pending | Price the T2 bounded body directly by finite Fourier approximation. Use a separate charged tail estimate to bound its regularisation error in the correct direction. | pending D3 |
+| [D3-20](attempts/D3-20.md) | D3 | impossibility | 2026-12-22, a8258fc | Pending | Audit D1-10 once published. Check the uniform relative secant bounds and what fails at unbounded ratios. | independent of D1 |
 
 ## Research avenues
 
