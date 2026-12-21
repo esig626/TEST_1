@@ -101,6 +101,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A16 | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. | Active | execution | [A16_execution_01](attempts/A16_execution_01.md) |
 | V9 | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. | Active | referee | [V9_referee_09](attempts/V9_referee_09.md) |
 | T27 | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. | Active | coord | [T27_coord_17](attempts/T27_coord_17.md) |
+| T28 | Exhibit and verify a full-code prefix lookup using only two cached endpoints plus logarithmically many CDF calls for each retained letter row, with exactly the desired law. | Active | interval | [T28_interval_01](attempts/T28_interval_01.md) |
 
 ## Research avenues
 
@@ -202,6 +203,7 @@ During research, add each distinct approach as it is identified, including those
 | Audit realization of probability and output laws | A16 | [A16_execution_01](attempts/A16_execution_01.md) | Pending | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. |
 | Fresh referee for optimizer manuscript | V9 | [V9_referee_09](attempts/V9_referee_09.md) | Pending | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. |
 | Accuracy relative to the original Fourier score | T27 | [T27_coord_17](attempts/T27_coord_17.md) | Pending | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. |
+| Implicit integer lookup for large rows | T28 | [T28_interval_01](attempts/T28_interval_01.md) | Pending | Exhibit and verify a full-code prefix lookup using only two cached endpoints plus logarithmically many CDF calls for each retained letter row, with exactly the desired law. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
