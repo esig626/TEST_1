@@ -17,3 +17,5 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 **Proved within the mapped scope of R2, RateAndOracle first conjunct.** [Manuscript](../manuscripts/boundaries.md) drafted at `5752cc9` after [the joint replay](../logs/rate-oracle-f2b5fa1.log) at `f2b5fa1`. The source and declaration mapping appears in the draft. No numerical output is used. Mathematical reviews [A6](A6_exact_01.md) and [A7](A7_scope_01.md) apply to the respective components.
 
 Fresh [referee record](V7_referee_07.md). Coordinator clean repetition queued at `4a2bb88` with `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` in the pinned environment. Validation pending.
+
+The fresh referee accepted the revised manuscript at `89c35fb`. An endpoint on the opposite side can give an isolated point in either limiting set. The manuscript now gives the exact unions and conditions for interval thresholds. Clean validation pending.
