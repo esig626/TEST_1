@@ -45,7 +45,7 @@ Choose $\tau=2^{-(a+bn)}$, $a=\lceil\log_2(32M+8)\rceil$. The following rational
 
 * Take $N=M+1+\lceil2M/\tau\rceil$, $\eta=\tau/(4A)$, $k=\lceil p/\eta^p\rceil$. Then $M/(N-M)\le\tau/2$.
 * Put $h=(p^k-1)/(p-1)$ and $D=p^{k-1}$. Since $p\ge4$, after degree one each recurrence multiplies the degree by p. Coefficients have denominator dividing $p^h$ by $h_{j+1}=ph_j+1$. The coefficient norm satisfies $1+C_{j+1}\le3(1+C_j)^p$, whence $1+C_k\le3^h$.
-* Take $P=\lceil\log_2((n+1)3^h/\eta)\rceil$. Request each integral to $P+1$ fractional bits and round to the closest multiple of $2^{-P}$, clipping to the unit interval. Then $\rho=2^{-P}$ suffices. Ceiling logarithms can use integer comparison.
+* Take $P=\lceil\log_2((n+1)3^h/\eta)\rceil$. Request a dyadic reply on the $2^{-(P+1)}$ grid within $2^{-(P+1)}$ of the integral, with $O(P+1)$ bits. Charge the cost of conversion from longer representations to the oracle. Round to the closest multiple of $2^{-P}$, clipping to the unit interval. Then $\rho=2^{-P}$ suffices. Ceiling logarithms can use integer comparison.
 
 Let $L=\sum_{j=0}^D M^j$ and $G=(N+1)^M$. Stream all G counts, retaining one minimum and storing L dyadic answers, independent of the weights. For a count vector of positive sum s, a common denominator of its objective divides $p^h s^{pD}2^{Pn}$. For uniform weights take $s=M$. Thus a conservative operand length including cross multiplication for comparison is
 

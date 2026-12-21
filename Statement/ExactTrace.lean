@@ -29,7 +29,8 @@ theorem Plan.trace (P : Plan d k) (o : Query d → ℝ) :
     rw [Plan.run, Plan.run, h]
     exact hu b fun j => by simpa using hb j.succ
 
-/-- Any procedure has the same output at two different risk scales.
+/-- Any procedure has the same output on a pair obeying the ratio inequality below.
+For 0 < c ≤ 1 the two risks must then be distinct.
 The public levels r are fixed before P is chosen. -/
 theorem blind_trace {c : ℝ} (hc : 0 < c)
     (hk : 2 * ((k : ℝ) + 2) < c * (d : ℝ)) :
