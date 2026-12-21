@@ -20,6 +20,7 @@
 | T17-R | At $\eta=1/Q$, $Q\ge1$ integral, take the largest tick $k_i\in[0,M Q^2]$ with $k_i/Q\le\mathrm{gain}(u(w),z)_i$. Pull $k/Q$ by T10. The resulting $G$ is nonnegative for all inputs (default tick zero if none pass). For nonnegative $z$ it lies below the true pulled gain with gap at most $1/Q$ and is at most $M Q$. | sketch | [GainRound](../../Statement/GainRound.lean) | T17-T |
 | T17-I | Under T17-R let $w_i=a_i/d$, $z_i=b_i/e$ with natural $a_i,b_i$ and positive integers $d,e$. The integer algorithm below returns the exact numerator of $G_i$ on denominator $M Q^2$. | sketch | [GainInteger](../../Statement/GainInteger.lean) | T17-T, T17-R |
 | T17-U | With T17-I, the update and score below equal T11's step and cost at $\alpha=1/(M Q^2)$. From integer weights initially one, at step $t$ the sum of integer weights is positive and at most $M(2M^2Q^4)^t$. | sketch | [GainTransition](../../Statement/GainTransition.lean) | T17-I |
+| T17-S | If $V\ge\max(2,M,Q,d,\max_i b_i)$ and each $a_i\le d$, the two powered sides for each tested $k$ are bounded by $V^{4p^2}$. The traced search returns the same result, records one test per digit and only tests $k<2^{1+\lfloor\log_2(MQ^2)\rfloor}$. | sketch | [GainSize](../../Statement/GainSize.lean) | Integer definitions from T17-I |
 
 Put $p=M+2$, $x_j=w_j z_j$, $S=\sum_j x_j^p$, $H=\sum_{i\ne j}\min(z_i,z_j)/2$ and $b=z_i-tH$. For $H=0$ accept exactly $t\le0$. For $H>0$ accept exactly
 $$0\le b \quad\text{and}\quad z_i^p x_i^{p(p-1)}\le b^p S^{p-1}.$$
@@ -35,6 +36,8 @@ This multiplies the comparison before powering by $2Q e$ and uses homogeneity of
 
 Given $d=\sum_i a_i$, set $a_i'=a_i(M^2Q^4+C_i)$ and $d'=\sum_i a_i'$. This multiplies $w_i(1+\alpha G_i)$ by $d M^2Q^4$ before renormalization. The stage cost is $\sum_i a_i C_i/(d M Q^2)$. T17-R gives $0\le C_i\le M^2Q^3$, so $0<d'\le 2 d M^2Q^4$. Iterate along any sequence of represented samples, without a distributional hypothesis.
 
+For T17-S, $M(Q-1)+1\le M Q$ implies $X_i\le V^4$. Also $Y\le V^3$, $A_i\le V^3$, $S_X\le V^{4p+1}$ and $kY\le V^7$ because every trial has $k<2 M Q^2$. The larger exponent bound after multiplication is $3p+(4p+1)(p-1)=4p^2-1$. Natural subtraction truncates when the sign check fails, which keeps the upper bound valid on those trials too.
+
 ## Attempt history
 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
@@ -43,6 +46,7 @@ Given $d=\sum_i a_i$, set $a_i'=a_i(M^2Q^4+C_i)$ and $d'=\sum_i a_i'$. This mult
 | 2026-12-21 from `9eb03e5` | Rounded each raw gain down at spacing $1/Q$ and applied the pull. | `bash .lake/obj GainRound` exited 0 after specifying the predicate in `Nat.findGreatest` lemmas and replacing a missing division lemma. | An executable integer formula remains. | All three hypotheses of [online_risk](../../Statement/SamplingRisk.lean) on $G$ obtained. |
 | 2026-12-21 from `4c73fef` | Cleared denominators, then replaced the maximum over real comparisons by a binary search using only natural arithmetic. | `bash .lake/obj GainInteger` exited 0 after specifying the rewrites on the right of the threshold equivalence. | Need bounds on integer sizes, including changing weights. | Exact rational evaluation and finite search hold even for one label. |
 | 2026-12-21 from `284a23f` | Connected integer update and stage cost to the real recurrence on arbitrary sample paths. | `bash .lake/obj GainTransition` exited 0 after directing the power recurrence rewrite to the step count. | Test operand sizes and joint replay target pending. | Explicit denominator bound. |
+| 2026-12-21 from `dfcd81b` | Bounded the test operands and instrumented the number and range of threshold trials. | `bash .lake/obj GainSize` exited 0 after resolving natural-power rewrites and lower-bound arithmetic. | Prepare joint replay. | Explicit search length and product bounds. |
 
 ## Tightness and cost
 
