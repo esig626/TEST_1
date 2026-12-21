@@ -115,6 +115,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T34 | Bound all intermediate integer registers of Work.advance and count the gain evaluation operations or calls on the actual finite path. | Active | register | [T34_register_01](attempts/T34_register_01.md) |
 | A20 | Extend A19 to the T34 reachable-state invariants, arithmetic and operation counts, including all completed prefixes before rejection. | Active | runtime | [A20_runtime_02](attempts/A20_runtime_02.md) |
 | T35 | Verify the cost and explicit digit formula of an efficient ordered decoder for each pair and the integer data passed to Work.advance. | Active | radix | [T35_radix_01](attempts/T35_radix_01.md) |
+| T36 | Prove explicit joint polynomial bounds for precision, queries, memory widths and work counters, separating the costs of external one-letter access. | Active | coord | [T36_coord_21](attempts/T36_coord_21.md) |
 
 ## Research avenues
 
@@ -230,6 +231,7 @@ During research, add each distinct approach as it is identified, including those
 | Registers and stage arithmetic | T34 | [T34_register_01](attempts/T34_register_01.md) | Pending | Bound all intermediate integer registers of Work.advance and count the gain evaluation operations or calls on the actual finite path. |
 | Register and full path audit | A20 | [A20_runtime_02](attempts/A20_runtime_02.md) | Pending | Extend A19 to the T34 reachable-state invariants, arithmetic and operation counts, including all completed prefixes before rejection. |
 | Effective radix decoding | T35 | [T35_radix_01](attempts/T35_radix_01.md) | Pending | Verify the cost and explicit digit formula of an efficient ordered decoder for each pair and the integer data passed to Work.advance. |
+| Polynomial resource envelopes | T36 | [T36_coord_21](attempts/T36_coord_21.md) | Pending | Prove explicit joint polynomial bounds for precision, queries, memory widths and work counters, separating the costs of external one-letter access. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
