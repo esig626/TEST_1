@@ -44,14 +44,14 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | K1–3 sketch | TV and pairwise moment discontinuity. Mixture moments survive. | D3-07 |
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | T1 sketch | Exact type at 82dd235 confirmed. Inverse not costed. | D4-01 audit |
 | [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | J-audit sketch | Independent integer certificates and full-weight checks of J1–4. | D2-02 audit |
-| [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | Pending | Replace the implicit inverse of D1-02 with an explicit regularised Fourier integral using sufficient densities. Track precision and costs. | pending independent review |
+| [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | T2 sketch | Bounded ratio inversion. Evaluation precision and tail control open. | pending D3 |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | L1–3 sketch | Two draws, fixed one-law mixture moment convergence. Richer tests survive. | D3-09 |
 | [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | K1–3 sketch | Independent script and audit. | D2-03 audit |
-| [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | Pending | Audit 03a–d in D1-03. Check order and weight meshes for both endpoints and hidden work. | independent of D1 |
-| [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | Pending | Give D1-05 explicit inversion using positive perturbations of log densities, smooth Fourier tests and an extended monotone limit. | pending D3 |
-| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | Pending | Prove extended density formula for the two directions of D1-05. Include singularity and divergence without finiteness assumptions on moments. | scope or independent third party |
-| [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | Pending | Test computability of the D2-04 family and one-observation access. Preserve distinctions between represented input models and the full brief. | pending D3 |
-| [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | Pending | Audit D2-04 and independently reproduce its rational inequalities. | independent of D2 |
+| [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | 03a–d sketch | Checked margins at both endpoints. Inner enclosures still required. | D1-03 audit |
+| [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | T2 sketch | Locally elaborated explicit_eq. Run the audit and replays. | pending D3 |
+| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | energy sketch | Checked locally. Included in T2 dependencies. | pending D3 |
+| [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | N1–4 sketch | Computable law descriptions and non-effective single-letter tests distinguished. | pending D3 |
+| [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | L1–3 sketch | Independent integer checks. Scope restriction remains. | D2-04 audit |
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | Pending | Check D1-04 compressed certificates, the oracle and actual costs. | independent of D1 |
 | [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | Pending | Control log-grid dependence on n and precision via local interpolation and finite moments. Track exponential dependence on M and support queries. | pending D3 |
 
