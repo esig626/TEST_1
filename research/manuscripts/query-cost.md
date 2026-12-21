@@ -157,7 +157,7 @@ Indeed $|h|\le sU|h|$. Apply (8) to an orthonormal basis of $\{\mathbf1_G h:h\in
 $$
 |(A-U)(\mathbf1_G h)|\le c\,U|h|,\qquad c=D\sqrt{\delta/\eta}.
 $$
-Hahn–Banach extends this functional on $H$ to a signed vector $\alpha$ with $|\alpha(x)|\le cU(x)$ by testing singletons. Define
+Hahn–Banach extends this functional on $H$ to a signed vector $\alpha$ with $\alpha(x)\le cU(x)$ by testing singletons. Define
 $$
 P=\frac{\mathbf1_G(A-U)+(1+c)U-\alpha}{1+c}.
 $$
