@@ -18,10 +18,10 @@ The new results in this record are labeled `sketch` until the project verificati
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| I3-F | For all $n\ge1,M\ge2$ there exist experiments A and B' on $\mathbb N$ with $k=\lceil\sqrt M\rceil$, $U_A=U_{B'}=S_{B'}=1/k$, $1/M\le S_A\le2/M$ and $U_A\le\sqrt{2/M}$. | sketch | `Gap.matched` and `Gap.Matched` | F1, Realization |
-| I3-R | A single pair of arrays satisfies I3-F at every admissible cell. For every $\gamma>0$ the two true success exponents on the exponential path are $\gamma$ and $\gamma/2$, and the common scalar mixture success exponent is $\gamma/2$. On the linear path all four exponents are zero. | sketch | `Gap.sharp_gap` | I3-F |
-| I3-O | For each $\gamma>0$ every map of the complete exact scalar table to an extended nonnegative exponent or to a sequence of real success estimates fails on some fixed array with a finite limiting true success exponent. | sketch | `Gap.scalar_obstruction`, `Gap.sequence_obstruction` | I3-R |
-| I3-L | For every universe and integer sequence $M_n$ with $\log(M_n)/n\to0$, if eventually $0\le v_n\le e_n^\star$ for an arbitrary experiment of size $(n,M_n)$, the success exponent of $1-v_n$ is zero. Includes every linear path for every $\gamma>0$. | sketch | `Gap.subexponential_success`, `Gap.linear_success` | Realization.ceiling |
+| I3-F | For all $n\ge1,M\ge2$ there exist experiments A and B' on $\mathbb N$ with $k=\lceil\sqrt M\rceil$, $U_A=U_{B'}=S_{B'}=1/k$, $1/M\le S_A\le2/M$ and $U_A\le\sqrt{2/M}$. | proved | `Gap.matched` and `Gap.Matched` | F1, Realization |
+| I3-R | A single pair of arrays satisfies I3-F at every admissible cell. For every $\gamma>0$ the two true success exponents on the exponential path are $\gamma$ and $\gamma/2$, and the common scalar mixture success exponent is $\gamma/2$. On the linear path all four exponents are zero. | proved | `Gap.sharp_gap` | I3-F |
+| I3-O | For each $\gamma>0$ every map of the complete exact scalar table to an extended nonnegative exponent or to a sequence of real success estimates fails on some fixed array with a finite limiting true success exponent. | proved | `Gap.scalar_obstruction`, `Gap.sequence_obstruction` | I3-R |
+| I3-L | For every universe and integer sequence $M_n$ with $\log(M_n)/n\to0$, if eventually $0\le v_n\le e_n^\star$ for an arbitrary experiment of size $(n,M_n)$, the success exponent of $1-v_n$ is zero. Includes every linear path for every $\gamma>0$. | proved | `Gap.subexponential_success`, `Gap.linear_success` | Realization.ceiling |
 
 ## Attempt history
 
@@ -69,7 +69,7 @@ I3-O excludes every deterministic map from the entire optimized scalar table, in
 
 ## Independent audit
 
-The [A3 cost reviewer](A3_cost_01.md) is independent of the author of I3 and the proposer of A2-G. A3 reports no open mathematical objection to the finite witnesses through `9c4efa8` or the simultaneous limits at `50eb0d3`. The additional estimator and universal lower-bound results at `8e22b0a` still need independent review. The proof uses no numerical evidence.
+The [A3 cost reviewer](A3_cost_01.md) is independent of the author of I3 and the proposer of A2-G. A3 reports no open mathematical objection to the finite witnesses through `9c4efa8` or the simultaneous limits at `50eb0d3`. The [A4 reviewer](A4_fourier_01.md) accepted the extension to arbitrary scalar estimators and subexponential growth. The proof uses no numerical evidence.
 
 ## Formal verification
 
@@ -77,14 +77,14 @@ Complete source revision `8e22b0a7854705fd8cd542e67525a8d92e09392917c91cb6072c40
 
 | Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
 | --- | --- | --- | --- | --- | --- |
-| I3-F | `∀ {n M : ℕ}, 0 < n → 2 ≤ M → ∃ E F : Experiment ℕ n M, Matched E F` | `9c4efa8` [Statement.Gap.matched](../../Statement/Gap.lean#L87) | Combined dependency | Pending | A3 |
-| I3-R | [Exact existential, both arrays before γ](../../Statement/GapRates.lean#L126-L133) | `50eb0d3` `Statement.GapRates` `sharp_gap` | Combined dependency | Pending | A3 |
-| I3-O | [Exact extended-rate assertion](../../Statement/GapRecovery.lean#L27-L28) | `8e22b0a` `Statement.GapRecovery` `scalar_obstruction` | Combined dependency | Pending | Pending |
-| I3-O | [Exact sequence assertion](../../Statement/GapRecovery.lean#L39-L40) | `8e22b0a` `Statement.GapRecovery` `sequence_obstruction` | Combined dependency | Pending | Pending |
-| I3-L | [Exact subexponential assertion](../../Statement/GapRecovery.lean#L56-L59) | `8e22b0a` `Statement.GapRecovery` `subexponential_success` | Combined dependency | Pending | Pending |
-| I3-L | [Exact linear assertion](../../Statement/GapRecovery.lean#L77-L79) | `8e22b0a` `Statement.GapRecovery` `linear_success` | Combined dependency | Pending | Pending |
-| I3 | [Conjunction of the above results](../../Statement/GapRecovery.lean#L84-L101) | `8e22b0a` `Statement.GapRecovery` `MinimaxTesting.Gap.recovery` | `bash scripts/verify.sh theorem Statement.GapRecovery MinimaxTesting.Gap.recovery` | Queued | Pending |
+| I3-F | `∀ {n M : ℕ}, 0 < n → 2 ≤ M → ∃ E F : Experiment ℕ n M, Matched E F` | `9c4efa8` [Statement.Gap.matched](../../Statement/Gap.lean#L87) | Combined dependency | Exit 0 | A3 |
+| I3-R | [Exact existential, both arrays before γ](../../Statement/GapRates.lean#L126-L133) | `50eb0d3` `Statement.GapRates` `sharp_gap` | Combined dependency | Exit 0 | A3 |
+| I3-O | [Exact extended-rate assertion](../../Statement/GapRecovery.lean#L27-L28) | `8e22b0a` `Statement.GapRecovery` `scalar_obstruction` | Combined dependency | Exit 0 | A4 |
+| I3-O | [Exact sequence assertion](../../Statement/GapRecovery.lean#L39-L40) | `8e22b0a` `Statement.GapRecovery` `sequence_obstruction` | Combined dependency | Exit 0 | A4 |
+| I3-L | [Exact subexponential assertion](../../Statement/GapRecovery.lean#L56-L59) | `8e22b0a` `Statement.GapRecovery` `subexponential_success` | Combined dependency | Exit 0 | A4 |
+| I3-L | [Exact linear assertion](../../Statement/GapRecovery.lean#L77-L79) | `8e22b0a` `Statement.GapRecovery` `linear_success` | Combined dependency | Exit 0 | A4 |
+| I3 | [Conjunction of the above results](../../Statement/GapRecovery.lean#L84-L101) | `8e22b0a` `Statement.GapRecovery` `MinimaxTesting.Gap.recovery` | `bash scripts/verify.sh theorem Statement.GapRecovery MinimaxTesting.Gap.recovery` | [Both kernels, exit 0](../logs/gap-722fa9d.log) | A3, A4 |
 
 ## Outcome
 
-All I3 Lean sources compiled directly with exit status zero. The coordinator owns the official script, logs and independent review of the final extension. Upon resuming, check the recorded revision and resolve any objection or failed verification before promoting a claim. The scope is exactly scalar-table information and success exponents. General algorithms using richer inputs, cost bounds and the other three tests remain separate [research avenues](../BOARD.md#research-avenues).
+I3-F, R, O and L passed the transitive axiom audit (propext, Classical.choice, Quot.sound) and both kernels at `722fa9d`, with 34,401 declarations replayed. The obstruction concerns scalar-table information and success exponents. General algorithms using richer inputs, cost bounds and the other three tests remain separate [research avenues](../BOARD.md#research-avenues).
