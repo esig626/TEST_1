@@ -126,7 +126,7 @@ theorem terminal_count (t : Tree α B H) (R : ℕ) (P : Option α → Prop) [Dec
       g none + t.capped R (fun y => g (some y) - g none) := by
   intro g
   rw [← terminal_mean t R g, mean, size]
-  simp [g, ← sum_filter]
+  simp [g]
 
 /-- Joint replay target for padding, execution, terminal law and error. -/
 def Guarantees : Prop :=
