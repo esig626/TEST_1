@@ -105,6 +105,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T29 | Verify the size, arithmetic operations and integer values of an explicit shared table schedule for pair forward states without enumerating full codes. | Active | table | [T29_table_01](attempts/T29_table_01.md) |
 | A17 | Compare the verified and in-progress results with the full brief, independently test for missing mathematical implications and computational gaps, and recommend concrete next work. | Active | scope | [A17_scope_01](attempts/A17_scope_01.md) |
 | T30 | Prove equality-sensitive necessary and sufficient tests for each sample size by varying the order of the one-letter Fourier kernel and proving uniform convergence with a finite order gap. | Active | coord | [T30_coord_18](attempts/T30_coord_18.md) |
+| W10 | Write a preprint on the verified deterministic query lower bounds, including absolute and relative accuracy on both paths and the surviving coarse comparison. | Active | cost | [W10_cost_01](attempts/W10_cost_01.md) |
 
 ## Research avenues
 
@@ -210,6 +211,7 @@ During research, add each distinct approach as it is identified, including those
 | Finite work for the pair convolution | T29 | [T29_table_01](attempts/T29_table_01.md) | Pending | Verify the size, arithmetic operations and integer values of an explicit shared table schedule for pair forward states without enumerating full codes. |
 | Interim requirements review | A17 | [A17_scope_01](attempts/A17_scope_01.md) | Pending | Compare the verified and in-progress results with the full brief, independently test for missing mathematical implications and computational gaps, and recommend concrete next work. |
 | Exact finite sample membership through all orders | T30 | [T30_coord_18](attempts/T30_coord_18.md) | Pending | Prove equality-sensitive necessary and sufficient tests for each sample size by varying the order of the one-letter Fourier kernel and proving uniform convergence with a finite order gap. |
+| Deterministic scalar precision paper | W10 | [W10_cost_01](attempts/W10_cost_01.md) | Pending | Write a preprint on the verified deterministic query lower bounds, including absolute and relative accuracy on both paths and the surviving coarse comparison. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
