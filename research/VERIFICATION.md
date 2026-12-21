@@ -28,7 +28,9 @@ Use a clean checkout at the indicated revision, retaining the pinned toolchain a
 bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis
 ```
 
-The script checks frozen contents, builds the named module, runs the transitive axiom audit, and replays the export. Successful rows use Lean 4.37.0-rc1 on Linux AArch64 and Mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Both kernels accepted each linked successful target. The reported axiom list is `propext`, `Classical.choice`, `Quot.sound`. The statement check covers the definition only. The next row checks a proof of the frozen proposition.
+The verification script checks frozen contents, builds the named module, runs the transitive axiom audit, and replays the export. Successful rows use Lean 4.37.0-rc1 on Linux AArch64 and Mathlib `31ce06eaadf4a200c0e1407c5f10953cf606b8f8`. Both kernels accepted each linked successful target. The reported axiom list is `propext`, `Classical.choice`, `Quot.sound`. The statement check covers the definition only. The next row checks a proof of the frozen proposition.
+
+Run `python3 research/check-evidence.py` with the local Git history to check the archived commands, commits, frozen inputs, audit and replay messages, counts and recorded digests. It reports any outstanding run and exits unsuccessfully while one is pending. It reads the saved outputs. Reproducing a proof requires the script above and both kernels.
 
 Early runs took place in the working checkout while other work was active. The independent repeats use detached clean checkouts. When the two revision labels differ, the local Lean sources reachable from the target through its imports were compared between the revisions. The historical [interrupted Streaming build](logs/streaming-89c35fb-exit137.log) did not reach an audit and is excluded. See [H1](attempts/H1_coord_12.md) for the recovery.
 
