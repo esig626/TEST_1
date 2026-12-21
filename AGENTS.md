@@ -14,4 +14,10 @@ Once authorised, start constructive work and the [independent impossibility inve
 4. Use separate files for each attempt. For every result record the exact theorem type, module, declaration, source revision and replication commands. Send it to an independent auditor. If a required review or check is unavailable, leave it pending and continue independent work.
 5. At each handover record the latest revision, open objections and next action on the board. On resumption, read the board and existing records before repeating any work.
 
+## When to continue
+
+Apply the [completion criteria](research/BRIEF.md#persistence-and-completion) throughout an authorised run. Treat a bound that meets only some requirements, a restricted counterexample or a proof of F1 alone as partial progress. Keep pursuing the outstanding requirements without waiting for another prompt. When a method fails, record the reason and pursue a materially different approach. The coordinator must review the [remaining avenues](research/BOARD.md#research-avenues) before reporting completion.
+
+If work is interrupted, leave the problem open and record exactly where to resume. A time limit, a lack of new ideas or a failed proof search gives no mathematical evidence of impossibility.
+
 Setting up or reviewing the repository does not start a research run.

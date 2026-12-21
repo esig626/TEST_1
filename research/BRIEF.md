@@ -84,6 +84,23 @@ Keep $n$ and $M$ explicit before substituting each growth law. Distinguish neces
 
 Derive finite guarantees from finite inequalities. If the experiments change with $n$, describe the sets of admissible sample sizes. Distinguish the first qualifying $n$ from a guarantee for every larger $n$. Report empty sets and boundary cases explicitly.
 
+## Persistence and completion
+
+Pursue every identified viable research avenue until the corresponding question is settled. Judge even a simple answer against the full brief. A correct but weak bound, an implicit reformulation, one direction of an equivalence, a restricted impossibility result or verification of the starting theorem alone leaves the main question open. Keep the original requirements throughout.
+
+* **After each partial result**, identify precisely which tests, regimes or sample size implications remain unresolved. Continue work on those gaps. For example, if a bound preserves the error exponent but loses the success exponent, locate the loss and investigate whether it can be removed.
+* **After a failed approach**, record the first obstruction and its scope. Retain useful lemmas, identify which other methods share that obstruction and pursue an independent route. Revisit a discarded approach when new evidence changes the reason for abandoning it. Changing notation alone does not count as a new approach.
+* **When no promising approach remains**, have an independent agent review the failures, search the literature for missed methods and challenge any assumption shared by the attempts. Add new avenues to the [board](BOARD.md#research-avenues) and pursue them. There is no fixed quota of attempts. Exhausting the current list alone never establishes impossibility.
+
+### Conditions for a final result
+
+The coordinator may close the research question only after independent audit, the [required verification](#research-procedure) and a documented decision for each outstanding avenue. A final answer must establish one of the following.
+
+1. **A constructive resolution.** A theorem or collection of theorems meets the full requirements in this brief. Map the proofs to the four tightness tests, computational requirements, both limits under both growth laws and finite sample complexity.
+2. **An impossibility theorem.** Prove that the requested guarantees cannot hold jointly under the stated generality and permitted resources. Identify the incompatible requirements, the information lost or resources required, and what would be necessary for recovery. An obstruction limited to one method, summary or smaller class closes only that avenue. Continue investigating all unaffected objectives.
+
+A verified result may settle several avenues at once. Cite the precise argument that covers each one. Before closure, an independent reviewer must check the scope against the original brief and identify any overlooked route or unresolved requirement. If neither outcome has been verified, report the question as open. If a run must end, preserve the evidence, unresolved steps and next concrete attempt in the [handover](BOARD.md#handover).
+
 ## Research procedure
 
 1. **Attempt.** Claim work on the [board](BOARD.md) before starting. Record every attempt, including failed approaches. Label each mathematical claim `proved`, `sketch`, `heuristic` or `conjectural`. Record the exact step at which an approach fails.

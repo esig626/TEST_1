@@ -18,6 +18,18 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Unclaimed | | |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Unclaimed | | |
 
+## Research avenues
+
+During research, add each distinct approach as it is identified, including those suggested by auditors or the literature. Link each attempted route to its record. Preserve failed routes and explain what evidence would justify revisiting them.
+
+| Approach and work item | Requirement addressed | Agent and attempt | Evidence or first obstruction | Next action or reason resolved |
+| --- | --- | --- | --- | --- |
+
+Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
+
+| Requirement and scope | Verified claim and proof reference | Unresolved cases or routes | Independent reviewer and verdict |
+| --- | --- | --- | --- |
+
 ## Comparing results
 
 For each construction and claimed obstruction, complete the corresponding sections in the [attempt record](attempts/TEMPLATE.md). Link the evidence for finite accuracy, the error exponent, the success exponent and both critical growth rates. Keep the exponential and linear regimes separate. Compare the original mixture with the true error before assessing any further loss.
