@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,17 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
 | Dependencies and their verification status | Board, manuscripts, A22 and archived verification logs. |
 
-## Claims
+## Checks and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**Administrative evidence.** There is no new mathematical claim. The [verification index](../VERIFICATION.md) gives the exact arguments, revisions, declaration counts and links to the available logs. Revision identifiers in this checkout are SHA-256. The index uses unambiguous short prefixes, and the log headers contain the full identifiers.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+On 2026-12-21 the log audit through `6848414` checked the following fields for every successful target in the index.
 
-## Attempt history
+* The command line matches the indicated declaration. The reported revision equals `git rev-parse` of the recorded short commit.
+* The frozen checksum, all four files, the pinned toolchain, the exact three permitted axioms, Lean acceptance, the independent declaration count and the final exit status were present. The failed Streaming build is separately preserved. Its log is excluded from the evidence.
+* For compacted logs, decompressing the lossless file and computing its SHA-256 agrees with the digest in the excerpt.
+* The first runs sometimes show unrelated concurrent work. Clean logs have no status entries between the revision and the toolchain line. For targets with a change in checkout ID between the initial and repeat runs, the local source files reachable through explicit `Statement` imports had identical Git blob IDs. The import closures checked contained 9 files for F1, 3 for Realization, 34 for Certified and 13 for RateAndOracle, counting the frozen statement each time.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+**Navigation check.** An initial scan covered 3,686 local references. After adding the index and [route decisions](../BOARD.md#decisions-on-partial-and-superseded-routes), the second scan found 3,790 local Markdown references without a missing file, a line anchor beyond the source or an absent local section title. It also checked that every attempt filename appeared on the board. The scan checks targets and line ranges. Semantic correspondence and relevance require the auditors and referees. A release check should repeat the scan after the final manuscripts and reviews.
 
-## Tightness and cost
-
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+**Scope.** The [partial-route decisions](../BOARD.md#decisions-on-partial-and-superseded-routes) follow the [independent reassessment](A22_avenues_01.md). Each result is limited to the statement proved at its cited revision, with the corresponding audit and replay. Further results must be assessed separately. The execution target [Resolution](../../Statement/Resolution.lean) at `97fd3c2` and the outstanding repeats are recorded as pending in the index. The initial proof of Computation already passed, and the new papers have independent positive [W11](V11_samplecheck_01.md) and [W12](V12_tapecheck_01.md) reports. Final scope review is still required.
