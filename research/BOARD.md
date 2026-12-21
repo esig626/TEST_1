@@ -342,7 +342,7 @@ The command in each log header is the reproduction command. Use the [pinned envi
 | [Finite certificates](manuscripts/certificates.md) revised at `84f8552` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | [Clean repeat](logs/clean-certified-119f6cb.log) | V6 accepted corrections | Validated |
 | [Rate boundaries](manuscripts/boundaries.md) revised at `89c35fb` | [R2](attempts/R2_boundary_01.md) | None | [V7](attempts/V7_referee_07.md) | [Clean repeat](logs/clean-rate-oracle-4a2bb88.log) | V7 accepted corrections | Validated |
 | [Exact queries](manuscripts/exact-queries.md) revised at `b30b89c` | [I7](attempts/I7_coord_04.md) | None | [V8](attempts/V8_referee_08.md) | [Clean repeat](logs/clean-rate-oracle-4a2bb88.log) | V8 accepted corrections | Validated |
-| [Optimizer](manuscripts/optimizer.md) at `07789c2` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | V9 accepted corrections | Validated |
+| [Optimizer](manuscripts/optimizer.md) at `07789c2` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | V9 accepted corrections | Pending repeat |
 | [Query cost](manuscripts/query-cost.md) revised at `5c9de2f` | [W10](attempts/W10_cost_01.md), [joint type](../Statement/CostObstruction.lean) | None | [V10](attempts/V10_referee_10.md) | Queued at `e6d5475` | V10 accepted | Pending repeat |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
