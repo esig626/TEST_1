@@ -16,7 +16,7 @@ Use one record for each distinct attempt, including audits and failed approaches
 | --- | --- | --- | --- |
 | D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Assigned |
 | D1 | Construct a direct tensorisation of the full mixture | Derivation from the frozen constraint, tightness and complete cost accounting | Assigned |
-| D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Unclaimed |
+| D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Assigned |
 | D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | Awaiting claims |
 | D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | Awaiting claims |
 | D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Awaiting verification |
@@ -31,6 +31,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | --- | --- | --- | --- | --- | --- | --- |
 | [D0-01](attempts/D0-01.md) | D0 | coordinator | 2026-12-22, 5e18339 | Pending | Specify the Lean target, its negation and admissibility for the full optimisation. Scope independently compares the definitions with the brief. | scope |
 | [D1-01](attempts/D1-01.md) | D1 | construction | 2026-12-22, 5e18339 | Pending | Separate the joint likelihood ratios by multiplicative convolution. Check both directions, singularities, optimisation and hidden evaluation work. | pending D3 |
+| [D2-01](attempts/D2-01.md) | D2 | impossibility | 2026-12-22, 5e18339 | Pending | Test information and cost obstructions for unrestricted joint access. Track precision through both endpoints and the full optimisation. | pending D3 |
 
 ## Research avenues
 
