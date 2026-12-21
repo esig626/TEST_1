@@ -2,7 +2,7 @@
 
 ## Abstract
 
-A transform of the joint vector of likelihoods from **one observation** gives a lower bound on the worst-case probability of incorrect identification. Its error is within a factor $1-1/(M+2)$ of the optimal error from below. Its complementary success probability is between the true optimum and twice that value. These comparisons preserve both lower and upper exponents, every limiting error and the two sets of growth rates giving reliable discrimination and near-certain error. We give explicit finite sample tests, including tests for permanent guarantees when the experiments change across rows. The transform requires a continuum of frequencies. We make no claim of polynomial numerical evaluation.
+A transform of the joint vector of likelihoods from **one observation** gives a lower bound on the worst-case probability of incorrect identification. Its error is within a factor $1-1/(M+2)$ of the optimal error from below. Its complementary success probability is between the true optimum and twice that value. They preserve both lower and upper exponents. Under exponential or linear growth at any fixed positive rate they preserve every limiting error and the two sets of rates giving reliable discrimination and near-certain error. We give explicit finite sample tests, including tests for permanent guarantees when the experiments change across rows. The displayed formula integrates over all frequencies. We make no claim of polynomial numerical evaluation.
 
 ## The experiment and the transform
 
@@ -47,7 +47,7 @@ For a smooth compactly supported h, Fourier inversion and independence give
 $$\int_{\mathbb R^M}\widehat h(t)\Phi_d(t)^n\,dt
 =\mathbb E_{\mu^{\otimes n}}h\left(\sum_{j=1}^n Z_d(X_j)\right).$$
 
-The Fourier transform is integrable and bounds the modulus of the integrand before averaging. This justifies Fubini. The cutoff in $h_{w,u}$ is smooth and compactly supported. At least one weight is positive, so the expression inside the root is strictly positive at every finite vector. The identity therefore applies even at the boundary of the simplex.
+The integrable modulus $|\widehat h(t)|$ bounds the modulus of the integrand before averaging. This justifies Fubini. The cutoff in $h_{w,u}$ is smooth and compactly supported. At least one weight is positive, so the expression inside the root is strictly positive at every finite vector. The identity therefore applies even at the boundary of the simplex.
 
 As u increases through integers the cutoff is eventually one at each fixed vector. It is always between zero and one. The norm without the cutoff is integrable by the sum bound for nonnegative coordinates and independence. Thus dominated convergence gives the supremum over real u. The resulting expression is increasing in the positive perturbation of the densities. The unperturbed value is a lower bound. Taking d to positive infinity attains this lower bound in the limit, by domination by the integrable expression with perturbation one. Consequently
 
@@ -119,8 +119,8 @@ All references use source revision `01d1a31`, with prefix `MinimaxTesting`. See 
 | Result | Lean declarations and definitions |
 | --- | --- |
 | Theorem 1, transform | [Power.fourierValue_eq](../../Statement/PowerFourier.lean#L28), [Power.explicitCutoff_formula](../../Statement/PowerExplicit.lean#L27), [Experiment.explicitFourierConverse_power](../../Statement/PowerExplicit.lean#L133) |
-| Theorem 1, comparison | [Experiment.powerConverse_bounds](../../Statement/PowerFinite.lean#L65), [powerConverse_finite](../../Statement/PowerFinite.lean#L88), [FourierTests.cell_tests](../../Statement/FourierTests.lean#L54), [mixtureProof](../../Statement/Formal.lean) |
-| Theorem 2 | [FourierTests.all_limits](../../Statement/FourierTests.lean#L82), [fourier_tests](../../Statement/FourierTests.lean#L138), [Transfer.decay and matching](../../Statement/Exponents.lean#L17) |
+| Theorem 1, comparison | [Experiment.powerConverse_bounds](../../Statement/PowerFinite.lean#L65), [Experiment.powerConverse_finite](../../Statement/PowerFinite.lean#L88), [Power.dimension_factor](../../Statement/PowerScalar.lean#L77), [Power.success_margin](../../Statement/PowerScalar.lean#L88), [FourierTests.cell_tests](../../Statement/FourierTests.lean#L54), [mixtureProof](../../Statement/Formal.lean) |
+| Theorem 2 | [FourierTests.all_limits](../../Statement/FourierTests.lean#L82), [FourierTests.fourier_tests](../../Statement/FourierTests.lean#L138), [Transfer.decay and Transfer.matching](../../Statement/Exponents.lean#L17) |
 | Theorem 3 | [Realization.prescribe](../../Statement/RatePaths.lean#L70) |
-| Theorem 4 | [FourierTests.sampleTests and sample_sets](../../Statement/FourierTests.lean#L122) |
-| Theorem 5 | [FourierTests.enclosure_stop, margin and precision_limits](../../Statement/ScorePrecision.lean) |
+| Theorem 4 | [FourierTests.sampleTests and FourierTests.sample_sets](../../Statement/FourierTests.lean#L122) |
+| Theorem 5 | [FourierTests.enclosure_stop, FourierTests.margin and FourierTests.precision_limits](../../Statement/ScorePrecision.lean) |
