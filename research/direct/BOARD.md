@@ -52,6 +52,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | Pending | Prove extended density formula for the two directions of D1-05. Include singularity and divergence without finiteness assumptions on moments. | scope or independent third party |
 | [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | Pending | Test computability of the D2-04 family and one-observation access. Preserve distinctions between represented input models and the full brief. | pending D3 |
 | [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | Pending | Audit D2-04 and independently reproduce its rational inequalities. | independent of D2 |
+| [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | Pending | Check D1-04 compressed certificates, the oracle and actual costs. | independent of D1 |
 
 ## Research avenues
 
