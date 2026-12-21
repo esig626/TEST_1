@@ -51,12 +51,12 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T9 | Formalize a bounded integrand for the T2 importance proposal, unconditional normalization and uniform output error sufficient for all four tests. | Active | coord | [T9_coord_05](attempts/T9_coord_05.md) |
 | W4 | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. | Active | coord | [W4_coord_04](attempts/W4_coord_04.md) |
 | V4 | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. | Accepted | referee | [V4_referee_04](attempts/V4_referee_04.md) |
-| A7 | Audit L2 deterministic cost lower bound, R2 thresholds, RateAndOracle and T9 normalization. | Active | scope | [A7_scope_01](attempts/A7_scope_01.md) |
+| A7 | Audit L2 deterministic cost lower bound, R2 thresholds, RateAndOracle and T9 normalization. | Review recorded | scope | [A7_scope_01](attempts/A7_scope_01.md) |
 | I8 | On finite alphabets obtain a TV-controlled positive probability matching every test in a finite-dimensional space from truncated discrepancy bounds. Extend to second moments if possible. | Active | correct | [I8_correct_01](attempts/I8_correct_01.md) |
 | I9 | Formalize agreement count separation in L2-C using binomial moments, alternating sums and an explicit finite gap bound. | Active | agree | [I9_agree_01](attempts/I9_agree_01.md) |
 | W5 | Write and validate a manuscript on finite additive precision, exact boundary decisions and family-specific recovery. | Active | coord | [W5_coord_05](attempts/W5_coord_05.md) |
 | T10 | Prove a finite regret inequality and an explicit optimization guarantee for normalized scores with nonnegative supporting vectors. Track gradient precision and work. | Active | coord | [T10_coord_06](attempts/T10_coord_06.md) |
-| V5 | Fresh review of precision.md at cce7e0a against 2c59026 and primary literature. | Active | referee | [V5_referee_05](attempts/V5_referee_05.md) |
+| V5 | Fresh review of precision.md at cce7e0a against 2c59026 and primary literature. | Accepted | referee | [V5_referee_05](attempts/V5_referee_05.md) |
 | I10 | Bound the second moment of linear queries on permuted polynomial words via centered coordinate projections and subset probabilities. | Active | agree | [I10_agree_02](attempts/I10_agree_02.md) |
 | A8 | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. | Active | methods | [A8_methods_01](attempts/A8_methods_01.md) |
 | I11 | Prove the finite transitive mask part of L2-S for the unrestricted risk and optimized score, including uniform optimality. | Active | mask | [I11_mask_01](attempts/I11_mask_01.md) |
@@ -154,7 +154,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I4, C1, T6, T7 and T8 | sketch | [oracle](attempts/A5_oracle_01.md) | Scope checked | Exact rational diagnostics | Pending | Open |
 | I4 at `f9dc391` | proved | [A5](attempts/A5_oracle_01.md) | No objection in stated model | See A5 | [Both kernels](logs/precision-2c59026.log) | Finite additive tolerances only |
 | I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | Pending | Exact adaptive queries |
-| L2, R2, T9 | sketch | [A7](attempts/A7_scope_01.md) | In review | See audit | Pending | Open |
+| L2, R2, T9, I8 | sketch | [A7](attempts/A7_scope_01.md) | Scope reviewed | See audit | Pending | Open |
 
 ## Handover
 
@@ -168,7 +168,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
 | C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Replaying `MinimaxTesting.Experiment.certified` at `18ee791` |
 | I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Replay with R2 using `MinimaxTesting.rateAndOracle` at `4a2bb88`. |
-| L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Audit A7. Formalize positive correction and agreement counts. |
+| L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Positive correction and agreement counts compiled. I10 variance and I11 mask realization underway. |
 | T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay, bridge to sampler and cost |
 
 ### Active verification queue
@@ -183,6 +183,6 @@ On the Pi check the tail and first ten lines of each log before rerunning. The l
 | [Moments](manuscripts/moments.md) revised at `64169cb` | [X1](attempts/X1_coord_01.md), [E1](attempts/E1_coord_01.md) | None | [referee](attempts/V2_referee_02.md) | [Realization accepted](logs/clean-rates-9b2858b.log), [comparison accepted](logs/clean-comparison-9b2858b.log) | V2 accepted corrections | Validated |
 | [Equal mixture tables](manuscripts/mixture-gap.md) revised at `7621da7` | [I3](attempts/I3_formal_02.md) | None | [referee](attempts/V3_referee_03.md) | Clean repeat queued | V3 accepted corrections | Pending |
 | [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | Clean repeat queued | Corrections accepted | Pending repeat |
-| [Finite precision](manuscripts/precision.md) at `cce7e0a` | [I4](attempts/I4_precision_01.md) | None | Await fresh referee | Clean repeat queued | None yet | Pending |
+| [Finite precision](manuscripts/precision.md) revised at `8bd6b0e` | [I4](attempts/I4_precision_01.md) | None | [V5](attempts/V5_referee_05.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
