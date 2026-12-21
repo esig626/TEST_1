@@ -102,6 +102,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V9 | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. | Active | referee | [V9_referee_09](attempts/V9_referee_09.md) |
 | T27 | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. | Active | coord | [T27_coord_17](attempts/T27_coord_17.md) |
 | T28 | Exhibit and verify a full-code prefix lookup using only two cached endpoints plus logarithmically many CDF calls for each retained letter row, with exactly the desired law. | Active | interval | [T28_interval_01](attempts/T28_interval_01.md) |
+| T29 | Verify the size, arithmetic operations and integer values of an explicit shared table schedule for pair forward states without enumerating full codes. | Active | table | [T29_table_01](attempts/T29_table_01.md) |
 
 ## Research avenues
 
@@ -204,6 +205,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for optimizer manuscript | V9 | [V9_referee_09](attempts/V9_referee_09.md) | Pending | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. |
 | Accuracy relative to the original Fourier score | T27 | [T27_coord_17](attempts/T27_coord_17.md) | Pending | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. |
 | Implicit integer lookup for large rows | T28 | [T28_interval_01](attempts/T28_interval_01.md) | Pending | Exhibit and verify a full-code prefix lookup using only two cached endpoints plus logarithmically many CDF calls for each retained letter row, with exactly the desired law. |
+| Finite work for the pair convolution | T29 | [T29_table_01](attempts/T29_table_01.md) | Pending | Verify the size, arithmetic operations and integer values of an explicit shared table schedule for pair forward states without enumerating full codes. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
