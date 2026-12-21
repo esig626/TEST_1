@@ -50,6 +50,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | Pending | Audit 03a–d in D1-03. Check order and weight meshes for both endpoints and hidden work. | independent of D1 |
 | [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | Pending | Give D1-05 explicit inversion using positive perturbations of log densities, smooth Fourier tests and an extended monotone limit. | pending D3 |
 | [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | Pending | Prove extended density formula for the two directions of D1-05. Include singularity and divergence without finiteness assumptions on moments. | scope or independent third party |
+| [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | Pending | Test computability of the D2-04 family and one-observation access. Preserve distinctions between represented input models and the full brief. | pending D3 |
 
 ## Research avenues
 
