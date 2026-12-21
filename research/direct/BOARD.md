@@ -78,6 +78,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-20](attempts/D3-20.md) | D3 | impossibility | 2026-12-22, a8258fc | Pending | Audit D1-10 once published. Check the uniform relative secant bounds and what fails at unbounded ratios. | independent of D1 |
 | [D1-12](attempts/D1-12.md) | D1 | construction | 2026-12-22, b3b7536 | Pending | Replace exact equality at the scale support oracle by a quantitative weighted tail query. Test simultaneous finite certification and whether it uses only one observation. | pending independent review |
 | [D3-21](attempts/D3-21.md) | D3 | scope | 2026-12-22, 1dcb9cb | Pending | Check D1-11 finite Fourier approximation, complex strip, tail-to-energy errors and work estimates. | independent of coordinator |
+| [D3-22](attempts/D3-22.md) | D3 | coordinator | 2026-12-22, 7d234d5 | Pending | Check A5 after the common optimisation. Recalculate and correct the inherited weight-grid error in 03c, 03d and D3-08 in light of D3-20. | independent of scope |
 
 ## Research avenues
 
