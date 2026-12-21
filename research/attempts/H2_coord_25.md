@@ -30,3 +30,11 @@ On 2026-12-21 the log audit through `6848414` checked the following fields for e
 The [index checker](../check-evidence.py) uses Python and Git to check consistency, including the archived commands, hashes, source revisions, protected paths, messages, counts, clean checkout status, completeness and the identity of imported local sources for checks repeated at a different revision. It omits the recorded exit 137 from successful runs. A passing archive check concerns the records only. The proof checker remains the [supplied script](../../scripts/verify.sh).
 
 At `c9226a8` the first check found 21 successful archived outputs and all four expected pending entries. It returned failure as designed. W9 is validated, W10 and W11–12 need their repeats and [Classification](../../Statement/Classification.lean) now includes all Resolution claims. Run `python3 research/check-evidence.py` again when the index is complete.
+
+## Completed archive
+
+At `01e7a78` on 2026-12-21, `python3 research/check-evidence.py` exited 0. It checked 25 successful logs, one statement check and two passes of each of 12 theorem targets. The last two runs at `c81c698` each checked 55,477 declarations, including dependencies. These are overlapping exports. The [index](../VERIFICATION.md) records the individual results.
+
+The frozen checksum list has SHA-256 `427ef6d5bd205bbedf6ba505bbf74946851f65933e53b0630a2638d44207163c`. Both the list and its four entries passed the original checks. Git comparison to `0110369` found identical protected files, scripts, workflow, instructions, brief, template and supplied proof. The original README prompt is unchanged below the new navigation. The 276 Lean sources under Statement are identical to `c81c698`. A text scan found no proof placeholders or added axioms. The transitive audit and independent kernel replays provide the formal evidence.
+
+The 16 current manuscript files match the accepted revisions by Git comparison. The [review register](../BOARD.md#manuscripts-and-final-review) links the reports and their repeat checks. The updated handover replaced the old queue heading. A final link scan identified an obsolete reference in [H1](H1_coord_12.md), now directed to the permanent index.
