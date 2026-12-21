@@ -129,12 +129,12 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V11 | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. | Accepted | samplecheck | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) |
 | V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | Accepted | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
 | H2 | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. | Active | coord | [H2_coord_25](attempts/H2_coord_25.md) |
-| L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Reference guide, sketches only | sources | [L3_sources_01](attempts/L3_sources_01.md) |
+| L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Reviewed, sketches only | sources | [L3_sources_01](attempts/L3_sources_01.md) |
 | R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Compiled, pending replay | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
 | R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Compiled, pending replay | coord | [R4_coord_26](attempts/R4_coord_26.md) |
 | A25 | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. | Scope accepted | gridcheck | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) |
-| A26 | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. | Active | sourcecheck | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) |
-| A27 | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. | Active | coverage | [A27_coverage_01](attempts/A27_coverage_01.md) |
+| A26 | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. | Sources checked, sketches only | sourcecheck | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) |
+| A27 | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. | Model accepted, cost projection corrected | coverage | [A27_coverage_01](attempts/A27_coverage_01.md) |
 
 ## Research avenues
 
@@ -264,12 +264,12 @@ During research, add each distinct approach as it is identified, including those
 | Fresh sampling referee | V11 | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) | Accepted | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. |
 | Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | Accepted | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
 | Navigation and reproducibility | H2 | [H2_coord_25](attempts/H2_coord_25.md) | Active | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
-| Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Reference guide, sketches only | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
+| Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Reviewed, sketches only | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
 | Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Compiled, pending replay | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
 | Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Compiled, pending replay | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
 | Independent rate classification review | A25 | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) | Scope accepted | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. |
-| Independent source and alternative formula audit | A26 | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) | Pending | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. |
-| Independent challenge to the cost and model assumptions | A27 | [A27_coverage_01](attempts/A27_coverage_01.md) | Pending | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. |
+| Independent source and alternative formula audit | A26 | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) | Sources checked, sketches only | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. |
+| Independent challenge to the cost and model assumptions | A27 | [A27_coverage_01](attempts/A27_coverage_01.md) | Model accepted, cost projection corrected | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. |
 
 ### Decisions on partial and superseded routes
 
@@ -287,6 +287,9 @@ This register records the coordinator's decisions after [A22](attempts/A22_avenu
 | [L2](attempts/L2_lit_01.md), I8–11 and I13–17 | [W10](manuscripts/query-cost.md) covers deterministic adaptive scalar queries at specified fine accuracies with a shared scale. The relative obstruction depends on the degree. Neither result excludes randomized access or all coarse approximations. |
 | [I12](attempts/I12_coord_08.md), [I18](attempts/I18_correlated_01.md), A14 and A22-G | The coarse deterministic question is unresolved for unrestricted unary tests with a shared scale. Restricted arity and typical relabelings do not establish general impossibility. Revisit correlated designs if deterministic access becomes a separate requirement. The constructive route allows randomness with explicit confidence. |
 | A22-C and alternative access models | Continuous interpolation might weaken the needed access. The current model already permits individual-observation probabilities of measurable events, with their evaluation costs external. No claim about continuous-only or sample-only access depends on this sketch. |
+| [L3](attempts/L3_sources_01.md), [A26](attempts/A26_sourcecheck_01.md) | Keep the [bibliography](LITERATURE.md) as source context. W4 uses a different smooth kernel with a proved finite margin. The optional exact maximum transform has unresolved numerical cost, while sharper scalar overlap envelopes and the alternative norm derivation do not supply missing information for the four tests. None of the three sketches is used. |
+| [A25-P](attempts/A25_gridcheck_01.md) | An optional topological reformulation of the two-grid membership criterion. R3–4 give a direct classification and realization by row intervals. No descriptive set theory assertion is used in them. |
+| [A27](attempts/A27_coverage_01.md) | Use the exact schedule with its operand width reserve and state the indexed arithmetic assumptions. Informal growth projections in A21 and A24 corrected at `68d2f35` and clarified at `d0e0325`. Distinguish the promised finite branch, the unrestricted pilot and the deterministic comparison. The additive precision obstruction assumes robustness over replies. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
@@ -339,6 +342,8 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T38 | sketch | [A23](attempts/A23_screenaudit_01.md) | Law of screened program | Exact diagnostics | Pending | No finite guarantee on quiet cells without a promise |
 | T39–40 | sketch | [A24](attempts/A24_chargeaudit_01.md) | Combined counter and completion before projection | Exact arithmetic | Pending | External costs remain separate |
 | R3–4 | sketch | [A25](attempts/A25_gridcheck_01.md) | Full joint interval classification | Exact rational checks | Pending | No independent assignment to overlapping intervals |
+| L3 | sketch | [A26](attempts/A26_sourcecheck_01.md) | Bibliography qualified | Exact diagnostics | No proof asserted | Optional alternative transforms |
+| Access and implementation | sketch | [A27](attempts/A27_coverage_01.md) | Corrected scaling, explicit assumptions | Integer and rational diagnostics | See individual targets | No bit machine or arbitrary integration bound |
 
 ## Handover
 
