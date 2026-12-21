@@ -83,6 +83,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T16 | Connect approximate per-pair projected objectives to the Fourier score and transfer the online optimizer guarantee to approved outputs. | Active | coord | [T16_coord_11](attempts/T16_coord_11.md) |
 | H1 | Prevent repeated Lake module-system warnings from consuming memory during deep proof builds, without changing pins, statements or either verification kernel. | Active | coord | [H1_coord_12](attempts/H1_coord_12.md) |
 | A12 | Audit the finite probability oracle, repeat perturbation, pushforward and convolution T13–15, then T16 assembly. | Active | sampling | [A12_sampling_01](attempts/A12_sampling_01.md) |
+| I18 | Independently seek an incompatibility for coarse square-root comparison or success exponents with a shared positive scale. Review high-degree or geometrically correlated laws. | Active | correlated | [I18_correlated_01](attempts/I18_correlated_01.md) |
 
 ## Research avenues
 
@@ -166,6 +167,7 @@ During research, add each distinct approach as it is identified, including those
 | Assembling the sample error bound | T16 | [T16_coord_11](attempts/T16_coord_11.md) | Pending | Connect approximate per-pair projected objectives to the Fourier score and transfer the online optimizer guarantee to approved outputs. |
 | Pi build and replay memory | H1 | [H1_coord_12](attempts/H1_coord_12.md) | Pending | Prevent repeated Lake module-system warnings from consuming memory during deep proof builds, without changing pins, statements or either verification kernel. |
 | Independent sampling review | A12 | [A12_sampling_01](attempts/A12_sampling_01.md) | Pending | Audit the finite probability oracle, repeat perturbation, pushforward and convolution T13–15, then T16 assembly. |
+| Overlooked coarse lower bounds | I18 | [I18_correlated_01](attempts/I18_correlated_01.md) | Pending | Independently seek an incompatibility for coarse square-root comparison or success exponents with a shared positive scale. Review high-degree or geometrically correlated laws. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
