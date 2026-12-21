@@ -49,6 +49,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | Pending | Audit K1–3 in D2-03 and reproduce its arithmetic with independent code. Challenge support and full optimisation. | independent of D2 |
 | [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | Pending | Audit 03a–d in D1-03. Check order and weight meshes for both endpoints and hidden work. | independent of D1 |
 | [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | Pending | Give D1-05 explicit inversion using positive perturbations of log densities, smooth Fourier tests and an extended monotone limit. | pending D3 |
+| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | Pending | Prove extended density formula for the two directions of D1-05. Include singularity and divergence without finiteness assumptions on moments. | scope or independent third party |
 
 ## Research avenues
 
