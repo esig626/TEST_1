@@ -1,0 +1,89 @@
+$ bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+e6d54751e28e28951636cb60de9268a63b46d5d1851686dbfeaf93e30be90d79
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5440/5444] Built Statement.Imports.PowerInequalities (4.9s)
+✔ [5442/5450] Built Statement.PowerScalar (13s)
+✔ [6520/6544] Built Statement.Imports.LinearArithmetic (3.1s)
+✔ [6522/6544] Built Statement.Imports.Separation (4.9s)
+✔ [6525/6544] Built Statement.Imports.ProductIntegrals (4.8s)
+✔ [6528/6550] Built Statement.FormalRules (11s)
+✔ [6531/6550] Built Statement.Imports.Degrees (3.9s)
+✔ [6534/6550] Built Statement.FormalMinimax (12s)
+✔ [6537/6550] Built Statement.PowerRoot (12s)
+✔ [6539/6554] Built Statement.FormalDual (10s)
+✔ [6542/6554] Built Statement.Imports.Fourier (5.7s)
+✔ [6543/6554] Built Statement.Imports.IntegralInequalities (5.4s)
+✔ [6544/6560] Built Statement.PowerMoments (10s)
+✔ [6545/6560] Built Statement.PowerFinite (9.2s)
+✔ [6551/6576] Built Statement.PowerFourier (24s)
+✔ [6553/6576] Built Statement.FormalHolder (7.5s)
+✔ [6556/6576] Built Statement.FormalPosterior (9.3s)
+✔ [6558/6580] Built Statement.Imports.ExtendedRealSums (3.8s)
+✔ [6560/6580] Built Statement.FormalConverse (7.2s)
+✔ [6562/6590] Built Statement.Transfer (10s)
+✔ [6564/6590] Built Statement.Realization (15s)
+✔ [6565/6600] Built Statement.FormalAccuracy (10s)
+✔ [6568/6600] Built Statement.RatePaths (12s)
+✔ [6569/6600] Built Statement.Formal (7.2s)
+✔ [6572/6600] Built Statement.Imports.Floors (3.1s)
+✔ [6574/6600] Built Statement.PowerTransform (10s)
+✔ [6576/6614] Built Statement.Exponents (10s)
+✔ [6577/6614] Built Statement.WeightGrid (11s)
+✔ [6578/6614] Built Statement.PowerFourierTransform (18s)
+✔ [6582/6614] Built Statement.Imports.Arithmetic (3.4s)
+✔ [6584/6620] Built Statement.WeightGridRelative (14s)
+✔ [6585/6620] Built Statement.FourierTests (11s)
+✔ [6586/6620] Built Statement.CertificateMean (10s)
+✔ [6590/6620] Built Statement.Multiplicative (9.9s)
+✔ [6592/6620] Built Statement.ScorePrecision (17s)
+✔ [6594/6630] Built Statement.CertificateOverlap (11s)
+✔ [6597/6630] Built Statement.Optimization (8.1s)
+✔ [6599/6630] Built Statement.CertificateAffinity (12s)
+✔ [6601/6630] Built Statement.Certificate (12s)
+✔ [6603/6630] Built Statement.OverlapProposal (8.4s)
+✔ [6605/6630] Built Statement.PowerSupport (9.1s)
+✔ [6606/6630] Built Statement.ProposalPrecision (9.6s)
+✔ [6609/6630] Built Statement.DensityBounds (7.2s)
+✔ [6610/6630] Built Statement.NormalizedOptimization (7.6s)
+✔ [6613/6630] Built Statement.DensityGrid (7.3s)
+✔ [6614/6630] Built Statement.FiniteOptimizer (8.2s)
+✔ [6617/6630] Built Statement.DensityIntegral (18s)
+✔ [6618/6630] Built Statement.ProposalOptimizer (7.6s)
+✔ [6620/6630] Built Statement.OnlineStep (8.5s)
+✔ [6623/6630] Built Statement.GridBudget (8.5s)
+✔ [6624/6630] Built Statement.OnlineTail (10s)
+✔ [6627/6630] Built Statement.OnlineOptimizer (9.3s)
+✔ [6629/6630] Built Statement.Streaming (6.9s)
+Build completed successfully (6630 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.streaming in Statement.Streaming depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl _private.Init.Grind.Ring.Kronecker.0.Lean.Grind.CommRing.PPoly.natAbs_coeff_le._proof_1_3: lean4lean took 1263
+[anonymous]:thmDecl _private.Mathlib.Analysis.Complex.Trigonometric.0.Real.sin_pos_of_pos_of_le_one._proof_1_3: lean4lean took 1182
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_1: lean4lean took 1171
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.prodMk: lean4lean took 1643
+[anonymous]:thmDecl _private.Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno.0.faaDiBruno_aux1: lean4lean took 1118
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 2545
+[anonymous]:thmDecl hasFTaylorSeriesUpToOn_succ_nat_iff_right: lean4lean took 1008
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1803
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 2104
+[anonymous]:thmDecl _private.Init.Data.List.Nat.TakeDrop.0.List.drop_take._proof_1_3: lean4lean took 1021
+[anonymous]:thmDecl MeasureTheory.hasFDerivAt_convolution_right_with_param: lean4lean took 1191
+[anonymous]:thmDecl VectorFourier.hasFTaylorSeriesUpTo_fourierIntegral: lean4lean took 1914
+[anonymous]:thmDecl ContinuousLinearMap.norm_iteratedFDerivWithin_le_of_bilinear: lean4lean took 1351
+[anonymous]:thmDecl ContinuousMultilinearMap.hasFTaylorSeriesUpTo_iteratedFDeriv: lean4lean took 2212
+[anonymous]:thmDecl VectorFourier.norm_iteratedFDeriv_fourierPowSMulRight: lean4lean took 1158
+[anonymous]:thmDecl VectorFourier.fourierIntegral_iteratedFDeriv: lean4lean took 2289
+[anonymous]:thmDecl VectorFourier.fourierPowSMulRight_iteratedFDeriv_fourierIntegral: lean4lean took 1473
+checked 53559 declarations
+Replayed MinimaxTesting.streaming in both kernels. Audit its mathematical scope separately.
+exit=0
