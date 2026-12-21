@@ -27,6 +27,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | R1 | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. | Active | coord | [R1_coord_02](attempts/R1_coord_02.md) |
 | A3 | Audit T2 sampling, A2-G/R and I3. | Active | cost | [A3_cost_01](attempts/A3_cost_01.md) |
 | W1 | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. | Active | coord | [W1_coord_01](attempts/W1_coord_01.md) |
+| X2 | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. | Active | coord | [X2_coord_02](attempts/X2_coord_02.md) |
 
 ## Research avenues
 
@@ -54,6 +55,7 @@ During research, add each distinct approach as it is identified, including those
 | Countably many prescribed rates | R1 | [R1_coord_02](attempts/R1_coord_02.md) | Pending | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. |
 | Algorithmic and adversarial review | A3 | [A3_cost_01](attempts/A3_cost_01.md) | Pending | Audit T2 sampling, A2-G/R and I3. |
 | Verified starting theorem manuscript | W1 | [W1_coord_01](attempts/W1_coord_01.md) | Pending | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. |
+| Fourier criterion and sample sets | X2 | [X2_coord_02](attempts/X2_coord_02.md) | Pending | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
