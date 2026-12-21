@@ -33,6 +33,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-01](attempts/D1-01.md) | D1 | construction | 2026-12-22, 5e18339 | Pending | Separate the joint likelihood ratios by multiplicative convolution. Check both directions, singularities, optimisation and hidden evaluation work. | pending D3 |
 | [D2-01](attempts/D2-01.md) | D2 | impossibility | 2026-12-22, 5e18339 | Pending | Test information and cost obstructions for unrestricted joint access. Track precision through both endpoints and the full optimisation. | pending D3 |
 | [D1-02](attempts/D1-02.md) | D1 | coordinator | 2026-12-22, 30661d8 | Pending | Use the characteristic function of log densities and zero counts. Formalise sufficiency for both divergences and an exact analytical transform with separate cost review. | pending D3 |
+| [D3-01](attempts/D3-01.md) | D3 | coordinator | 2026-12-22, 547a3f1 | Pending | Audit the requested sources, Sibson and product restrictions. Follow connections to transform inversion. | second reading pending |
 
 ## Research avenues
 
