@@ -1,0 +1,34 @@
+# Shared research board
+
+[Research brief](BRIEF.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
+
+**Awaiting inspection.** No work has been claimed. Update this status when research begins.
+
+## Work available
+
+| ID | Question or deliverable | State | Agent | Attempt records |
+| --- | --- | --- | --- | --- |
+| F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Unclaimed | | |
+| T1 | Tensorise the full optimised mixture converse. Quantify the loss at finite $n,M$ and at both error limits. | Unclaimed | | |
+| E1 | Characterise the strong converse and the other possible limits for $M_n=\lceil\exp(n\gamma)\rceil$. | Unclaimed | | |
+| L1 | Characterise the strong converse and the other possible limits for $M_n=\lceil n\gamma\rceil$. | Unclaimed | | |
+| N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Unclaimed | | |
+
+## How to claim work
+
+1. Read the latest board. Choose a specific question or a distinct approach. Copy [the record](attempts/TEMPLATE.md) to `research/attempts/<ID>_<agent>_<number>.md`. Enter the agent, scope, starting revision and dependencies.
+2. Publish the record and its link in the same board update before starting. Set the row to `Active`. Concurrent approaches use distinct rows and records. If another agent updated the board first, reread it and reconcile the changes. Never overwrite another claim.
+3. Keep the history of every attempt, including dead ends. Give each mathematical claim its own identifier and one of `proved`, `sketch`, `heuristic` or `conjectural`. A failed attempt is an outcome. A disproof is a separate claim subject to the same verification standard.
+4. Add a row below for each claim requiring review. A different agent claims the audit before beginning. Link all evidence to the precise revision. Mark unresolved objections and any affected downstream claims in the attempt record.
+
+## Independent audit and verification
+
+| Claim and record | Claim label | Independent auditor | Derivation, challenge and sources | Independent computation, if applicable | Lean declaration, axiom audit and independent replay | Verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+
+## Manuscripts and final review
+
+| Preprint and revision | Theorem to Lean mapping | Certified computations, if any | Fresh referee and report | Coordinator and repeat checks | Outstanding objections | Verdict |
+| --- | --- | --- | --- | --- | --- | --- |
+
+Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
