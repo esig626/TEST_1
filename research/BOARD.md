@@ -110,6 +110,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T32 | Derive an integer schedule with explicit work for terminal reweighting, per-pair totals and the proposal mass using the shared forward tables. | Active | table | [T32_table_02](attempts/T32_table_02.md) |
 | T33 | Drive pooled pair, terminal and backward draws on explicit finite tapes with counted prefix calls, then iterate through the optimizer and prove the exact terminal law and work per path. | Active | coord | [T33_coord_20](attempts/T33_coord_20.md) |
 | A18 | Independently reconstruct and challenge the concrete estimator accuracy, all-orders finite sample tests and scale-free limits. Check the formal scope, literature and exact diagnostics. | Active | order | [A18_order_01](attempts/A18_order_01.md) |
+| A19 | Independently audit counted queries and integer table execution in T28–29, T32 and T33. Test pathwise costs against the numerical precision and access assumptions. | Active | runtime | [A19_runtime_01](attempts/A19_runtime_01.md) |
 
 ## Research avenues
 
@@ -220,6 +221,7 @@ During research, add each distinct approach as it is identified, including those
 | Shared powers and terminal masses | T32 | [T32_table_02](attempts/T32_table_02.md) | Pending | Derive an integer schedule with explicit work for terminal reweighting, per-pair totals and the proposal mass using the shared forward tables. |
 | Counted pooled sampling and optimization | T33 | [T33_coord_20](attempts/T33_coord_20.md) | Pending | Drive pooled pair, terminal and backward draws on explicit finite tapes with counted prefix calls, then iterate through the optimizer and prove the exact terminal law and work per path. |
 | Direct accuracy and order audit | A18 | [A18_order_01](attempts/A18_order_01.md) | Pending | Independently reconstruct and challenge the concrete estimator accuracy, all-orders finite sample tests and scale-free limits. Check the formal scope, literature and exact diagnostics. |
+| Operational cost audit | A19 | [A19_runtime_01](attempts/A19_runtime_01.md) | Pending | Independently audit counted queries and integer table execution in T28–29, T32 and T33. Test pathwise costs against the numerical precision and access assumptions. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
