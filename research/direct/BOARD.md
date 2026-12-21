@@ -36,6 +36,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-01](attempts/D3-01.md) | D3 | coordinator | 2026-12-22, 547a3f1 | Pending | Audit the requested sources, Sibson and product restrictions. Follow connections to transform inversion. | second reading pending |
 | [D3-02](attempts/D3-02.md) | D3 | coordinator | 2026-12-22, 01b81f3 | Pending | Audit the supplied fixed-mixture checks including the cell obstruction. Track the effect of optimisation. | second reading pending |
 | [D3-03](attempts/D3-03.md) | D3 | coordinator | 2026-12-22, d396206 | Pending | Audit the tangent restriction for both directions. Test whether the loss admits a signed residual correction. | second reading pending |
+| [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | Pending | Audit D1-01 and D2-01 independently. Check the supplied diagnostics and primary references independently of the coordinator. | independent of D1 and D2 |
 
 ## Research avenues
 
