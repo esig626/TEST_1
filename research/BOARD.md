@@ -134,6 +134,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Compiled, pending replay | coord | [R4_coord_26](attempts/R4_coord_26.md) |
 | A25 | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. | Scope accepted | gridcheck | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) |
 | A26 | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. | Active | sourcecheck | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) |
+| A27 | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. | Active | coverage | [A27_coverage_01](attempts/A27_coverage_01.md) |
 
 ## Research avenues
 
@@ -268,6 +269,7 @@ During research, add each distinct approach as it is identified, including those
 | Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Compiled, pending replay | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
 | Independent rate classification review | A25 | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) | Scope accepted | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. |
 | Independent source and alternative formula audit | A26 | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) | Pending | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. |
+| Independent challenge to the cost and model assumptions | A27 | [A27_coverage_01](attempts/A27_coverage_01.md) | Pending | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. |
 
 ### Decisions on partial and superseded routes
 
