@@ -19,3 +19,5 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 Fresh [referee record](V7_referee_07.md). Coordinator clean repetition queued at `4a2bb88` with `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` in the pinned environment. Validation pending.
 
 The fresh referee accepted the revised manuscript at `89c35fb`. An endpoint on the opposite side can give an isolated point in either limiting set. The manuscript now gives the exact unions and conditions for interval thresholds. Clean validation pending.
+
+**Validated 2026-12-21.** The coordinator independently repeated the command above at detached revision `4a2bb88`. All frozen checks passed. The axiom list was `[propext, Classical.choice, Quot.sound]`. Lean accepted, and Lean4Lean replayed 33,114 declarations with exit 0. See the [excerpt](../logs/clean-rate-oracle-4a2bb88.log) and [complete output](../logs/clean-rate-oracle-4a2bb88.log.gz). No outstanding referee objection.

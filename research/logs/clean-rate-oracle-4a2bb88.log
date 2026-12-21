@@ -1,0 +1,24 @@
+$ bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+4a2bb887b0b04df0bf46a8024a9302ab589e59d4f9e79654884e82fe288e6f3c
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [5441/5464] Replayed Statement.FormalRules
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+[Excerpt. The full unmodified output is in clean-rate-oracle-4a2bb88.log.gz. SHA-256 after decompression follows.]
+4aaaba31116c11ca08deb9cf8ee96333362724a8c154b8c7b4ce9f7b1fd77358
+[End of excerpt notice. Audit and replay messages follow.]
+Build completed successfully (5464 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.rateAndOracle in Statement.RateAndOracle depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 33114 declarations
+Replayed MinimaxTesting.rateAndOracle in both kernels. Audit its mathematical scope separately.
+exit=0

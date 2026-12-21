@@ -37,3 +37,5 @@ The pilot requires at most $M(M-1)$ off-diagonal integral replies to b bits. The
 | T38-Z | [`Pilot.promised : Promised`](../../Statement/PilotJoint.lean) | Compiled |
 
 `Pilot.joint` exports the three together in [`MinimaxTesting.execution`](../../Statement/Execution.lean) at `33ce96d`. Use `bash scripts/verify.sh theorem Statement.Execution MinimaxTesting.execution` with the [pinned environment](../ENVIRONMENT.md). The standard axiom audit and both replays remain pending.
+
+**A23 scope clarification.** The event asserted by `Pilot.ArrayClaim` certifies screened comparisons only. It can include a rejected active tape reported as zero when the true risk is already tiny. The finite comparisons for active cells refer to the successful tapes of [`Work.deliver`](../../Statement/WorkDeliver.lean) with their own probability bound. To retain those stronger conclusions simultaneously, use the exceptional sets of actual invalid tapes in [`AllCells.confidence`](../../Statement/AllCells.lean) before weakening the comparison. No identification of these events is claimed.

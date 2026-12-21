@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction, the mixed-moment comparisons and the Fourier theorem passed both kernels. The Fourier theorem covers all four mathematical tests, both grids and the sample sets. W1–6 validated. W7–10 passed fresh review, independent repeats pending. The normalized objective, online optimizer and common density grid also passed both kernels. The probability and execution targets are awaiting replay and validation.
+**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction, the mixed-moment comparisons and the Fourier theorem passed both kernels. The Fourier theorem covers all four mathematical tests, both grids and the sample sets. W1–8 validated. W9–10 passed fresh review, independent repeats pending. The normalized objective, online optimizer and common density grid also passed both kernels. The probability and execution targets are awaiting replay and validation.
 
 ## Work available
 
@@ -71,8 +71,8 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V6 | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. | Accepted | referee | [V6_referee_06](attempts/V6_referee_06.md) |
 | I16 | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. | Proved within joint scope | agree | [I16_agree_05](attempts/I16_agree_05.md) |
 | A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Review recorded | online | [A10_online_01](attempts/A10_online_01.md) |
-| W7 | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. | Repeat queued | coord | [W7_coord_07](attempts/W7_coord_07.md) |
-| W8 | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. | Repeat queued | coord | [W8_coord_08](attempts/W8_coord_08.md) |
+| W7 | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. | Validated | coord | [W7_coord_07](attempts/W7_coord_07.md) |
+| W8 | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. | Validated | coord | [W8_coord_08](attempts/W8_coord_08.md) |
 | I17 | Combine the I15 bounds and matched mask queries to exclude relative accuracy 1/(128 t!) for the two targets within an explicit budget. | Proved within joint scope | mask | [I17_mask_03](attempts/I17_mask_03.md) |
 | T13 | Construct consistent bin probabilities from dyadic cumulative replies and bound tensor and proposal perturbation. Corrected masses can be non-dyadic rationals. | Joint check running | coord | [T13_coord_10](attempts/T13_coord_10.md) |
 | V7 | Review boundaries.md at 5752cc9 against RateAndOracle and primary sources. | Accepted | referee | [V7_referee_07](attempts/V7_referee_07.md) |
@@ -192,8 +192,8 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for certificates | V6 | [V6_referee_06](attempts/V6_referee_06.md) | Accepted | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. |
 | Precision failure along both growth paths | I16 | [I16_agree_05](attempts/I16_agree_05.md) | Verified | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. |
 | Independent online and quantization review | A10 | [A10_online_01](attempts/A10_online_01.md) | Pending | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. |
-| Threshold and boundary manuscript | W7 | [W7_coord_07](attempts/W7_coord_07.md) | Repeat queued | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. |
-| Exact query manuscript | W8 | [W8_coord_08](attempts/W8_coord_08.md) | Repeat queued | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. |
+| Threshold and boundary manuscript | W7 | [W7_coord_07](attempts/W7_coord_07.md) | Validated | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. |
+| Exact query manuscript | W8 | [W8_coord_08](attempts/W8_coord_08.md) | Validated | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. |
 | Relative precision with a shared scale | I17 | [I17_mask_03](attempts/I17_mask_03.md) | Verified | Combine the I15 bounds and matched mask queries to exclude relative accuracy 1/(128 t!) for the two targets within an explicit budget. |
 | Prefix distribution approximation | T13 | [T13_coord_10](attempts/T13_coord_10.md) | Joint check running | Construct consistent bin probabilities from dyadic cumulative replies and bound tensor and proposal perturbation. Corrected masses can be non-dyadic rationals. |
 | Boundary realization referee | V7 | [V7_referee_07](attempts/V7_referee_07.md) | Accepted | Review boundaries.md at 5752cc9 against RateAndOracle and primary sources. |
@@ -298,7 +298,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | Attempt ID | Latest revision and record | Open objections or missing checks | Next action and owner |
 | --- | --- | --- | --- |
 | F1, W1 | [F1](attempts/F1_formal_01.md) at `39492f2` | Referee accepted `1ea29c1` | [V1](attempts/V1_referee_01.md) complete and clean repeat passed |
-| E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 proved by joint replay, V7 accepted W7, repeat pending |
+| E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 proved by joint replay, V7 and independent replay complete |
 | T3 and X1 | [X1](attempts/X1_coord_01.md) at `9d3fb37` | Unbounded moment expansion | W2 validated at `64169cb`, T4 verified by synthesis |
 | I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, clean repeat at `722fa9d` passed |
 | T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat passed. |
@@ -325,7 +325,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 The command in each log header is the reproduction command. Use the [pinned environment](ENVIRONMENT.md) and examine processes before restarting. Check all frozen hashes before and after builds. Preserve the exact log including exit status. Large logs can be compressed losslessly with an audit excerpt. The failed Streaming build and successful recovery are recorded in [H1](attempts/H1_coord_12.md).
 
-* W1–6 clean repeats passed. W6 has a [compact log](logs/clean-certified-119f6cb.log) and a [lossless copy](logs/clean-certified-119f6cb.log.gz).
+* W1–8 clean repeats passed. W7–8 share a [clean log](logs/clean-rate-oracle-4a2bb88.log). W6 has a [compact log](logs/clean-certified-119f6cb.log) and a [lossless copy](logs/clean-certified-119f6cb.log.gz).
 * In the detached checkout `.lake/fresh` at `4639118`, `.lake/after-joint` runs `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` into `.lake/computation.log`. Its printed type includes the Sampling and Arithmetic conjunctions. Archive the log after exit status is available.
 * After the Computation export, `.lake/repeats` launches `.lake/clean-second` for four repeat checks. The independent detached checkout `.lake/validation` runs RateAndOracle at `4a2bb88` and Computation at `4639118`. The independent checkout `.lake/recheck` runs Streaming and CostObstruction at `e6d5475`. Inspect `.lake/clean-{rate-oracle,streaming,cost-obstruction,computation}.log`. These use the unchanged verification script and pinned packages. The local launcher `.lake/replay-one` uses a shared lock from build through export. There is no swap. Avoid concurrent large exports. Do not count partial logs or individual .olean files as evidence of a replay.
 * The queued launcher `.lake/execute-joint` waits for successful Computation and uses `.lake/replay-one` at `33ce96d` to run `bash scripts/verify.sh theorem Statement.Execution MinimaxTesting.execution`. The first checkout is `.lake/fresh`, the second is `.lake/validation` after both Execution and clean Computation succeed. Inspect `.lake/{execution,clean-execution}.log`.
@@ -340,9 +340,9 @@ The command in each log header is the reproduction command. Use the [pinned envi
 | [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | [Clean repeat](logs/clean-synthesis-01d1a31.log) | Corrections accepted | Validated |
 | [Finite precision](manuscripts/precision.md) revised at `8bd6b0e` | [I4](attempts/I4_precision_01.md) | None | [V5](attempts/V5_referee_05.md) | [Clean repeat](logs/clean-precision-2c59026.log) | Corrections accepted | Validated |
 | [Finite certificates](manuscripts/certificates.md) revised at `84f8552` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | [Clean repeat](logs/clean-certified-119f6cb.log) | V6 accepted corrections | Validated |
-| [Rate boundaries](manuscripts/boundaries.md) revised at `89c35fb` | [R2](attempts/R2_boundary_01.md) | None | [V7](attempts/V7_referee_07.md) | Queued at `4a2bb88` | V7 accepted corrections | Pending repeat |
-| [Exact queries](manuscripts/exact-queries.md) revised at `b30b89c` | [I7](attempts/I7_coord_04.md) | None | [V8](attempts/V8_referee_08.md) | Queued at `4a2bb88` | V8 accepted corrections | Pending repeat |
-| [Optimizer](manuscripts/optimizer.md) at `07789c2` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | V9 accepted corrections | Pending repeat |
+| [Rate boundaries](manuscripts/boundaries.md) revised at `89c35fb` | [R2](attempts/R2_boundary_01.md) | None | [V7](attempts/V7_referee_07.md) | [Clean repeat](logs/clean-rate-oracle-4a2bb88.log) | V7 accepted corrections | Validated |
+| [Exact queries](manuscripts/exact-queries.md) revised at `b30b89c` | [I7](attempts/I7_coord_04.md) | None | [V8](attempts/V8_referee_08.md) | [Clean repeat](logs/clean-rate-oracle-4a2bb88.log) | V8 accepted corrections | Validated |
+| [Optimizer](manuscripts/optimizer.md) at `07789c2` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | V9 accepted corrections | Validated |
 | [Query cost](manuscripts/query-cost.md) revised at `5c9de2f` | [W10](attempts/W10_cost_01.md), [joint type](../Statement/CostObstruction.lean) | None | [V10](attempts/V10_referee_10.md) | Queued at `e6d5475` | V10 accepted | Pending repeat |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.

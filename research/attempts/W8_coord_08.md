@@ -19,3 +19,5 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 Fresh [referee record](V8_referee_08.md). Coordinator clean repetition queued at `4a2bb88` with `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` in the pinned environment. Validation pending.
 
 The fresh referee accepted the revised manuscript at `b30b89c`. The deterministic access model, early stopping, strict separation for small ratios and the fixed tie convention were clarified. Clean validation pending.
+
+**Validated 2026-12-21.** The coordinator independently repeated the command above at detached revision `4a2bb88`. All frozen checks passed. The axiom list was `[propext, Classical.choice, Quot.sound]`. Lean accepted, and Lean4Lean replayed 33,114 declarations with exit 0. See the [excerpt](../logs/clean-rate-oracle-4a2bb88.log) and [complete output](../logs/clean-rate-oracle-4a2bb88.log.gz). No outstanding referee objection.
