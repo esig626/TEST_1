@@ -46,6 +46,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | J-audit sketch | Independent integer certificates and full-weight checks of J1–4. | D2-02 audit |
 | [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | Pending | Replace the implicit inverse of D1-02 with an explicit regularised Fourier integral using sufficient densities. Track precision and costs. | pending independent review |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | Pending | Test discontinuities at n=2 while preserving all single-observation mixture moments. Probe correlations of rare likelihood drops. | pending independent review |
+| [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | Pending | Audit K1–3 in D2-03 and reproduce its arithmetic with independent code. Challenge support and full optimisation. | independent of D2 |
 
 ## Research avenues
 
