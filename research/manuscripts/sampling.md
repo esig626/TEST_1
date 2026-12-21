@@ -141,7 +141,7 @@ P(\varphi)=\sum_\lambda
 \tag{9}
 $$
 
-The formal input includes diagonal pairs. Their terms vanish identically, and one can take the true prefix there. Put
+The formal input includes diagonal pairs. Their terms vanish identically, so the true prefix may be used there as a formal choice without making any queries. Put
 
 $$
 Y=I(H),\qquad Z_w=I(G_w),\qquad
@@ -359,7 +359,7 @@ $$
 
 Both products in (19) are at most $V^{4p^2}$, with natural subtraction truncated at zero when the sign test fails. The bounds use $a_i\le D_0$, $M(Q-1)+1\le MQ$, $k<2MQ^2$ and at most $M^2$ terms in $Y_0$. For the right product the exponent bound is $3p+(4p+1)(p-1)=4p^2-1$.
 
-The exact gain, cost and integer update are
+The rounded gain, its cost and the integer update have the following exact representations
 
 $$
 \begin{aligned}
@@ -432,7 +432,7 @@ In particular the powers of the label count in the horizon become powers of $\lc
 
 Let $c$ nonnegative rational masses have positive sum. For any positive integer divisible by their reduced denominators, multiplying the masses by it gives nonnegative integer weights $w_i$ with the same normalized probabilities. The product of the denominators is one such integer. This existence assertion gives no efficient way of acquiring it for a large implicit alphabet.
 
-Take a fixed exact integer prefix function $P_0$ with $P_0(0)=0$, $P_0(i+1)=P_0(i)+w_i$ for $0\le i<c$, and total $T_0=P_0(c)>0$. For $0\le t<T_0$ the lookup returns a positive-weight index with
+Take a fixed exact integer prefix function $P_0$ with $P_0(0)=0$, $P_0(i+1)=P_0(i)+w_i$ for $0\le i<c$, and total $T_0=P_0(c)>0$. For an integer threshold $0\le t<T_0$ the lookup returns a positive-weight index with
 
 $$
 P_0(i)\le t<P_0(i+1)
@@ -448,7 +448,7 @@ $$
 
 Indeed a fixed acceptable threshold may occur immediately, leaving any suffix, or after any of the $a$ rejected first blocks. The flag probability is at most $2^{-R_0}$, and for $R_0>0$ the conditional output given acceptance has probabilities $w_i/T_0$. With zero attempts only the flag occurs. If $T_0=1$, the minimal width is zero.
 
-For a tree of depth at most $H_0$, let each node have ideal probabilities $u_i$ and unconditional successful branch masses $v_i$ with $0\le v_i\le u_i$ and $1-\sum_i v_i\le\rho$, where $\rho\ge0$. The preceding draw has this property with $\rho=2^{-R_0}$. Choices and subsequent trees may depend on the path. For a leaf test valued in $[0,1]$, count every flag as zero. The ideal and capped means $I,V$ satisfy
+Consider a finitely branching tree of depth at most $H_0$. Conditional on reaching a given internal node, let $u_i$ be the ideal branch probabilities and $v_i$ the successful branch masses before any renormalization for the flag. Assume $0\le v_i\le u_i$ and $1-\sum_i v_i\le\rho$, where $\rho\ge0$. The preceding draw has this property with $\rho=2^{-R_0}$. Choices and subsequent trees may depend on the path. For a leaf test valued in $[0,1]$, count every flag as zero. The ideal and capped means $I,V$ satisfy
 
 $$
 0\le V\le I\le1,\qquad I-V\le H_0\rho .
@@ -481,7 +481,7 @@ The proof source is [MinimaxTesting.computation](../../Statement/Computation.lea
 | --- | --- |
 | Theorem 1 and §6 | [Experiment.meanLaw_spec](../../Statement/CertificateMean.lean#L70), [Experiment.letterOverlap_pow_le_sample and risk_zero_iff_letterOverlap_zero](../../Statement/CertificateOverlap.lean#L60), [Prefix.good](../../Statement/SamplingRisk.lean#L13), [Prefix.zero_mass and sampler](../../Statement/PairSampler.lean#L13), [Prefix.scale_lower, no_pair and steps_bound](../../Statement/SamplingScale.lean#L13), [Prefix.width_bounds, level_bits, answer_bits and grid_bits](../../Statement/SamplingBits.lean#L13), [Prefix.granularity, depth, base, tolerance and budget](../../Statement/SamplingBudget.lean#L13) |
 | Lemma 2 | [Prefix.digit, level_digit and Code](../../Statement/PushforwardGrid.lean#L27), [Prefix.pushforward](../../Statement/Pushforward.lean#L109), [Prefix.close, mass_bounds, law and law_error](../../Statement/PrefixLaw.lean#L29), [Prefix.perturb and prefix_error](../../Statement/PrefixProduct.lean) |
-| Lemma 3 | [Prefix.tilt_sum and Proposal.evaluate_error](../../Statement/PairEstimate.lean#L16), [Prefix.approx, per_pair_control and pair_control](../../Statement/RoundedProposal.lean#L17), [Prefix.compare_error and proposal_error](../../Statement/ProposalError.lean#L12) |
+| Lemma 3 | [Prefix.tilt_sum and Prefix.Proposal.evaluate_error](../../Statement/PairEstimate.lean#L16), [Prefix.approx, per_pair_control and pair_control](../../Statement/RoundedProposal.lean#L17), [Prefix.compare_error and proposal_error](../../Statement/ProposalError.lean#L12) |
 | Lemma 4, intervals and states | [Convolution.represents, ordered and exists_ordered](../../Statement/ConvolutionPair.lean#L27), [Convolution.interval_queries](../../Statement/ConvolutionPrefix.lean#L51), [Convolution.sizes, outside, transition_law and within_law](../../Statement/Convolution.lean#L23) |
 | Lemma 4, sampling identity | [Convolution.backward_mass](../../Statement/ConvolutionBackward.lean#L91), [Convolution.choose_law, total_eq and sample_eq](../../Statement/ConvolutionTilt.lean#L83), [Convolution.restore, pooled, pooled_mass and pooled_law](../../Statement/ConvolutionProposal.lean#L16), [Convolution.convolution](../../Statement/ConvolutionResult.lean#L10) |
 | Lemma 5 | [Prefix.Proposal.Atom, expectation and normalized_value](../../Statement/ProposalLaw.lean#L10), [Prefix.run, run_bound and drawPair_law](../../Statement/RepeatedSampling.lean#L16), [optimized_difference and Experiment.online_approved](../../Statement/OnlineTransfer.lean#L12), [Experiment.proposal_approved](../../Statement/ProposalPrecision.lean#L17), [Prefix.online_risk](../../Statement/SamplingRisk.lean#L18) |
