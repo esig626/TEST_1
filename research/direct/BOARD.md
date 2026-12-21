@@ -38,7 +38,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-03](attempts/D3-03.md) | D3 | coordinator | 2026-12-22, d396206 | Pending | Audit the tangent restriction for both directions. Test whether the loss admits a signed residual correction. | second reading pending |
 | [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | Pending | Audit D1-01 and D2-01 independently. Check the supplied diagnostics and primary references independently of the coordinator. | independent of D1 and D2 |
 | [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | Pending | Test convexity and duality for the order optimisation after D1-01. Control the cost of the fully optimised constraint. | pending independent audit |
-| [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | Pending | Investigate reverse-branch discontinuities and whether they survive common optimisation and arbitrary support and moment queries. | pending D3 |
+| [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | J1–4 sketch | Total variation obstruction. Check the numerical side conditions and derivatives. | D3-06 |
 | [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | T1-sketch | Check value_eq. No cost claim. | D3 pending |
 | [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | Pending | Control forward tails at boundary weights with order slack. Seek certified termination for D1-03. | pending separate D3 |
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | Pending | Test D2-02 under convergence of joint data and all one-observation pair moments. Seek continuity or a surviving obstruction. | pending D3 |
@@ -74,3 +74,7 @@ Follow the [persistence rule](BRIEF.md#persistence-and-closure). The coordinator
 ## Handover
 
 Prepared from `aa8db68`. The frozen files and Plan B are preserved. No attempt is claimed. On authorisation, check the frozen inputs and verification tools, publish the D0, D1 and D2 assignments and start the independent work. If interrupted, append the revision, owner, unresolved objections, viable routes and next concrete action here. Keep the problem open until the [closure conditions](BRIEF.md#persistence-and-closure) are met.
+
+### Launch record
+
+On 2026-12-22 the clean aarch64 checkout of esig626/TEST_1 was switched from research/strong-converse to the fetched research/direct-mixture-tensorisation branch. The fast-forward-only pull was current at 5e18339, also the requested ancestor. Checksum list and all four inputs passed. Pinned Lean 4.37.0-rc1 and Lake 5.0.0-src+0b77e12 with `bash scripts/verify.sh statement` passed both kernels for the definition and 25032 declarations ([log](logs/statement-5e18339.log)). This is setup evidence only. D0, D1 and D2 were published in order at 570af4b, 07cfe45 and 30661d8 before research started.
