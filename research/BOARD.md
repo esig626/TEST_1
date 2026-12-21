@@ -143,6 +143,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V13 | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. | Active | ratecheck | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) |
 | V14 | Review execution.md at a3f2392 against the original problem, primary sources and the verified declaration scopes. | Active | execverify | [V14_execverify_01](attempts/V14_execverify_01.md) |
 | V15 | Review screening.md at 3080879 against the original problem, primary sources and the verified declaration scopes. | Active | screenverify | [V15_screenverify_01](attempts/V15_screenverify_01.md) |
+| A28 | Review every condition in the original brief against the complete claimed constructive resolution, its evidence and all route decisions. Identify overlooked requirements, unresolved objections and any remaining viable route needed for closure. | Active | finalscope | [A28_finalscope_01](attempts/A28_finalscope_01.md) |
 
 ## Research avenues
 
@@ -286,6 +287,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for W13 | V13 | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) | Pending | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. |
 | Fresh referee for W14 | V14 | [V14_execverify_01](attempts/V14_execverify_01.md) | Pending | Review execution.md at a3f2392 against the original problem, primary sources and the verified declaration scopes. |
 | Fresh referee for W15 | V15 | [V15_screenverify_01](attempts/V15_screenverify_01.md) | Pending | Review screening.md at 3080879 against the original problem, primary sources and the verified declaration scopes. |
+| Independent final scope review | A28 | [A28_finalscope_01](attempts/A28_finalscope_01.md) | Pending | Review every condition in the original brief against the complete claimed constructive resolution, its evidence and all route decisions. Identify overlooked requirements, unresolved objections and any remaining viable route needed for closure. |
 
 ### Decisions on partial and superseded routes
 
