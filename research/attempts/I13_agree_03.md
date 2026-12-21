@@ -1,6 +1,6 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Shared board](../BOARD.md) · [Brief](../BRIEF.md)
 
 ## Assignment
 
@@ -14,52 +14,83 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Claims
 
+Let $F$ be any field of order $q$, $t\ge2$ an integer with $4t^2\le q$, and $U$ the uniform law on words $X=F^F$. The only hidden parameter is an arbitrary probability $p$ on $X$. For arbitrary query type $Q$ and arbitrary known maps $c:Q\to\mathbb R$ and $g:Q\to(X\to\mathbb R)$, one query $z\in Q$ returns
+$$c(z)+\sum_x p(x)g(z)(x).$$
+A deterministic tree with at most $k$ queries may stop early. Each query's continuation is an arbitrary function of its exact real answer. The output type $Y$ is arbitrary except where a real estimate is specified. All internal computations and memory are free. No independent sampler, membership oracle for hidden masses or input listing the masses is assumed.
+
+Write $Z(p)$ for the probability that two independent draws from $p$ agree nowhere. Define the budget condition $C(m)$ by $2m^2(48t!)^3\le q^t$. A witness below is a law $p$ with
+$$|Z(U)-Z(p)|\ge1/(8t!),\qquad \mathrm{TV}(p,D_\theta)\le 1/(16t!)$$
+for some coordinatewise permuted polynomial law $D_\theta$ from [I9](I9_agree_01.md). The witness can depend on the procedure.
+
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
+| I13-A | For every tree, every $c,g$ and every finite set $E$ of additional real tests on $X$, if $C(k+|E|+1)$ holds, some witness has the same output as $U$ and matches its expectation for every test in $E$. | sketch | Apply I10-G on the linear span of the transcript's integrands, constants and $E$. | [I10-G](I10_agree_02.md) |
+| I13-P | Under $C(k+q^4+1)$ the same output is obtained on a witness whose one- and two-position marginals all equal those of $U$. | sketch | Include all $q^4$ ordered coordinate and symbol tests in $E$. | I13-A |
+| I13-E | Under $C(k+q^4+1)$ every real-output tree has absolute error at least $1/(16t!)$ in estimating $Z$ on some probability with the same one- and two-position marginals as $U$. | sketch | Triangle inequality for the common output. | I13-P |
+| I13-X | For words on any nonempty finite alphabet with the same one- and two-position marginals as uniform words, the mean agreement count against any fixed word is one. With total mass one, $\mathbb E[K-1_{K>0}]=Z(p)$ for the two-draw agreement count. | sketch | Sum the one-position identities and use linearity. | I9 reference uniformity |
+| I13-M | Under I13-P, for every public [mask design](I11_mask_01.md) on these words and $n\ge1$, the scalar queries can be taken to be normalized one-observation likelihood integrals for the actual experiment. | sketch | Each query is the known offset plus a linear functional of the hidden word law by [row_query](../../Statement/MaskExperiment.lean#L166-L169). | I13-P, I11 |
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**Transcript reduction.** For each response function run the tree once. If it stops the empty set suffices. Otherwise keep its first query and the trace of the subtree selected by its reply. Induction gives a finite set of at most $k$ queries such that matching all their replies ensures the same output. This handles arbitrary branching without continuity. The trace can itself be part of the output. Apply this construction with the oracle for $U$. The span has dimension at most $k+|E|+1$ even if some tests are redundant or some query is repeated. Every law from I10-G for this span has all required replies, including the known offsets.
+
+**Two-position tests.** The indicators $1_{x_i=a,\ x_j=b}$ use at most $q^4$ functions. Repeated positions with the same prescribed symbol recover one-position marginals. Even if the common marginals are provided for free, the two laws still satisfy the same promise. As their $Z$ values differ by at least $1/(8t!)$, one error is at least half the gap.
 
 ## Attempt history
 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
 | --- | --- | --- | --- | --- |
+| 2026-12-21, claim `3dcc32e` | Generalize the [I7](I7_coord_04.md) trace idea to arbitrary query and output types. | A finite set avoids padding the trace with dummy queries. | A probe of a two-word law is excluded by the stated model. | Empty query types and stopping before the budget are allowed. |
+| 2026-12-21, `5d16205` | Include every ordered two-position test and use one-position uniformity to derive the excess count identity. | I13-A, P, E and X compiled. | This does not yet explain how the hidden count affects minimax risk. | The proof works on all finite fields of the stated size. |
+| 2026-12-21, `56ff11d` | Transfer the result to mask-row queries and bundle word-level claims. | I13-M and the replay declaration compiled. | A general design need not produce a numerical risk gap. | [I14](I14_agree_04.md) uses a specific encoding. |
 
 ## Tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+The same cell-indexed array is used for both ceiling paths for every positive rate. [F1](F1_formal_01.md) and [I3](I3_formal_02.md) give the full-mixture column with $E=e_n^\star$ and $S=1-E$.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| Test | Full mixture compared with $E$ | Result of I13 | Remaining gap |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| Finite guarantee | $1-\sqrt S\le B\le E$ | Two matched transcripts have distinguishable $Z$ values. | An interval for $Z$ need not yield an admissible interval for $E$. |
+| Error exponent | Both limits preserved on both paths. | No exponent conclusion on either path. | Need the relative effect of the event on risk. |
+| Success exponent | On exponential paths both limits can lose half. On linear paths both vanish. | No exponent conclusion on either path. | Need a success comparison at sufficient precision. |
+| Both limit sets | Both transfer on both grids with all boundary memberships. | No rate conclusion. | The target gap can shrink with $t$. |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+**Cost model and scaling.** Fixing all ordered two-position marginals costs up to $q^4$ extra linear conditions in the existence proof, even if they are freely supplied. No charge is assumed for choosing integrands from previous replies. An arbitrarily precise exact real response is one call. The decision tree can have infinitely many branches. A depth bound controls the number of calls on a realized path.
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
+For the scaling columns only, use the [L2](L2_lit_01.md) choice $q=\Theta(M^{1/8})$, $t=\lfloor\sqrt{\log q}\rfloor$. At $t$ growing this way, $\log(t!)=O(t\log t)$ and the logarithm of the dimension budget is $(t/2)\log q-O(t\log t)$. Subtracting $q^4+1$ leaves the same leading growth. The estimates in the table are conditional substitutions in the exact finite inequality.
+
+| Quantity | General $n,M$ | Exponential grid | Linear grid |
 | --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+| Maximum depth excluded at absolute error strictly below $1/(16t!)$ for $Z$ | $\lfloor q^{t/2}/\sqrt{2(48t!)^3}\rfloor-q^4-1$ for nonnegative budget. | $\exp(\Theta_\gamma(n^{3/2}))$ | $\exp(\Theta_\gamma((\log n)^{3/2}))$ |
+| Parameters and constraints | Arbitrary selection maps, up to $k+q^4+1$ matched linear constraints and $q^q$ nonnegative masses. | $\exp(\Theta_\gamma(ne^{n\gamma/8}))$ masses. | $\exp(\Theta_\gamma(n^{1/8}\log n))$ masses. |
+| Work, precision and memory | At least one unit per call. No separate memory bound. The gap scale takes $O(t\log t)$ fractional bits. | $O_\gamma(\sqrt n\log n)$ bits. | $O_\gamma(\sqrt{\log n}\log\log n)$ bits. |
 
 ## Impossibility and recovery
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
+The depth exclusion is for $Z$ with the indicated absolute precision, even with exact symbol-pair information and fully adaptive affine probes. A sampler or a genuine two-draw query can reveal different information. With full unary access, one exact singleton probe per word recovers every mass, so direct summation of $Z$ takes $q^q$ calls and $O(q\cdot q^{2q})$ arithmetic and symbol comparisons using $O(q^q)$ stored masses. No lower bound matching this recovery cost is claimed. The obstruction alone leaves open coarser guarantees, randomized methods, and the four minimax tests.
 
 ## Independent audit
 
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
+[A9](A9_discrepancy_01.md) is assigned the independent review. The claims are analytic and do not rely on computed examples. Kernel verification and the final audit verdict remain separate.
 
 ## Formal verification
 
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
+Lean 4.37.0-rc1, pinned dependencies. The serialized local checks for the final versions each returned exit 0 with empty output. See the table for exact types, sources and the separate verification commands.
 
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
+```sh
+bash .lake/obj AgreementTrace
+bash .lake/obj AgreementMask
+bash .lake/obj AgreementBundle
+```
+
+| Claim ID | Exact Lean type | Revision, module and declaration | Verification command | Log and exit status | Independent reviewer |
 | --- | --- | --- | --- | --- | --- |
+| I13-A | [adaptive_gap](../../Statement/AgreementTrace.lean#L53-L62) | `5d16205`, `Statement.AgreementTrace`, `MinimaxTesting.Agreement.adaptive_gap` | `bash scripts/verify.sh theorem Statement.AgreementTrace MinimaxTesting.Agreement.adaptive_gap` | Pending | A9 |
+| I13-P | [adaptive_pairs](../../Statement/AgreementTrace.lean#L86-L94) | `5d16205`, `Statement.AgreementTrace`, `MinimaxTesting.Agreement.adaptive_pairs` | `bash scripts/verify.sh theorem Statement.AgreementTrace MinimaxTesting.Agreement.adaptive_pairs` | Pending | A9 |
+| I13-E | [adaptive_error](../../Statement/AgreementTrace.lean#L111-L116) | `5d16205`, `Statement.AgreementTrace`, `MinimaxTesting.Agreement.adaptive_error` | `bash scripts/verify.sh theorem Statement.AgreementTrace MinimaxTesting.Agreement.adaptive_error` | Pending | A9 |
+| I13-X | [SamePairs.mean](../../Statement/AgreementTrace.lean#L135-L137) | `5d16205`, `Statement.AgreementTrace`, `MinimaxTesting.Agreement.SamePairs.mean` | `bash scripts/verify.sh theorem Statement.AgreementTrace MinimaxTesting.Agreement.SamePairs.mean` | Pending | A9 |
+| I13-X | [SamePairs.excess](../../Statement/AgreementTrace.lean#L159-L162) | `5d16205`, `Statement.AgreementTrace`, `MinimaxTesting.Agreement.SamePairs.excess` | `bash scripts/verify.sh theorem Statement.AgreementTrace MinimaxTesting.Agreement.SamePairs.excess` | Pending | A9 |
+| I13-M | [mask_transcript](../../Statement/AgreementMask.lean#L33-L41) | `56ff11d`, `Statement.AgreementMask`, `MinimaxTesting.Agreement.mask_transcript` | `bash scripts/verify.sh theorem Statement.AgreementMask MinimaxTesting.Agreement.mask_transcript` | Pending | A9 |
+| I9-W, I10 and I13-A/P/E/X | [Joint word-level type](../../Statement/AgreementBundle.lean#L15-L72) | `56ff11d`, `Statement.AgreementBundle`, `MinimaxTesting.Agreement.agreement_bundle` | `bash scripts/verify.sh theorem Statement.AgreementBundle MinimaxTesting.Agreement.agreement_bundle` | Pending | A9 |
 
 ## Outcome
 
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+At `56ff11d` the adaptive obstruction applies to a two-word statistic with matched low-order marginals. The mask corollary provides the same outputs on actual rows. The next step is the [two-observation risk transfer](I14_agree_04.md). See the [board](../BOARD.md#research-avenues) for remaining requirements and audit progress.
