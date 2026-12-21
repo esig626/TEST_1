@@ -44,22 +44,22 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | K1–3 sketch | TV and pairwise moment discontinuity. Mixture moments survive. | D3-07 |
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | T1 sketch | Exact type at 82dd235 confirmed. Inverse not costed. | D4-01 audit |
 | [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | J-audit sketch | Independent integer certificates and full-weight checks of J1–4. | D2-02 audit |
-| [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | T2 sketch | Bounded ratio inversion. Evaluation precision and tail control open. | pending D3 |
+| [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | T2 sketch | Explicit Fourier formula accepted by scope. Full cost open. | D3-11 |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | L1–3 sketch | Two draws, fixed one-law mixture moment convergence. Richer tests survive. | D3-09 |
 | [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | K1–3 sketch | Independent script and audit. | D2-03 audit |
 | [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | 03a–d sketch | Checked margins at both endpoints. Inner enclosures still required. | D1-03 audit |
-| [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | T2 sketch | Locally elaborated explicit_eq. Run the audit and replays. | pending D3 |
-| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | energy sketch | Checked locally. Included in T2 dependencies. | pending D3 |
+| [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | T2 sketch | 93d07b3 built. Axiom audit and kernel checks underway. | D3-11 |
+| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | E1 sketch | 93d07b3 built as T2 dependency. | D3-11 |
 | [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | N1–4 sketch | Computable law descriptions and non-effective single-letter tests distinguished. | pending D3 |
 | [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | L1–3 sketch | Independent integer checks. Scope restriction remains. | D2-04 audit |
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | 04a–d sketch | Rational repair accepted. Enumeration and unbounded oracle remain. | D1-04 audit |
 | [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | 06a–e sketch | Finite-alphabet evaluation and log-cell approximation. Check M dependence. | D3-13 |
-| [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | Pending | Check explicit_eq and its dependencies at 93d07b3. Verify that the new scalar limits have the announced mathematical and analytical scope. | independent of D1 and D4 |
+| [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | E1 T2 A2 sketch | Identity scope accepted, access and truncation still under review. | D1-07 for A2 |
 | [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | Pending | Formalise the conditional separation in N1–2, without narrowing formal coverage of the main question. | pending D3 |
 | [D3-12](attempts/D3-12.md) | D3 | coordinator | 2026-12-22, ad47fee | Pending | Check N1–N4 against the full cost and access rules. Distinguish arbitrary one-observation oracles from numerical implementation. | independent of D2 |
-| [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | Pending | Resolve the sample enumeration objection in D1-04 by a law-specific scale partition. Charge access explicitly and bound conditional finite work. | pending independent audit |
+| [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | P1 sketch | Scale profile cutoff replaces short lists. Worst-case oracle uncosted. | D3-14 |
 | [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | Pending | Seek joint polynomial work or identify the structural bottleneck in the finite alphabet algorithm. Preserve full common optimisation. | pending independent audit |
-| [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | Pending | Independently rederive D1-06 complexity and accuracy. Check hidden moment processing and bit length. | independent of construction |
+| [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | 06a–e sketch | Finite-alphabet cost audit. Correct dyadic storage by one bit per factor. | D1-06 audit |
 
 ## Research avenues
 
