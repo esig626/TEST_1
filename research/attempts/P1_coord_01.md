@@ -1,6 +1,6 @@
-# Attempt record
+# P1_coord_01
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Environment](../ENVIRONMENT.md)
 
 ## Assignment
 
@@ -12,54 +12,16 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
 | Dependencies and their verification status | T4 Fourier margin, X1 and X2. This transfer does not certify the evaluation algorithm. |
 
-## Claims
+## Claims and comparisons
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**P1-M, sketch.** At a lawful X2 cell, if y≤t and t−y≤r/(4M), then 1−√(1−r)≤y≤r and 1−y≤3(1−r). The score margin absorbs this loss because 1/M≤1−r≤√(1−r). Thus both extended exponent pairs and the two endpoint tests are preserved under both laws from any eventually valid such sequence.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**P1-S, sketch.** If |z−t|≤δ and 8Mδ≤max(0,z−δ), the lower endpoint y=max(0,z−δ) meets the hypotheses above. It also works at exactly zero if the enclosure is exact. This sufficient rule does not give the X2 sharpened thresholds for y. It gives the N1 tests by direct comparison.
 
-## Attempt history
+## History and cost
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+2026-12-21, [ScorePrecision](../../Statement/ScorePrecision.lean) at `f16f146`. A fixed tolerance can mask a small risk, so use a lower endpoint and a relative stopping condition. For success, split the factor of three into two comparisons with an intermediate min(2(1−r),1−y). This reuses the extended-log theorem without excluding zero. The extra work is a constant number of scalar operations once a validated enclosure is available. T2, T4-C and I4 address different aspects of computing one. No universal termination claim at δ>0 and r=0.
 
-## Tightness and cost
+## Audit and verification
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+[A4](A4_fourier_01.md) reviewed the exact condition, its scope and limitations. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The official replay is in progress. No numerical experiment is evidence for these statements.

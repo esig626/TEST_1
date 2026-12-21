@@ -1,6 +1,6 @@
-# Attempt record
+# R1_coord_02
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Environment](../ENVIRONMENT.md)
 
 ## Assignment
 
@@ -12,54 +12,14 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. |
 | Dependencies and their verification status | Realization at c815492, path spacing from arithmetic and exponential growth. |
 
-## Claims
+## Claims and comparisons
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**R1-P, sketch.** For each injectively indexed sequence of pairs (regime, positive rate) and any table u(i,n)∈[0,1], one fixed array of frozen experiments achieves risk u(i,n)(1−1/M) eventually on each indexed path i. The onset can depend on i. Thus every indexed path can independently prescribe any real limit in [0,1] or an oscillating sequence. This rules out any general interval requirement and includes the possibility of prescribing opposite endpoints on two disjoint dense countable sets. The latter consequences have no separate formal statements. No extension to arbitrary uncountable prescriptions is asserted.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+## History and cost
 
-## Attempt history
+2026-12-21, [RatePaths](../../Statement/RatePaths.lean) at `dbf0692`. Two distinct paths eventually select different cells. Use exponential growth to separate the two kinds, and a diverging difference for two positive rates of the same kind. At each cell use the first enumerated path hitting the cell, or zero when none does. For each i it suffices to separate from the finitely many smaller indices. Realize the prescribed value using the common atom theorem. This construction proves existence and does not implement a finite search for a missing path. It makes no complexity or new exponent claim. N1 and X2 treat arbitrary qualifying sets separately.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+## Audit and verification
 
-## Tightness and cost
-
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+[A3](A3_cost_01.md) and [A4](A4_fourier_01.md) checked the order of quantifiers. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The official replay is in progress. No numerical experiment is evidence for these statements.

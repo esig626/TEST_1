@@ -1,6 +1,6 @@
-# Attempt record
+# X2_coord_02
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Environment](../ENVIRONMENT.md)
 
 ## Assignment
 
@@ -12,54 +12,21 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. |
 | Dependencies and their verification status | T4, X1, R1 and F1. |
 
-## Claims
+## Claims and comparisons
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**X2-F, sketch.** For every experiment and every dominating probability, let t be the T5 explicit Fourier converse. It equals the order M+2 integrated power converse. With r the minimax risk, B the entire optimized mixture and f=1−1/(M+2), the [exact finite tests](../../Statement/FourierTests.lean) include
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+* f r ≤ t ≤ r, 1−t ≤ 2(1−r) and t≥1−√(1−r)+√(1−r)r/4.
+* 1−√(1−B) ≤ t ≤ 1−(1−B)². B separately meets the square-root guarantee by F1.
 
-## Attempt history
+**X2-S, sketch.** Fix ε∈[0,1]. At any legal n,M, reliability r≤ε requires t≤ε and is sufficient when t≤f ε. The gap in these thresholds is ε/(M+2). Near-certain error r≥1−ε requires t≥max(f(1−ε),1−2ε), while t≥1−ε suffices. Their separation is min((1−ε)/(M+2),ε). This follows by the weighted arithmetic-geometric mean bound on (1−r)^(1−1/(M+2)) and the success comparison. These conditions hold for arbitrary sample sets and also for their tails under any size function m. Use m(n)=M, ⌈exp(nγ)⌉ or ⌈nγ⌉. See [N1](N1_coord_01.md) for the interpretation of empty sets, first sizes and permanent guarantees. The thresholds need not give the exact qualifying set.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+**X2-L, sketch.** Fix one array before varying γ. On each grid for every γ>0, extended lower and upper error exponents agree for r,t,B, and success exponents agree for r and t. Both B and t preserve zero and one convergence in both directions, including all boundaries of both sets. In fact |t−r|≤1/(M+2), so t preserves every real limit, including intermediate values and nonconvergence. No monotonicity, fixed measurable space, or choice of a universal threshold is required. [I3](I3_formal_02.md) addresses the separate question about B's success exponent.
 
-## Tightness and cost
+## History and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+2026-12-21. At `e176667` used the T4 Fourier score and the verified X1 implications. The first radial cutoff used a nonconstructively chosen bump, which did not give a term count. [T5](T5_construct_04.md) resolves this issue with an elementary radial transition and pointwise equality of the optimized scores. [Synthesis](../../Statement/Synthesis.lean) exposes the explicit cutoff, all row witnesses, sharper finite bounds, stability and joint grid results. Its formula uses one parameterized single-observation integral, two auxiliary M-dimensional integrals, M weights and two scalars. It has O(M) arithmetic terms with powers counted analytically. Scalar oracle calls indexed by frequency are a continuum. T4-C counts deterministic quadrature, T2 investigates randomized evaluation. Neither algorithm's complexity is proved by this Lean target.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+## Audit and verification
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+[A4](A4_fourier_01.md) independently checked the scope and numerical distinctions. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The official replay is in progress. No numerical experiment is evidence for these statements.
