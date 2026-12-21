@@ -1,7 +1,7 @@
 import Statement
 import Statement.Transfer
 import Statement.Formal
-import Statement.PowerFinite
+import Statement.PowerTransform
 
 /-!
 A sequence of arbitrary experiments can be represented by the three real
@@ -60,12 +60,13 @@ structures, the laws, the label counts and dominators may all depend on n. -/
 def Row (n : ℕ) (r b t : ℝ) : Prop :=
   ∃ (X : Type u) (_ : MeasurableSpace X) (M : ℕ) (E : Experiment X n M)
     (μ : ProbabilityMeasure X), (∀ c, (E.R c : Measure X) ≪ (μ : Measure X)) ∧
-    r = E.minimaxRisk ∧ b = E.mixtureConverse ∧ t = E.powerConverse μ ((M : ℝ) + 2)
+    r = E.minimaxRisk ∧ b = E.mixtureConverse ∧ t = E.transformedConverse μ
 
 theorem row_bounds {n : ℕ} {r b t : ℝ} (h : Row.{u} n r b t) :
     Accurate r b ∧ Accurate r t ∧ 1 - t ≤ 2 * (1 - r) ∧
     1 - Real.sqrt (1 - b) ≤ t ∧ t ≤ 1 - (1 - b)^2 := by
   obtain ⟨X,ms,M,E,μ,hμ,rfl,rfl,rfl⟩ := h
+  rw [E.transformedConverse_eq μ]
   obtain ⟨_,hB,hB',_⟩ := mixtureProof E
   obtain ⟨_,ht,ht',hs⟩ := E.powerConverse_finite μ hμ
   have h₁ := E.minimaxRisk_mem
@@ -127,9 +128,9 @@ theorem row_finite {n : ℕ} {r b t ε : ℝ} (h : Row.{u} n r b t)
     thresholds r b ε ∧ thresholds r t ε :=
   ⟨finite (row_bounds h).1 he, finite (row_bounds h).2.1 he⟩
 
-/-- A single replay target for the integrated power comparison, including
+/-- A single replay target for the single-observation power comparison, including
 existence at every experiment, the two finite tests, and both exponent pairs.
-The one-observation evaluation problem is separate. -/
+The computational cost problem is separate. -/
 theorem comparison :
     (∀ {n M : ℕ} {X : Type u} [MeasurableSpace X] (E : Experiment X n M),
       ∃ t : ℝ, Row.{u} n E.minimaxRisk E.mixtureConverse t) ∧
