@@ -58,6 +58,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T10 | Prove a finite regret inequality and an explicit optimization guarantee for normalized scores with nonnegative supporting vectors. Track gradient precision and work. | Active | coord | [T10_coord_06](attempts/T10_coord_06.md) |
 | V5 | Fresh review of precision.md at cce7e0a against 2c59026 and primary literature. | Active | referee | [V5_referee_05](attempts/V5_referee_05.md) |
 | I10 | Bound the second moment of linear queries on permuted polynomial words via centered coordinate projections and subset probabilities. | Active | agree | [I10_agree_02](attempts/I10_agree_02.md) |
+| A8 | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. | Active | methods | [A8_methods_01](attempts/A8_methods_01.md) |
 
 ## Research avenues
 
@@ -116,6 +117,7 @@ During research, add each distinct approach as it is identified, including those
 | Simplex optimization by multiplicative weights | T10 | [T10_coord_06](attempts/T10_coord_06.md) | Pending | Prove a finite regret inequality and an explicit optimization guarantee for normalized scores with nonnegative supporting vectors. Track gradient precision and work. |
 | Fresh referee for precision limits | V5 | [V5_referee_05](attempts/V5_referee_05.md) | Pending | Fresh review of precision.md at cce7e0a against 2c59026 and primary literature. |
 | Variance under coordinate permutations | I10 | [I10_agree_02](attempts/I10_agree_02.md) | Pending | Bound the second moment of linear queries on permuted polynomial words via centered coordinate projections and subset probabilities. |
+| Independent verification of word and optimization methods | A8 | [A8_methods_01](attempts/A8_methods_01.md) | Pending | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
