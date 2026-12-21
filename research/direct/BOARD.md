@@ -2,7 +2,7 @@
 
 [Active brief](BRIEF.md) · [Frozen definition](../../Statement.lean#L87-L118) · [Attempt template](attempts/TEMPLATE.md) · [Verification](../../README.md#verification)
 
-**Open. Programme prepared for inspection.** No research run has started. The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
+**Open. Research in progress.** The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
 
 ## Claiming work
 
@@ -14,7 +14,7 @@ Use one record for each distinct attempt, including audits and failed approaches
 
 | Item | Task | Evidence needed | State |
 | --- | --- | --- | --- |
-| D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Unclaimed |
+| D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Assigned |
 | D1 | Construct a direct tensorisation of the full mixture | Derivation from the frozen constraint, tightness and complete cost accounting | Unclaimed |
 | D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Unclaimed |
 | D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | Awaiting claims |
@@ -29,6 +29,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 
 | ID and record | Work item | Agent | Date and base revision | Claim IDs and labels | State and next action | Independent reviewer |
 | --- | --- | --- | --- | --- | --- | --- |
+| [D0-01](attempts/D0-01.md) | D0 | coordinator | 2026-12-22, 5e18339 | Pending | Specify the Lean target, its negation and admissibility for the full optimisation. Scope independently compares the definitions with the brief. | scope |
 
 ## Research avenues
 
