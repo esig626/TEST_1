@@ -54,6 +54,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | L1–3 sketch | Independent integer checks. Scope restriction remains. | D2-04 audit |
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | Pending | Check D1-04 compressed certificates, the oracle and actual costs. | independent of D1 |
 | [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | Pending | Control log-grid dependence on n and precision via local interpolation and finite moments. Track exponential dependence on M and support queries. | pending D3 |
+| [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | Pending | Check explicit_eq and its dependencies at 93d07b3. Verify that the new scalar limits have the announced mathematical and analytical scope. | independent of D1 and D4 |
 
 ## Research avenues
 
