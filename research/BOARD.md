@@ -44,6 +44,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V3 | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. | Active | referee | [V3_referee_03](attempts/V3_referee_03.md) |
 | I5 | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. | Active | construct | [I5_construct_07](attempts/I5_construct_07.md) |
 | I6 | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. | Active | binary | [I6_binary_01](attempts/I6_binary_01.md) |
+| I7 | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. | Active | coord | [I7_coord_04](attempts/I7_coord_04.md) |
 
 ## Research avenues
 
@@ -88,6 +89,7 @@ During research, add each distinct approach as it is identified, including those
 | Referee for matched tables | V3 | [V3_referee_03](attempts/V3_referee_03.md) | Pending | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. |
 | Quadratic obstruction for exact finite traces | I5 | [I5_construct_07](attempts/I5_construct_07.md) | Pending | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. |
 | Realization of hidden reliability levels | I6 | [I6_binary_01](attempts/I6_binary_01.md) | Pending | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. |
+| Adaptive scalar access with exact replies | I7 | [I7_coord_04](attempts/I7_coord_04.md) | Pending | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
