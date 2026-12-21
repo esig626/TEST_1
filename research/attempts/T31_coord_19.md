@@ -14,7 +14,7 @@
 
 **T31-S, sketch.** At `abf7ed4` set $b=\mathrm{width}(4M)+n^2+s$ and $\delta=2^{-b}$. [Screen all distinct pairs](../../Statement/PilotScreen.lean) by one-draw overlap estimates to absolute error $\delta$. Any reply greater than $2\delta$ certifies overlap at least $\delta$, enough for T27. Otherwise $r\le3(M-1)\delta<2^{-n^2-s}$ by the W6 row bound. Report zero in that case and retain the upper certificate. For any finite question take $2^{-s}\le\min(\varepsilon,1-\varepsilon)$, which certifies reliability and rules out near-certain error on quiet cells. For a tolerance-independent score take $s=0$.
 
-**T31-L, sketch.** For every eventually valid sequence with an Approved comparison $x$ on which $y=x$ or $y=0$ and $r\le2^{-n^2}$, the [limit theorem](../../Statement/PilotLimits.lean) preserves all W4 asymptotic claims. On quiet cells take x equal to the true analytical Fourier bound as a witness only. The [error exponent argument](../../Statement/PilotDecay.lean) uses a threshold strictly between any putative pair of unequal lower or upper limits. Both exponents exceed that threshold eventually at every change, since the smaller one is at least $n\log 2$. This also handles infinity. For correct decisions $1-x\le1-y\le2(1-x)$ eventually. The ordinary difference tends to zero by squeezing.
+**T31-L, sketch.** For every sequence with $m(n)\to\infty$ and eventual Screened comparisons, take the Approved witness $x$ on which $y=x$ or $y=0$ and $r\le2^{-n^2}$, the [limit theorem](../../Statement/PilotLimits.lean) preserves all W4 asymptotic claims. On quiet cells take x equal to the true analytical Fourier bound as a witness only. The [error exponent argument](../../Statement/PilotDecay.lean) uses a threshold strictly between any putative pair of unequal lower or upper limits. Both exponents exceed that threshold eventually at every change, since the smaller one is at least $n\log 2$. This also handles infinity. For correct decisions $1-x\le1-y\le2(1-x)$ eventually. The ordinary difference tends to zero by squeezing.
 
 ## Tests and cost
 
@@ -25,6 +25,7 @@ Outside any oracle implementation, the pilot uses $M(M-1)$ comparisons and at mo
 
 | Exact type and proof | Revision | Formal command | Review |
 | --- | --- | --- | --- |
+| [`Pilot.screen`](../../Statement/PilotScreen.lean) | `abf7ed4` | `bash scripts/verify.sh theorem Statement.PilotScreen MinimaxTesting.Pilot.screen` | [A18](A18_order_01.md) |
 | [`Pilot.screened_grids`](../../Statement/PilotLimits.lean) | `abf7ed4` | `bash scripts/verify.sh theorem Statement.PilotLimits MinimaxTesting.Pilot.screened_grids` | [A18](A18_order_01.md) |
 
 Local Lean build passed with [pinned tools](../ENVIRONMENT.md). A joint target is planned to avoid duplicating the large export. Independent audit, transitive axiom checks and two-kernel replay remain pending. No impossibility conclusion.
