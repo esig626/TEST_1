@@ -6,13 +6,21 @@
 
 ## Work available
 
+When research begins, assign T1 and I1 to different agents at the outset. Run both in parallel. I2 examines what information would resolve any obstruction. Each claim goes to an auditor independent of its authors.
+
 | ID | Question or deliverable | State | Agent | Attempt records |
 | --- | --- | --- | --- | --- |
 | F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Unclaimed | | |
-| T1 | Tensorise the full optimised mixture converse. Quantify the loss at finite $n,M$ and at both error limits. | Unclaimed | | |
+| T1 | Construct a tensorisation of the full mixture. Apply the [four tests](BRIEF.md#four-tests-of-tightness) and report [analytical size and evaluation cost](BRIEF.md#computational-usefulness) under both growth laws. | Unclaimed | | |
+| I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Unclaimed | | |
+| I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Unclaimed | | |
 | E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Unclaimed | | |
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Unclaimed | | |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Unclaimed | | |
+
+## Comparing results
+
+For each construction and claimed obstruction, complete the corresponding sections in the [attempt record](attempts/TEMPLATE.md). Link the evidence for finite accuracy, the error exponent, the success exponent and both critical growth rates. Keep the exponential and linear regimes separate. Compare the original mixture with the true error before assessing any further loss.
 
 ## How to claim work
 

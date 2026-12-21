@@ -27,15 +27,41 @@ Allow arbitrary measurable spaces and arbitrary sampling laws, including coincid
 
 Use the [entire optimised expression](../Statement.lean#L85-L118) as the benchmark. The same $Q_n=\sum_{c\in C_M}w_cR_c^{\otimes n}$ serves all labels. The order $\lambda>1$ and the divergence direction are optimised separately for each label. Include all probability vectors, including zero weights, and handle infinite divergences.
 
-Seek an exact tensorisation or a provably tight comparison. Use any mathematical method. Give an expression in terms of the individual observation laws with explicit dependence on $n$ and $M$. Identify every input, integral and optimisation, and how their number and dimension grow. Leaving a product space integral, the unknown risk or an equivalent computation of the original mixture inside an input does not resolve this task.
+Seek an exact tensorisation or a provably tight comparison using any mathematical method. Start constructive work and the [independent impossibility investigation](#independent-investigation-of-impossibility) in parallel once research is authorised.
 
-Compare every candidate directly with the full mixture converse. Quantify any loss uniformly as $n$ and $M$ vary. Aim to retain the finite sample accuracy of the frozen theorem
+### Four tests of tightness
 
-$$1-\sqrt{1-e_n^\star}\ \leq\ \text{tensorised converse}\ \leq\ e_n^\star.$$
+First prove that the proposed expression is a valid lower bound in $[0,1]$. Compare it directly with the full optimised mixture converse. Quantify any loss from changing the mixtures, orders or directions. For each test distinguish what the original mixture achieves relative to $e_n^\star$ from what is lost in tensorising it. Call a tensorisation fully tight only if all four tests hold in the stated generality. Record partial results separately.
 
-If a different accuracy guarantee emerges, quantify precisely what it preserves and what is lost. Verify separately what happens as $e_n^\star$ tends to zero and as it tends to one. A constant fraction of the error alone can stay bounded away from one even when the error tends to one. Prove any claimed rate of decay of $e_n^\star$ or $1-e_n^\star$ separately. If a derivation uses a fixed order, a subset of mixtures or a single divergence direction, prove what survives relative to the full optimisation. Record any weaker bound that misses the transition as partial progress.
+1. **Finite sample accuracy.** For every admissible experiment, $n\geq1$ and $M\geq2$, establish the full guarantee $1-\sqrt{1-e_n^\star}\leq\text{tensorised converse}\leq e_n^\star$. If it fails, determine the strongest uniform comparison available.
+2. **Error exponent.** Compare $-\frac{1}{n}\log(\text{tensorised converse})$ with $-\frac{1}{n}\log e_n^\star$. Establish whether the exponential decay rate of the probability of incorrect identification is preserved.
+3. **Success exponent.** Compare $-\frac{1}{n}\log(1-\text{tensorised converse})$ with $-\frac{1}{n}\log(1-e_n^\star)$. Establish whether the exponential decay rate of the probability of correct identification is preserved.
+4. **Both critical growth rates.** Under each growth law, prove that the tensorised converse tends to zero exactly for the rates $\gamma$ where $e_n^\star\to0$, and tends to one exactly for the rates where $e_n^\star\to1$. Compare the two sets of rates separately, including membership of their boundaries. Identify the critical rates when they exist. This test still applies when a set is empty or has no single threshold.
 
-The supplied manuscript gives a mathematical argument for the mixture guarantee. `MinimaxTesting.MixtureTheorem` is currently a Lean proposition with no proof. During exploration record any dependence on it. Discharge that dependence before counting a result as proved.
+Apply tests 2 and 3 to both growth laws for every $\gamma>0$. Require equality of the respective lower limits and upper limits, using $-\log 0=+\infty$. This covers zero exponents, exact zero probabilities and sequences without a limiting exponent. Test 4 also covers convergence slower than exponential decay.
+
+Track the implications between the tests. Under test 1, use $1-\sqrt{1-e_n^\star}\geq e_n^\star/2$ to check the error exponent and the two sides of the full comparison to check both sets of rates. For test 3, the same guarantee gives only
+
+$$1-e_n^\star\leq 1-\text{tensorised converse}\leq\sqrt{1-e_n^\star}.$$
+
+This leaves room for a factor of two in the success exponent. Investigate that gap for the full mixture itself before attributing it to tensorisation. The supplied manuscript gives a mathematical argument for the mixture guarantee. `MinimaxTesting.MixtureTheorem` remains an unproved Lean proposition. Record and discharge any dependence on it before counting a result as proved.
+
+### Computational usefulness
+
+Express the bound through quantities evaluated on individual observations. Show exactly how $n$ enters and how the information from the $M$ laws is combined. Exclude hidden computations of $e_n^\star$, integrals over $\mathcal X^n$ and equivalent evaluations of the original product mixture.
+
+* **Analytical size.** The target is a formula whose number of terms, individual observation integrals, free parameters and constraints is bounded independently of $n$ for fixed $M$ and grows at most polynomially in $M$. Include auxiliary functions, the dimension of every optimisation and all terms represented by compact sums or recursions. State the actual growth in $n$ and $M$ for every alternative, even when it misses this target.
+* **Evaluation cost.** Specify what access to the laws is assumed. For arbitrary measures, separate the number of calls to individual observation integrals from the cost of computing them. Include preparation, optimisation, arithmetic precision and memory. The practical target is polynomial work in $n$ and $M$ at stated precision. Show how much precision the four tests need. A fixed absolute tolerance may hide a vanishing probability.
+* **Scaling.** Substitute both growth laws into the cost estimates. A term $M^k$ for fixed $k>0$ grows exponentially in $n$ in one regime and polynomially in the other. Identify any use of extra structure to reduce that cost. Report mathematical tightness and computational feasibility separately.
+
+### Independent investigation of impossibility
+
+Assign separate agents to constructive work and to challenging the possibility of a fully tight tensorisation. The latter must investigate the general question independently of the particular constructions tried. A further agent audits each proposed proof or disproof.
+
+1. **Specify the scope.** State which information about each law is available, which operations or queries are allowed and which of the four tests is at issue. Distinguish a failure of one inequality, insufficient information and prohibitive computational cost.
+2. **Prove the obstruction.** Quantify over every method in the stated class. One possible route is to find admissible experiments indistinguishable from the retained information that require incompatible answers. For finite accuracy show that no common bound can meet the required inequalities. For an asymptotic claim establish the incompatibility along sequences under the relevant growth law. A computational lower bound requires its own cost model and proof.
+3. **Identify the lost information.** Prove which distinction any successful method must recover. Investigate what additional information suffices to restore each failed property. State necessity and sufficiency separately and justify any claim of minimality. If recovery remains open, identify the precise gap.
+4. **Respect the quantifiers.** A restriction to particular summaries or a cost budget limits the conclusion accordingly. Failed searches and unsuccessful optimisations establish no impossibility theorem. Apply the same independent audit, Lean checks and kernel replay to negative results.
 
 ## 2. Characterise reliable discrimination and the strong converse
 
@@ -46,7 +72,7 @@ For each growth regime, establish necessary and sufficient conditions on the ind
 
 For each limit, determine the set of rates $\gamma$ for which it holds and whether that set is an interval. If critical rates exist, identify them, determine whether they coincide and analyse the boundary cases. Characterise intermediate behaviour and possible failure of convergence. Failure of a sufficient condition for one limit does not establish the other. Do not presume a KL or Rényi radius gives the transition.
 
-If a requested universal conclusion is impossible, prove the precise obstruction and state the strongest general conclusion that survives. Distinguish failure of a particular inequality from impossibility for a specified class of information measures or for the unrestricted problem.
+If a universal conclusion fails, state the strongest general conclusion that survives the [impossibility investigation](#independent-investigation-of-impossibility).
 
 ## 3. Derive finite sample complexity
 

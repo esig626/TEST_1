@@ -24,7 +24,28 @@ Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjec
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
 | --- | --- | --- | --- | --- |
 
-For a tensorisation, record the exact comparison with the full mixture, any loss as $n,M$ vary, and the effect on both $e_n^\star$ and $1-e_n^\star$. State the cost of evaluating every input.
+## Tightness and cost
+
+For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+
+| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| --- | --- | --- | --- |
+| Finite sample guarantee for all $n,M$ | | | |
+| Decay rate of $e_n^\star$ | | | |
+| Decay rate of $1-e_n^\star$ | | | |
+| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+
+Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+
+| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
+| --- | --- | --- | --- |
+| Formula size and number of individual observation integrals | | | |
+| Free parameters, constraints and optimisation dimensions | | | |
+| Total work, precision and memory | | | |
+
+## Impossibility and recovery
+
+For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
 
 ## Independent audit
 
