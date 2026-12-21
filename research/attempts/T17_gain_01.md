@@ -16,10 +16,10 @@
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-
 | T17-T | For arbitrary weights $w$, nonnegative $z$, $i$ and real $t$, the threshold condition below is equivalent to $t\le \mathrm{gain}(w,z)_i$. At $w=u(v)=(1-\eta)v+\eta/M$, $M>0$, $0<\eta\le1$, every raw gain is in $[0,M/\eta]$. | sketch | [GainTest](../../Statement/GainTest.lean) | T10 |
 | T17-R | At $\eta=1/Q$, $Q\ge1$ integral, take the largest tick $k_i\in[0,M Q^2]$ with $k_i/Q\le\mathrm{gain}(u(w),z)_i$. Pull $k/Q$ by T10. The resulting $G$ is nonnegative for all inputs (default tick zero if none pass). For nonnegative $z$ it lies below the true pulled gain with gap at most $1/Q$ and is at most $M Q$. | sketch | [GainRound](../../Statement/GainRound.lean) | T17-T |
 | T17-I | Under T17-R let $w_i=a_i/d$, $z_i=b_i/e$ with natural $a_i,b_i$ and positive integers $d,e$. The integer algorithm below returns the exact numerator of $G_i$ on denominator $M Q^2$. | sketch | [GainInteger](../../Statement/GainInteger.lean) | T17-T, T17-R |
+| T17-U | With T17-I, the update and score below equal T11's step and cost at $\alpha=1/(M Q^2)$. From integer weights initially one, at step $t$ the sum of integer weights is positive and at most $M(2M^2Q^4)^t$. | sketch | [GainTransition](../../Statement/GainTransition.lean) | T17-I |
 
 Put $p=M+2$, $x_j=w_j z_j$, $S=\sum_j x_j^p$, $H=\sum_{i\ne j}\min(z_i,z_j)/2$ and $b=z_i-tH$. For $H=0$ accept exactly $t\le0$. For $H>0$ accept exactly
 $$0\le b \quad\text{and}\quad z_i^p x_i^{p(p-1)}\le b^p S^{p-1}.$$
@@ -33,6 +33,8 @@ Thus $X=M Q d e\,x$ with $x_j=u_j(w)z_j$ and $Y=2eH$. If $Y=0$ accept just the z
 $$B\le A_i\quad\text{and}\quad A_i^p X_i^{p(p-1)}\le (A_i-B)^p S_X^{p-1}.$$
 This multiplies the comparison before powering by $2Q e$ and uses homogeneity of the normal vector. The test therefore accepts precisely $k\le k_i$. Starting with 0, process the $1+\lfloor\log_2(MQ^2)\rfloor$ binary digits in decreasing order, setting each digit if the test passes. The output numerator is $C_i=M(Q-1)k_i+\sum_j k_j$. All integer definitions through `numerator` are executable. The real extension `MW.roundGain` permits the universal quantifier over simplex points in the regret proof.
 
+Given $d=\sum_i a_i$, set $a_i'=a_i(M^2Q^4+C_i)$ and $d'=\sum_i a_i'$. This multiplies $w_i(1+\alpha G_i)$ by $d M^2Q^4$ before renormalization. The stage cost is $\sum_i a_i C_i/(d M Q^2)$. T17-R gives $0\le C_i\le M^2Q^3$, so $0<d'\le 2 d M^2Q^4$. Iterate along any sequence of represented samples, without a distributional hypothesis.
+
 ## Attempt history
 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
@@ -40,6 +42,7 @@ This multiplies the comparison before powering by $2Q e$ and uses homogeneity of
 | 2026-12-21 from `8f1e488` | Derived a powered test before the pull in [T10](T10_coord_06.md). | `bash .lake/obj GainTest` exited 0 after removing an unnecessary final `rfl`. | Rounding and integer evaluation pending | Includes zero weighted norm and zero pair mass. |
 | 2026-12-21 from `9eb03e5` | Rounded each raw gain down at spacing $1/Q$ and applied the pull. | `bash .lake/obj GainRound` exited 0 after specifying the predicate in `Nat.findGreatest` lemmas and replacing a missing division lemma. | An executable integer formula remains. | All three hypotheses of [online_risk](../../Statement/SamplingRisk.lean) on $G$ obtained. |
 | 2026-12-21 from `4c73fef` | Cleared denominators, then replaced the maximum over real comparisons by a binary search using only natural arithmetic. | `bash .lake/obj GainInteger` exited 0 after specifying the rewrites on the right of the threshold equivalence. | Need bounds on integer sizes, including changing weights. | Exact rational evaluation and finite search hold even for one label. |
+| 2026-12-21 from `284a23f` | Connected integer update and stage cost to the real recurrence on arbitrary sample paths. | `bash .lake/obj GainTransition` exited 0 after directing the power recurrence rewrite to the step count. | Test operand sizes and joint replay target pending. | Explicit denominator bound. |
 
 ## Tightness and cost
 
