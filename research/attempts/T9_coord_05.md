@@ -14,52 +14,24 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Claims
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
-
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
-
-## Attempt history
-
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
-
-## Tightness and cost
-
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| ID | Scope for every admissible n,M and dominating probability μ | Label | Evidence |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| T9-G | For every weight w including boundary weights, $0\le G_w(z)\le H(z)$ for all nonnegative z, and $H h_w=G_w$ with the zero convention. | sketch | [Power.normalize](../../Statement/OverlapProposal.lean) |
+| T9-A | For the vector of product densities, H has integral A between r and $M(M-1)r$, and the integral of $H h_w$ is one minus the integrated power norm. | sketch | [proposal_mass, proposal_score](../../Statement/OverlapProposal.lean) and C1 |
+| T9-P | If $A\le2A'$, $A'\le2A$, $\epsilon\ge0$, $20 M^3\epsilon\le1$ and $|z-T|\le\epsilon A$, then $y=\max(0,z-2\epsilon A')$ passes the P1 comparison, with $1-y\le3(1-r)$. | sketch | [proposal_approved](../../Statement/ProposalPrecision.lean) |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+## Derivation and history
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+On 2026-12-21, formalized the deterministic part of [T2](T2_coord_01.md) at `c4a92e0`. Write $G_w(z)=\sum_i w_i z_i-\|wz\|_{M+2}$, $H(z)=\sum_{i<j}\min(z_i,z_j)$ and $h_w=G_w/H$ with zero on the zero denominator. A row of pairwise minima is bounded above by H, since the off-diagonal symmetric matrix counts each unordered pair twice. Keeping the weighted coordinate corresponding to the **unweighted** maximum inside the norm leaves at most the sum of the other unweighted coordinates, exactly the corresponding row. Nonnegativity follows from the norm versus sum bound. The product densities used for the analysis integrate to one. The deficit therefore integrates to the optimized objective at fixed w before optimization. The total mass identity follows by linearity. Product integrals are used only in this argument.
 
-## Impossibility and recovery
+The radius $2\epsilon A'$ dominates the score error, so $y\le T$. Its loss is at most $5\epsilon A\le r/(4M)$ by C1. Apply P1 to obtain the finite guarantee and both lower and upper logarithmic limits including exact zeros. The same comparison preserves both sets of limiting rates with all boundaries along both growth laws. The original mixture itself satisfies the finite comparison and preserves the error exponents and the endpoint sets. Its success exponent can differ on exponential paths by I3. No success discrepancy occurs on linear paths. The direct comparison of y with B follows from their common square-root bounds.
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
+## Computation and limitations
 
-## Independent audit
+The formalized identities concern a prospective proposal of density $H/A$ when $A>0$. They do not supply samples or assume that product-space integration is a permitted numerical primitive. Given the vector, H costs $O(M^2)$ operations and the norm $O(M\log M)$ multiplications by powering plus one root, with $O(M)$ storage. On exponential paths the pair sum costs $O(e^{2n\gamma})$ and on linear paths $O((n\gamma)^2)$ for fixed γ. Producing the vector, approximation and statistical error are separate. The clipping step needs just scalar arithmetic after a certified estimate. Arbitrage between exact-zero and positive scales remains as in I4 and C1.
 
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
+[A7](A7_scope_01.md) observed that this conservative sufficient bound does not follow directly from T2-R's original constants. Keep the original variant as a separate sketch. For the T9 interface set $K=M(M-1)/2$, $\eta=1/(4096 MK)$, $\epsilon=30\eta$. Then $20 M^3\epsilon=(1200/4096)M/(M-1)\le1$ for $M\ge2$. If the T2-R estimates meet their two error tolerances, subtract $60\eta A'$ and clip. This loses at most $150\eta A$. The extra constant affects neither polynomial degrees nor the roles of b, oracle cost and failure probability. There is no verified claim yet that those estimates can be produced efficiently. The next step is [T10](T10_coord_06.md) on optimization from approximate supporting vectors.
 
-## Formal verification
+## Verification and audit
 
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+[A7](A7_scope_01.md) reconstructed the bounds and checked the revised interpretation. Both modules passed direct compilation in the [pinned environment](../ENVIRONMENT.md). The exact [joint declaration](../../Statement/ProposalPrecision.lean#L41) is `MinimaxTesting.Experiment.proposal`. Run `bash scripts/verify.sh theorem Statement.ProposalPrecision MinimaxTesting.Experiment.proposal`. Axiom audit and independent replay pending. No numerical evidence is used.
