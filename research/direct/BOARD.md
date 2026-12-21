@@ -72,7 +72,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-17](attempts/D3-17.md) | D3 | impossibility | 2026-12-22, 70e4349 | G1–4 sketch | Conditional gap audit. Exact scalar checks only. | D2-06 audit |
 | [D3-18](attempts/D3-18.md) | D3 | scope | 2026-12-22, a5ef7e7 | P2 A4 sketch | Checked packed powers. Histogram scan can remain exponential. | D1-09 |
 | [D2-07](attempts/D2-07.md) | D2 | avenues reviewer | 2026-12-22, c1ca790 | V2 V4 sketch | Simultaneous compression tests. No optimised lower bound yet. | D3-19 |
-| [D1-10](attempts/D1-10.md) | D1 | construction | 2026-12-22, 45475e2 | Pending | Test the signed-direction compression route from D7-01 V1 with a certified tail cutoff. Address power amplification and uniform optimisation. | pending D3 |
+| [D1-10](attempts/D1-10.md) | D1 | construction | 2026-12-22, 45475e2 | signed tests sketch | Centred secants for finite bodies. Audit and follow weighted tail route. | D3-20 |
 | [D3-19](attempts/D3-19.md) | D3 | scope | 2026-12-22, e168ff4 | Pending | Check V1 and V2 in D7-01 and D2-07 against the papers cited. Assess alternative compression and endpoint implications. | independent of avenues reviewer |
 | [D1-11](attempts/D1-11.md) | D1 | coordinator | 2026-12-22, 45e8f03 | F2 sketch | Finite Fourier body with a tail certificate. Hidden work and M dependence under review. | D3-21 |
 | [D3-20](attempts/D3-20.md) | D3 | impossibility | 2026-12-22, a8258fc | Pending | Audit D1-10 once published. Check the uniform relative secant bounds and what fails at unbounded ratios. | independent of D1 |
