@@ -47,6 +47,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I7 | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. | Active | coord | [I7_coord_04](attempts/I7_coord_04.md) |
 | L2 | Investigate deterministic polynomial evaluation of the optimized power deficit with an explicit precision scale. Review counting, approximation and oracle complexity. | Active | lit | [L2_lit_01](attempts/L2_lit_01.md) |
 | A6 | Independently audit I5–7 exact scalar access and T6 bit cost estimates. | Active | exact | [A6_exact_01](attempts/A6_exact_01.md) |
+| R2 | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. | Active | boundary | [R2_boundary_01](attempts/R2_boundary_01.md) |
 
 ## Research avenues
 
@@ -94,6 +95,7 @@ During research, add each distinct approach as it is identified, including those
 | Adaptive scalar access with exact replies | I7 | [I7_coord_04](attempts/I7_coord_04.md) | Pending | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. |
 | Independent review of deterministic computation | L2 | [L2_lit_01](attempts/L2_lit_01.md) | Pending | Investigate deterministic polynomial evaluation of the optimized power deficit with an explicit precision scale. Review counting, approximation and oracle complexity. |
 | Audit exact scalar oracle obstruction | A6 | [A6_exact_01](attempts/A6_exact_01.md) | Pending | Independently audit I5–7 exact scalar access and T6 bit cost estimates. |
+| Continuum of rates with prescribed boundaries | R2 | [R2_boundary_01](attempts/R2_boundary_01.md) | Pending | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
