@@ -39,6 +39,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T6 | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. | Active | coord | [T6_coord_03](attempts/T6_coord_03.md) |
 | T7 | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. | Active | construct | [T7_construct_05](attempts/T7_construct_05.md) |
 | A5 | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grid T7 at their recorded revisions. | Active | oracle | [A5_oracle_01](attempts/A5_oracle_01.md) |
+| T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Active | construct | [T8_construct_06](attempts/T8_construct_06.md) |
 
 ## Research avenues
 
@@ -78,6 +79,7 @@ During research, add each distinct approach as it is identified, including those
 | Finite moment certificate | T6 | [T6_coord_03](attempts/T6_coord_03.md) | Pending | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. |
 | Renormalized simplex grid | T7 | [T7_construct_05](attempts/T7_construct_05.md) | Compiled | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. |
 | Oracle and truncation audit | A5 | [A5_oracle_01](attempts/A5_oracle_01.md) | Pending | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grid T7 at their recorded revisions. |
+| Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Pending | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
