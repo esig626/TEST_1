@@ -57,6 +57,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | Pending | Check explicit_eq and its dependencies at 93d07b3. Verify that the new scalar limits have the announced mathematical and analytical scope. | independent of D1 and D4 |
 | [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | Pending | Formalise the conditional separation in N1–2, without narrowing formal coverage of the main question. | pending D3 |
 | [D3-12](attempts/D3-12.md) | D3 | coordinator | 2026-12-22, ad47fee | Pending | Check N1–N4 against the full cost and access rules. Distinguish arbitrary one-observation oracles from numerical implementation. | independent of D2 |
+| [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | Pending | Resolve the sample enumeration objection in D1-04 by a law-specific scale partition. Charge access explicitly and bound conditional finite work. | pending independent audit |
 
 ## Research avenues
 
