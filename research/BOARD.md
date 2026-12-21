@@ -94,6 +94,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T22 | Turn per-cell failure at most 2/K into one simultaneous event for every sample size and label count, including both growth laws and every positive real rate. Prove the measure bound without cross-cell independence. | Active | allcells | [T22_allcells_01](attempts/T22_allcells_01.md) |
 | A15 | Challenge T20–22 exact draws, integer costs and simultaneous confidence conclusions. Check the joint computation scope against the frozen tests. | Active | coupling | [A15_coupling_01](attempts/A15_coupling_01.md) |
 | T23 | Construct a joint probability space for finite output laws at all pairs n,M, suitable for simultaneous confidence with arbitrary dependence. | Active | allcells | [T23_allcells_02](attempts/T23_allcells_02.md) |
+| T24 | Construct explicit finite laws for the capped estimator including a failure atom. Connect each complete terminal law to a joint confidence theorem. | Active | coord | [T24_coord_15](attempts/T24_coord_15.md) |
 
 ## Research avenues
 
@@ -188,6 +189,7 @@ During research, add each distinct approach as it is identified, including those
 | Simultaneous confidence for both growth laws | T22 | [T22_allcells_01](attempts/T22_allcells_01.md) | Pending | Turn per-cell failure at most 2/K into one simultaneous event for every sample size and label count, including both growth laws and every positive real rate. Prove the measure bound without cross-cell independence. |
 | Independent review of finite bits and simultaneous validity | A15 | [A15_coupling_01](attempts/A15_coupling_01.md) | Pending | Challenge T20–22 exact draws, integer costs and simultaneous confidence conclusions. Check the joint computation scope against the frozen tests. |
 | Coupling finite laws | T23 | [T23_allcells_02](attempts/T23_allcells_02.md) | Pending | Construct a joint probability space for finite output laws at all pairs n,M, suitable for simultaneous confidence with arbitrary dependence. |
+| Output laws of bounded computations | T24 | [T24_coord_15](attempts/T24_coord_15.md) | Pending | Construct explicit finite laws for the capped estimator including a failure atom. Connect each complete terminal law to a joint confidence theorem. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
