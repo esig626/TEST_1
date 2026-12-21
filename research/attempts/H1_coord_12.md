@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,12 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Prevent repeated Lake module-system warnings from consuming memory during deep proof builds, without changing pins, statements or either verification kernel. |
 | Dependencies and their verification status | Existing project modules. All original source revisions remain available for independent validation. |
 
-## Claims
+## Attempt history and evidence
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+On 2026-12-21 the first Streaming build at `89c35fb` emitted gigabytes of repeated import warnings and was [killed with status 137](../logs/streaming-89c35fb-exit137.log). The [verification command](../../scripts/verify.sh) did not reach the axiom check. **Heuristic.** Repeated propagation of the same warning through a deep import graph inflated memory use. The diagnostic originates in the pinned Lake source `src/lean/lake/Lake/Build/Module.lean`, function `fetchImportInfo`, lines 469–477. An exit status alone does not identify the cause of a kill.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+At `e6d5475` the contiguous Mathlib imports in 35 nonfrozen proofs were routed through [29 small public import modules](../../Statement/Imports). A byte comparison tested every changed proof against `807b689`. For each changed import, inline the corresponding module at `e6d5475`, remove its initial module header and strip the public qualifier on each import. All 35 files then matched. No theorem text, project version, frozen file or verification command changed. [A11](A11_cost_02.md) also examined the change. In a new detached worktree on the same Pi, the Streaming build completed all 6,630 jobs with one worker and proceeded to export. No warning filter was applied.
 
-## Attempt history
+## Outcome and checks
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
-
-## Tightness and cost
-
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Engineering recovery only. No mathematical claim or change to either cost model. Retain the original revisions for manuscript rechecks and run `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming` at `e6d5475` for T9–12. Record complete outputs and kernel verdicts separately in the [queue](../BOARD.md#active-verification-queue). Keep proof files importing Statement. Future Mathlib dependencies can use the same public import convention. The evidence does not guarantee memory sufficiency for every future module.

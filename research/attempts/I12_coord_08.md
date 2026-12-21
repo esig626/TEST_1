@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,12 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Seek incompatible coarse finite answers under deterministic exact unary queries with a shared positive scale by altering low-order agreement moments. |
 | Dependencies and their verification status | L2-B obstruction. Separate audit and verification needed. |
 
-## Claims
+## Claims and attempt history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**I12-A, heuristic, inconclusive.** In the [exact scalar trace model](I16_agree_05.md) consider all methods with polynomially many adaptive deterministic scalar expectations of the normalized one-draw likelihood vector. The reference law is the hidden mean, and the common overlap scale can be public. The intended obstruction needs disjoint intervals $[1-\sqrt{1-r},r]$ for two indistinguishable cell risks. Increasing the order of matched coordinate projections in the word construction does not directly supply this. The signed binomial difference in agreement events may be nonzero while it is much smaller than the width of a common acceptable interval. In the explicit I16 construction the public estimate in [I16-C](I16_agree_05.md) even works for the whole matched class. [A11](A11_cost_02.md) examined how the same difficulty can arise with relative comparisons in I17. See those records for precise revisions and the unverified scope of the latter observation.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**I12-B, conjectural.** Replace a fixed uniform comparison distribution by two correlated sparse subfamilies of words, aiming to preserve low-dimensional projections within each family while changing the probability of at least one agreement across independent draws. No construction established the needed multiplicative gap after enforcing exact adaptive replies. The first obstruction is that pairwise intersections under independent draws are determined by squared projection masses. Matching the projections controls these intersections as well. Randomly relabeling a structured code must preserve a sufficiently large gap *after* the positive correction and must defeat unary tests of membership in the selected class. No lower bound on the gap has been obtained. [I18](I18_correlated_01.md) pursues distinct geometric constructions.
 
-## Attempt history
+## Tests, audit and outcome
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
-
-## Tightness and cost
-
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+There is no claimed disproof. Test 1 stays open for general fixed-scale exact queries. This attempt supplies no incompatible lower or upper exponents, rate sets, boundary behavior or sample sizes on either grid, for any positive rate. The full scalar benchmark has its separate [I3 limitation](I3_formal_02.md). The polynomial budgets, degrees and growth substitutions of [I16](I16_agree_05.md) and [I17](I17_mask_03.md) only exclude the accuracies stated there. Randomized queries and richer access also remain open. No new computational evidence or formal result. Review of the quantitative obstructions is in A11. Independent audit and both replays would be needed for a new coarse obstruction.
