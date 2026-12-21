@@ -1,0 +1,73 @@
+$ bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+e6d54751e28e28951636cb60de9268a63b46d5d1851686dbfeaf93e30be90d79
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5440/5452] Built Statement.Imports.Choose (3.5s)
+✔ [5442/5458] Built Statement.Imports.PolynomialRoots (5.1s)
+✔ [5444/5458] Built Statement.Agreement (23s)
+✔ [5446/5458] Built Statement.Imports.Expectations (3.8s)
+✔ [5448/5462] Built Statement.Imports.Permutations (4.4s)
+✔ [5450/5462] Built Statement.AgreementWords (19s)
+✔ [5452/5466] Built Statement.Imports.ConeExtension (4.8s)
+✔ [5454/5466] Built Statement.AgreementProjection (17s)
+✔ [5456/5466] Built Statement.Imports.Determinants (4.3s)
+✔ [5457/5466] Built Statement.PositiveCorrection (12s)
+✔ [5460/5466] Built Statement.AgreementPermutation (15s)
+✔ [5462/5466] Built Statement.PositiveCorrectionBasis (22s)
+✔ [5464/5484] Built Statement.AgreementLaw (14s)
+✔ [5514/5528] Built Statement.Imports.InnerProducts (4.7s)
+✔ [5518/5536] Built Statement.PositiveCorrectionVariance (18s)
+✔ [5523/5538] Built Statement.AgreementCorrection (17s)
+✔ [5529/5538] Built Statement.AgreementTrace (15s)
+✔ [5535/5542] Built Statement.AgreementBundle (12s)
+✔ [6593/6626] Built Statement.Imports.CyclicMeasures (5.1s)
+✔ [6604/6636] Built Statement.Imports.Abel (2.7s)
+✔ [6606/6642] Built Statement.Imports.MeanInequalities (4.1s)
+✔ [6615/6652] Built Statement.Imports.PrimeFields (3.2s)
+✔ [6618/6654] Built Statement.Imports.ChooseCast (4.0s)
+✔ [6621/6654] Built Statement.AgreementAccuracy (17s)
+✔ [6622/6654] Built Statement.MaskSymmetry (12s)
+✔ [6626/6658] Built Statement.MaskExperiment (19s)
+✔ [6628/6658] Built Statement.AgreementMask (11s)
+✔ [6630/6658] Built Statement.MaskIntersection (15s)
+✔ [6635/6658] Built Statement.MaskExpansion (14s)
+✔ [6638/6658] Built Statement.MaskTail (16s)
+✔ [6639/6664] Built Statement.MaskSeries (18s)
+✔ [6643/6664] Built Statement.AgreementRisk (10s)
+✔ [6644/6664] Built Statement.MaskPairs (10s)
+✔ [6645/6674] Built Statement.MaskResult (8.5s)
+✔ [6652/6674] Built Statement.AgreementBudget (12s)
+✔ [6654/6686] Built Statement.MaskNormalized (12s)
+✔ [6663/6686] Built Statement.AgreementObstruction (7.7s)
+✔ [6664/6686] Built Statement.MaskRelative (15s)
+✔ [6666/6686] Built Statement.MaskTailResult (7.9s)
+✔ [6677/6696] Built Statement.Imports.Residues (2.9s)
+✔ [6681/6696] Built Statement.AgreementBinomial (9.4s)
+✔ [6683/6696] Built Statement.AgreementTail (12s)
+✔ [6685/6696] Built Statement.Imports.Bertrand (4.3s)
+✔ [6687/6696] Built Statement.AgreementScale (12s)
+✔ [6689/6696] Built Statement.MaskRelativePaths (14s)
+✔ [6691/6696] Built Statement.AgreementPaths (66s)
+✔ [6693/6696] Built Statement.AgreementCoarse (21s)
+✔ [6695/6696] Built Statement.CostObstruction (13s)
+Build completed successfully (6696 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.costObstruction in Statement.CostObstruction depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl continuousMultilinearCurryRightEquiv._proof_2: lean4lean took 1150
+[anonymous]:thmDecl _private.Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno.0.faaDiBruno_aux1: lean4lean took 1055
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 2534
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.prodMk: lean4lean took 1319
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 1929
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1748
+checked 45393 declarations
+Replayed MinimaxTesting.costObstruction in both kernels. Audit its mathematical scope separately.
+exit=0

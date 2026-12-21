@@ -1,0 +1,24 @@
+$ bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+c81c698eaee5d2941acabf8dfbf2e80e3dec0e4b0e632a7cc30af03a31f07127
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (6906 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.classification in Statement.Classification depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 1673
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1229
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 1256
+[anonymous]:thmDecl ContinuousMultilinearMap.hasFTaylorSeriesUpTo_iteratedFDeriv: lean4lean took 1197
+[anonymous]:thmDecl VectorFourier.fourierIntegral_iteratedFDeriv: lean4lean took 1394
+checked 55477 declarations
+Replayed MinimaxTesting.classification in both kernels. Audit its mathematical scope separately.
+exit=0

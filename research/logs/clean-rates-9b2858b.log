@@ -1,0 +1,30 @@
+$ bash scripts/verify.sh theorem Statement.Realization MinimaxTesting.Realization.realize_rates
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+9b2858b130bf7565dec96164e43e0b3514cb2f93500fb238ffcfe9a067e3dc67
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [5441/5444] Replayed Statement.FormalRules
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5442/5444] Ran Statement.FormalRules:irArts
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5443/5444] Built Statement.Realization (10s)
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5444/5444] Ran Statement.Realization:irArts
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/FormalRules.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5444 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Realization.realize_rates in Statement.Realization depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl _private.Mathlib.Analysis.Complex.Trigonometric.0.Real.sin_pos_of_pos_of_le_one._proof_1_3: lean4lean took 1678
+checked 27196 declarations
+Replayed MinimaxTesting.Realization.realize_rates in both kernels. Audit its mathematical scope separately.
+exit=0

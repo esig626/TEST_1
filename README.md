@@ -1,5 +1,11 @@
 # The Rényi mixture converse for minimax hypothesis testing
 
+[Research results](research/RESULTS.md) · [Formal verification](research/VERIFICATION.md) · [Independent reviews](research/BOARD.md#manuscripts-and-final-review) · [Primary references](research/LITERATURE.md)
+
+Start with the [single-observation criterion](research/RESULTS.md#a-criterion-from-one-observation), then see the [rate sets and finite sample tests](research/manuscripts/rate-sets.md), [integer program](research/manuscripts/execution.md) and [precision guarantees](research/manuscripts/screening.md). The original research prompt below describes the starting state. The proof of the frozen proposition is now in [Statement.Formal](Statement/Formal.lean).
+
+## Original research prompt
+
 [Research brief](research/BRIEF.md) · [Shared board](research/BOARD.md) · [Agent instructions](AGENTS.md) · [Verification](#verification)
 
 The research asks when the optimal error tends to zero or one under exponential and linear growth of the number of hypotheses. It also asks how tightly the mixture bound can be tensorised and what follows for finite sample complexity.
