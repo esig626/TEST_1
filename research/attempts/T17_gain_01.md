@@ -1,6 +1,6 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[T17 board entry](../BOARD.md) published at `8f1e488`.
 
 ## Assignment
 
@@ -17,12 +17,17 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+| T17-T | For arbitrary weights $w$, nonnegative $z$, $i$ and real $t$, the threshold condition below is equivalent to $t\le \mathrm{gain}(w,z)_i$. At $w=u(v)=(1-\eta)v+\eta/M$, $M>0$, $0<\eta\le1$, every raw gain is in $[0,M/\eta]$. | sketch | [GainTest](../../Statement/GainTest.lean) | T10 |
+
+Put $p=M+2$, $x_j=w_j z_j$, $S=\sum_j x_j^p$, $H=\sum_{i\ne j}\min(z_i,z_j)/2$ and $b=z_i-tH$. For $H=0$ accept exactly $t\le0$. For $H>0$ accept exactly
+$$0\le b \quad\text{and}\quad z_i^p x_i^{p(p-1)}\le b^p S^{p-1}.$$
+Indeed $t\le \mathrm{gain}(w,z)_i$ compares the nonnegative $z_i(x_i/\Vert x\Vert_p)^{p-1}$ with $b$. For nonzero norm, take powers and multiply by $S^{p-1}$. If the norm vanishes then $x_i=0$ and the two powered terms vanish, so the sign check alone suffices. The upper bound uses $u_i\ge\eta/M$ and $u\cdot\mathrm{gain}(u,z)\le1$ with nonnegative summands.
 
 ## Attempt history
 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
 | --- | --- | --- | --- | --- |
+| 2026-12-21 from `8f1e488` | Derived a powered test before the pull in [T10](T10_coord_06.md). | `bash .lake/obj GainTest` exited 0 after removing an unnecessary final `rfl`. | Rounding and integer evaluation pending | Includes zero weighted norm and zero pair mass. |
 
 ## Tightness and cost
 
