@@ -21,6 +21,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A1 | Review T1, I1, I2, realization and finite transfer at their recorded revisions. | Active | audit | [A1_audit_01](attempts/A1_audit_01.md) |
 | T3 | Build and cost the exact power norm transform from individual moments. | Active | construct | [T3_construct_02](attempts/T3_construct_02.md) |
 | X1 | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. | Active | coord | [X1_coord_01](attempts/X1_coord_01.md) |
+| A2 | Check F1, T1 finite comparison and X1. | Active | refcheck | [A2_refcheck_01](attempts/A2_refcheck_01.md) |
 
 ## Research avenues
 
@@ -42,6 +43,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent attack and literature review | A1 | [A1_audit_01](attempts/A1_audit_01.md) | Pending | Review T1, I1, I2, realization and finite transfer at their recorded revisions. |
 | Mixed moments and polynomial approximation | T3 | [T3_construct_02](attempts/T3_construct_02.md) | Pending | Build and cost the exact power norm transform from individual moments. |
 | Extended logarithmic rates | X1 | [X1_coord_01](attempts/X1_coord_01.md) | Pending | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. |
+| Independent formal scope and literature review | A2 | [A2_refcheck_01](attempts/A2_refcheck_01.md) | Pending | Check F1, T1 finite comparison and X1. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
@@ -67,6 +69,8 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I1.1–4 at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
 | I2.1–3 at `6f558f6` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
 | E1/L1 realization and N1 transfer at `c815492` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
+| F1 at `39492f2` | sketch | [refcheck](attempts/A2_refcheck_01.md) | In review | Analytic | Exact type check in progress | Open |
+| Power at `5ee0705` and X1 | sketch | [refcheck](attempts/A2_refcheck_01.md) | In review | Analytic | Pending | Open |
 
 ## Handover
 
