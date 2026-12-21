@@ -133,6 +133,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Compiled, pending replay | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
 | R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Compiled, pending replay | coord | [R4_coord_26](attempts/R4_coord_26.md) |
 | A25 | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. | Active | gridcheck | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) |
+| A26 | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. | Active | sourcecheck | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) |
 
 ## Research avenues
 
@@ -266,6 +267,7 @@ During research, add each distinct approach as it is identified, including those
 | Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Compiled, pending replay | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
 | Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Compiled, pending replay | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
 | Independent rate classification review | A25 | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) | Pending | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. |
+| Independent source and alternative formula audit | A26 | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) | Pending | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. |
 
 ### Decisions on partial and superseded routes
 
