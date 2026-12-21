@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,25 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. |
 | Dependencies and their verification status | OnlineTransfer and T16–26, preserving all prior statements and proofs. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T27-D, sketch.** At `da0f660` the [deterministic comparison](../../Statement/DirectScore.lean) is made with $T$ for this very experiment. By [A16](A16_execution_01.md) an existential Approved witness alone would not express that conclusion. Put $A$ equal to total pair overlap, $A'$ the corrected proposal mass and $z$ the average optimizer output. On the interval supplied by T16, optimizing the uniform approximation gives $|A'z-T|\le22\eta A$. With $A/2\le A'\le 2A$ the value $y=\max(0,A'z-44\eta A')$ is at most T and
+$$
+T-y\le110\eta A\le110\eta M^2r\le220\eta M^2T.
+$$
+For $\eta=1/Q$ and any integer $Q\ge440M^3$ the stronger risk bound implies $T-y\le r/(4M)$. The proof uses $r\le 1-(1-T)^2$ and $T\ge0$.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T27-P, sketch.** [DirectRisk](../../Statement/DirectRisk.lean) transfers both the original comparison and these bounds on the very same event. [DirectBudget](../../Statement/DirectBudget.lean) applies them to the adaptive finite bit law. For every positive K and every experiment with a supplied one-letter overlap at least $2^{-b}$, arbitrary pair code bijections, fixed accurate cumulative replies, dyadic off diagonal, there is a tree on HBR uniform bits reporting the capped terminal law. Failure including rejection has mass at most $2/K$. All other outcomes meet T27-D. The all-zero case of [C1](C1_cert_01.md) uses the score zero. An outcome cannot be recognized as accurate from its value alone.
 
-## Attempt history
+## Tests and costs
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+On the good event [T26](T26_coord_16.md) and [T22](T22_allcells_01.md) give the finite comparison, liminf and limsup for both exponents and both limiting rate sets including boundaries on both grids under the simultaneous budget. The original mixture passes all but the general success exponent by [I3](I3_formal_02.md). The extra concrete bound permits targeting relative error $\zeta>0$ by also requiring $Q\ge220M^2/\zeta$.
 
-## Tightness and cost
+Keep the analytical formula of [W4](../manuscripts/fourier.md). Replace $440M^3$ by Q throughout [T19](T19_coord_13.md) and [T20](T20_counts_01.md) with no extra optimizer dimensions or oracle types. At the indicated choice rounded up, $Q=O(e^{3n\gamma}+e^{2n\gamma}/\zeta)$ or $O(n^3+n^2/\zeta)$ respectively for fixed positive $\gamma$. Costs still depend on b and confidence. The full tree is not enumerated by an efficient method. [T33](T33_coord_20.md) is the separate pathwise integration attempt.
+## Formal verification and outcome
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| Exact type and proof | Revision | Formal command | Review |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| [`Cap.accurate_tree`](../../Statement/DirectBudget.lean) | `da0f660` | `bash scripts/verify.sh theorem Statement.DirectBudget MinimaxTesting.Cap.accurate_tree` | [A18](A18_order_01.md) |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Local Lean build passed with [pinned tools](../ENVIRONMENT.md). A joint target is planned to avoid duplicating the large export. Independent audit, transitive axiom checks and two-kernel replay remain pending. No impossibility conclusion.

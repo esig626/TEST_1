@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,28 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Prove equality-sensitive necessary and sufficient tests for each sample size by varying the order of the one-letter Fourier kernel and proving uniform convergence with a finite order gap. |
 | Dependencies and their verification status | Verified power comparison and Fourier inversion of W4. Interim A17 suggestion. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T30, sketch.** At `b81fd23`, vary only the integer order $p=k+2$ inside [the elementary Fourier kernel](../../Statement/OrderFourier.lean) of the single-observation comparison. No private-label padding or change of experiment is required. For every dominating probability measure and every $k\ge0$, put $a_k=1-1/p$. The [proof](../../Statement/OrderTests.lean) gives
+$$
+a_kr\le T_k\le r,\qquad 1-T_k\le\min\{(1-r)^{a_k},M^{1/p}(1-r)\}.
+$$
+The first inequality follows from the second display bound by weighted arithmetic-geometric means. Thus the gap is at most $r/p$. Squeezing shows $T_k\to r$ and $\sup_k T_k=r$. For each n,M separately and all real tolerances,
+$$
+r\le\varepsilon\iff\forall k,\ T_k\le\varepsilon,\qquad
+r\ge1-\varepsilon\iff\forall k,\ T_k\ge a_k(1-\varepsilon).
+$$
+Both directions include equality. This addresses [A17](A17_scope_01.md). A threshold comparison at the single order $M+2$ by itself had separated necessary and sufficient tests. The countable refinement does not imply a finite exact decision procedure.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+## Tests and cost
 
-## Attempt history
+Use the scalar optimization $\sup_k$ or the displayed all-order tests. The supremum equals the frozen risk, hence preserves finite accuracy, both lower and upper exponent limits including exact zeros, both limiting rate sets with their boundaries and all intermediate behavior on both paths. For the benchmark itself see [F1](F1_formal_01.md) and [I3](I3_formal_02.md). In particular $B\le\sup_k T_k\le1-(1-B)^2$ follows by the verified finite mixture guarantee.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+There is one extra unbounded integer parameter compared with [W4](../manuscripts/fourier.md), no additional integral dimension and no change in the number of M-term sums per integrand. There are M weights, two continuous scalar parameters and one integer, with a single parametrized one-letter transform. The number of terms is linear in M, thus exponential or linear in n on the respective paths. A literal enumeration uses countably many orders, with no finite worst case certified at equality on either grid. The gap bound allows a single order at least the reciprocal absolute tolerance for analytic truncation. Numerical Fourier integration still requires its own error control. T27 evaluates the particular order $M+2$ at stated precision under different access, without having to enumerate orders.
+## Formal verification and outcome
 
-## Tightness and cost
-
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| Exact type and proof | Revision | Formal command | Review |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| [`Experiment.order_tests`](../../Statement/OrderTests.lean) | `b81fd23` | `bash scripts/verify.sh theorem Statement.OrderTests MinimaxTesting.Experiment.order_tests` | [A18](A18_order_01.md) |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Local Lean build passed with [pinned tools](../ENVIRONMENT.md). A joint target is planned to avoid duplicating the large export. Independent audit, transitive axiom checks and two-kernel replay remain pending. No impossibility conclusion.

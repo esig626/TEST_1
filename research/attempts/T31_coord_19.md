@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,21 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Verify a polynomial precision screening method preserving tests 2–4 even when an unbounded one-draw scale precludes uniform finite relative accuracy. |
 | Dependencies and their verification status | C1 overlap, T27 positive branch, X2 extended exponents and interim A17 suggestion. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T31-S, sketch.** At `abf7ed4` set $b=\mathrm{width}(4M)+n^2+s$ and $\delta=2^{-b}$. [Screen all distinct pairs](../../Statement/PilotScreen.lean) by one-draw overlap estimates to absolute error $\delta$. Any reply greater than $2\delta$ certifies overlap at least $\delta$, enough for T27. Otherwise $r\le3(M-1)\delta<2^{-n^2-s}$ by the W6 row bound. Report zero in that case and retain the upper certificate. For any finite question take $2^{-s}\le\min(\varepsilon,1-\varepsilon)$, which certifies reliability and rules out near-certain error on quiet cells. For a tolerance-independent score take $s=0$.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T31-L, sketch.** For every eventually valid sequence with an Approved comparison $x$ on which $y=x$ or $y=0$ and $r\le2^{-n^2}$, the [limit theorem](../../Statement/PilotLimits.lean) preserves all W4 asymptotic claims. On quiet cells take x equal to the true analytical Fourier bound as a witness only. The [error exponent argument](../../Statement/PilotDecay.lean) uses a threshold strictly between any putative pair of unequal lower or upper limits. Both exponents exceed that threshold eventually at every change, since the smaller one is at least $n\log 2$. This also handles infinity. For correct decisions $1-x\le1-y\le2(1-x)$ eventually. The ordinary difference tends to zero by squeezing.
 
-## Attempt history
+## Tests and cost
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+At positive quiet risk, returning zero fails test 1. Keep this separate from the deterministic T of W4 and T27 with scale. T31 preserves tests 2–4 including lower and upper limits and all boundaries on both paths for every eventually screened array. The original mixture's exponent gap is recorded in [I3](I3_formal_02.md). T31 does not close the W5 obstruction to test 1 at bounded additive precision.
 
-## Tightness and cost
+Outside any oracle implementation, the pilot uses $M(M-1)$ comparisons and at most as many scalar queries, with $O(n^2+\log M+s)$ bits per fixed-point answer. It can retain one witness. Calls grow as $O(e^{2n\gamma})$ or $O(n^2)$ respectively. Substitute this b into [T27](T27_coord_17.md) before each growth law. At fixed confidence parameter and s it grows quadratically in n on either path. There is no new optimization or product query. Coupling and implementation remain separate from the deterministic path implication.
+## Formal verification and outcome
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
-
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| Exact type and proof | Revision | Formal command | Review |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| [`Pilot.screened_grids`](../../Statement/PilotLimits.lean) | `abf7ed4` | `bash scripts/verify.sh theorem Statement.PilotLimits MinimaxTesting.Pilot.screened_grids` | [A18](A18_order_01.md) |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Local Lean build passed with [pinned tools](../ENVIRONMENT.md). A joint target is planned to avoid duplicating the large export. Independent audit, transitive axiom checks and two-kernel replay remain pending. No impossibility conclusion.
