@@ -22,6 +22,6 @@ bash scripts/verify.sh theorem Statement.Realization MinimaxTesting.Realization.
 bash scripts/verify.sh theorem Statement.Exponents MinimaxTesting.Transfer.comparison
 ```
 
-The [statement log](logs/statement-ede2b48.log) reports a successful axiom audit, Lean replay and independent replay of 25,032 declarations. It covers the frozen definition and dependencies only. The initial check started at `ede2b48` with branch bookkeeping continuing during the run. Early research checks may have other modules under development in the checkout. Final validation still needs a clean checkout of each cited revision.
+The [statement log](logs/statement-ede2b48.log) reports a successful axiom audit, Lean replay and independent replay of 25,032 declarations. It covers the frozen definition and dependencies only. The initial check started at `ede2b48` with branch bookkeeping continuing during the run. Early research checks may have other modules under development in the checkout. For the validation runs in independent clean checkouts, see the [verification index](VERIFICATION.md).
 
 On the Pi serialize large exports. Concurrent cold Lean imports caused significant I/O pressure. One-thread development checks can use `lake env lean` or an equivalent cached LEAN_PATH, with a shared lock at `.lake/lean.lock`. These do not replace the official script. Active logs are under `.lake/` until copied into [logs](logs). A final line `exit=0` together with both kernel messages is required.
