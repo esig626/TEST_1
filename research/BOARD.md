@@ -138,10 +138,11 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | W16 | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. | Draft for review | coord | [W16_coord_27](attempts/W16_coord_27.md) |
 | W13 | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. | Draft for review | ratepaper | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) |
 | W14 | Describe the active estimator, exact schedule, charged path, operand bounds, and arithmetic and storage model with explicit substitutions. | Draft for review | executionpaper | [W14_executionpaper_01](attempts/W14_executionpaper_01.md) |
-| W15 | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. | Active | screenpaper | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) |
+| W15 | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. | Draft for review | screenpaper | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) |
 | V16 | Independently challenge the integrated result and its maps to Lean revisions, assumptions, primary references and proof evidence. | Active | overviewcheck | [V16_overviewcheck_01](attempts/V16_overviewcheck_01.md) |
 | V13 | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. | Active | ratecheck | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) |
 | V14 | Review execution.md at a3f2392 against the original problem, primary sources and the verified declaration scopes. | Active | execverify | [V14_execverify_01](attempts/V14_execverify_01.md) |
+| V15 | Review screening.md at 3080879 against the original problem, primary sources and the verified declaration scopes. | Active | screenverify | [V15_screenverify_01](attempts/V15_screenverify_01.md) |
 
 ## Research avenues
 
@@ -280,10 +281,11 @@ During research, add each distinct approach as it is identified, including those
 | Integrated result and reading guide | W16 | [W16_coord_27](attempts/W16_coord_27.md) | Draft for review | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. |
 | Every limit set and exact finite tests | W13 | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) | Draft for review | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. |
 | Arithmetic and one-observation cost | W14 | [W14_executionpaper_01](attempts/W14_executionpaper_01.md) | Draft for review | Describe the active estimator, exact schedule, charged path, operand bounds, and arithmetic and storage model with explicit substitutions. |
-| Unrestricted screening and simultaneous inference | W15 | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) | Pending | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. |
+| Unrestricted screening and simultaneous inference | W15 | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) | Draft for review | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. |
 | Referee the joint account | V16 | [V16_overviewcheck_01](attempts/V16_overviewcheck_01.md) | Pending | Independently challenge the integrated result and its maps to Lean revisions, assumptions, primary references and proof evidence. |
 | Fresh referee for W13 | V13 | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) | Pending | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. |
 | Fresh referee for W14 | V14 | [V14_execverify_01](attempts/V14_execverify_01.md) | Pending | Review execution.md at a3f2392 against the original problem, primary sources and the verified declaration scopes. |
+| Fresh referee for W15 | V15 | [V15_screenverify_01](attempts/V15_screenverify_01.md) | Pending | Review screening.md at 3080879 against the original problem, primary sources and the verified declaration scopes. |
 
 ### Decisions on partial and superseded routes
 
@@ -426,6 +428,7 @@ The command in each log header is the reproduction command. Use the [pinned envi
 | [Finite tapes](manuscripts/tapes.md) at `d930a05` | [W12](attempts/W12_tapepaper_01.md), [Computation](../Statement/Computation.lean) | None | [V12](attempts/V12_tapecheck_01.md) | [Passed](logs/clean-computation-4639118.log) | V12 accepted | Validated |
 | [All limit sets and finite tests](manuscripts/rate-sets.md) at `aa54b3d` | [W13](attempts/W13_ratepaper_01.md), [Classification](../Statement/Classification.lean) | None | [V13](attempts/V13_ratecheck_01.md) | [Index](VERIFICATION.md) | Review pending | Pending |
 | [Active program and cost](manuscripts/execution.md) at `a3f2392` | [W14](attempts/W14_executionpaper_01.md), [Classification](../Statement/Classification.lean) | None | [V14](attempts/V14_execverify_01.md) | [Index](VERIFICATION.md) | Review pending | Pending |
+| [Screening and confidence](manuscripts/screening.md) at `3080879` | [W15](attempts/W15_screenpaper_01.md), [Classification](../Statement/Classification.lean) | None | [V15](attempts/V15_screenverify_01.md) | [Index](VERIFICATION.md) | Review pending | Pending |
 | [Overview](RESULTS.md) at `64f369b` | [W16](attempts/W16_coord_27.md), [proof table](RESULTS.md#formal-evidence) | None | [V16](attempts/V16_overviewcheck_01.md) | [Index](VERIFICATION.md) | Review pending | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
