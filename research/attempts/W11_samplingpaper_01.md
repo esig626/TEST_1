@@ -69,3 +69,7 @@ The [draft](../manuscripts/sampling.md) is ready for an independent fresh-contex
 ## Referee decision
 
 [Fresh review](V11_samplecheck_01.md) of `8e3fccd` led to corrections at `f7e021a`. The revised paper clarifies the rounded gain, integer thresholds, diagonal convention and conditional branch masses. The referee accepted the changes. Independent validation is running in a separate checkout of `4639118`.
+
+## Final validation
+
+**Validated 2026-12-21.** The [fresh referee](V11_samplecheck_01.md) accepted the manuscript at `f7e021a`. The coordinator independently ran `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` in the [pinned environment](../ENVIRONMENT.md) at detached revision `4639118`. All frozen checks passed. The transitive axiom list was `[propext, Classical.choice, Quot.sound]`. Lean accepted and Lean4Lean replayed 54,626 declarations with exit 0. See the [log](../logs/clean-computation-4639118.log). No open referee objection remains in this scope.
