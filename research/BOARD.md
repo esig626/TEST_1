@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Verification index](VERIFICATION.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction, the mixed-moment comparisons and the Fourier theorem passed both kernels. The Fourier theorem covers all four mathematical tests, both grids and the sample sets. W1–8 validated. W9–12 passed fresh review, independent repeats pending. The normalized objective, online optimizer and common density grid also passed both kernels. The [probability theorem](logs/computation-4639118.log) passed both kernels. Execution and validation remain open.
+**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction, the mixed-moment comparisons and the Fourier theorem passed both kernels. The Fourier theorem covers all four mathematical tests, both grids and the sample sets. W1–8 validated. W9–12 passed fresh review, independent repeats pending. The normalized objective, online optimizer and common density grid also passed both kernels. The [probability theorem](logs/computation-4639118.log) passed both kernels. [Classification](../Statement/Classification.lean) covers R3–4 and T27–40, with verification and validation pending.
 
 ## Work available
 
@@ -130,8 +130,8 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | Accepted | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
 | H2 | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. | Active | coord | [H2_coord_25](attempts/H2_coord_25.md) |
 | L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Active | sources | [L3_sources_01](attempts/L3_sources_01.md) |
-| R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Active | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
-| R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Active | coord | [R4_coord_26](attempts/R4_coord_26.md) |
+| R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Compiled, pending replay | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
+| R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Compiled, pending replay | coord | [R4_coord_26](attempts/R4_coord_26.md) |
 | A25 | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. | Active | gridcheck | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) |
 
 ## Research avenues
@@ -263,8 +263,8 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | Accepted | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
 | Navigation and reproducibility | H2 | [H2_coord_25](attempts/H2_coord_25.md) | Active | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
 | Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Active | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
-| Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Pending | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
-| Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Pending | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
+| Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Compiled, pending replay | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
+| Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Compiled, pending replay | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
 | Independent rate classification review | A25 | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) | Pending | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. |
 
 ### Decisions on partial and superseded routes
@@ -334,6 +334,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T35–37 | sketch | [A21](attempts/A21_costview_01.md) | Radix, counters, full short scans | Exact diagnostics | Pending | External integration excluded |
 | T38 | sketch | [A23](attempts/A23_screenaudit_01.md) | Law of screened program | Exact diagnostics | Pending | No finite guarantee on quiet cells without a promise |
 | T39–40 | sketch | [A24](attempts/A24_chargeaudit_01.md) | Combined counter and completion before projection | Exact arithmetic | Pending | External costs remain separate |
+| R3–4 | sketch | [A25](attempts/A25_gridcheck_01.md) | Full joint interval classification | In review | Pending | No independent assignment to overlapping intervals |
 
 ## Handover
 
@@ -364,6 +365,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T38 | [Screened law](attempts/T38_coord_22.md) at `7ecae1c` | A23 accepted with event clarification | The joint target [Execution](../Statement/Execution.lean) at `33ce96d` covers T27–38. |
 | A22 | [Reassessment](attempts/A22_avenues_01.md) | No gap identified in the analytical comparisons | Optional sketches do not count as formal results. Resolve the computation and document the final disposition of each approach. |
 | T39–40 | [Counter](attempts/T39_coord_23.md) and [confidence](attempts/T40_coord_24.md) | A24 accepted in the stated cost model | [Resolution](../Statement/Resolution.lean) at `97fd3c2` retains all Execution conjuncts, adds the joint event and the complete charged run. Both replays queued. |
+| R3–4 | [Inverse](attempts/R3_inverse_01.md), [interval criterion](attempts/R4_coord_26.md) at `c81c698` | A25 in review | The joint verification includes both directions for the entire continuum and T27–40. |
 
 ### Active verification queue
 
@@ -372,7 +374,7 @@ The command in each log header is the reproduction command. Use the [pinned envi
 * W1–8 clean repeats passed. W7–8 share a [clean log](logs/clean-rate-oracle-4a2bb88.log). W6 has a [compact log](logs/clean-certified-119f6cb.log) and a [lossless copy](logs/clean-certified-119f6cb.log.gz).
 * The [first Computation replay](logs/computation-4639118.log) at `4639118` succeeded in `.lake/fresh`. Its printed type includes the Sampling and Arithmetic conjunctions. The repeat uses `.lake/validation`.
 * After the Computation export, `.lake/repeats` launches `.lake/clean-second` for four repeat checks. The independent detached checkout `.lake/validation` runs RateAndOracle at `4a2bb88` and Computation at `4639118`. The independent checkout `.lake/recheck` runs Streaming and CostObstruction at `e6d5475`. Inspect `.lake/clean-{rate-oracle,streaming,cost-obstruction,computation}.log`. These use the unchanged verification script and pinned packages. The local launcher `.lake/replay-one` uses a shared lock from build through export. There is no swap. Avoid concurrent large exports. Do not count partial logs or individual .olean files as evidence of a replay.
-* While the original Execution check was still waiting for the lock it was superseded by [Resolution](../Statement/Resolution.lean), including the whole type of [Execution](../Statement/Execution.lean) and T39–40. At `97fd3c2` use `bash scripts/verify.sh theorem Statement.Resolution MinimaxTesting.resolution`. The launcher `.lake/resolve-joint` uses the detached checkout `.lake/fresh` for the first run after previous exports, then `.lake/validation` for a separate repeat following both Resolution and clean Computation. The logs are `.lake/resolution.log` and `.lake/clean-resolution.log`. A low-priority Lake build at the same clean revision can populate the cache while the other checkout is compiling. This build alone counts for no verification.
+* Execution and Resolution were consolidated with the rate classification before the queued check acquired the verification lock. The [joint type](../Statement/Classification.lean) at `c81c698` contains all [Resolution](../Statement/Resolution.lean) and [Execution](../Statement/Execution.lean) claims unchanged. Run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The launcher `.lake/classify-joint` uses `.lake/fresh` for the first check and `.lake/validation` for the repeat after both Classification and clean Computation succeed. Inspect `.lake/{classification,clean-classification}.log`. Low-priority Lake builds in the detached checkouts can populate the pinned cache while another checkout compiles. A cache build is never counted as verification.
 
 ## Manuscripts and final review
 

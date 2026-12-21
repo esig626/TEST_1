@@ -18,7 +18,7 @@ Each row identifies the exact command arguments and revisions for a single verif
 | W9 | `theorem Statement.Streaming MinimaxTesting.streaming` | [e6d5475](logs/streaming-e6d5475.log) | Pending at `e6d5475` | 53,559 |
 | W10 | `theorem Statement.CostObstruction MinimaxTesting.costObstruction` | [e6d5475](logs/cost-obstruction-e6d5475.log) | Pending at `e6d5475` | 45,393 |
 | W11–12 | `theorem Statement.Computation MinimaxTesting.computation` | [4639118](logs/computation-4639118.log) | Pending at `4639118` | 54,626 |
-| T27–40 | `theorem Statement.Resolution MinimaxTesting.resolution` | Pending at `97fd3c2` | Pending at `97fd3c2` | Pending |
+| R3–4, T27–40 | `theorem Statement.Classification MinimaxTesting.classification` | Pending at `c81c698` | Pending at `c81c698` | Pending |
 
 ## Reproduction and interpretation
 
