@@ -111,6 +111,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T33 | Drive pooled pair, terminal and backward draws on explicit finite tapes with counted prefix calls, then iterate through the optimizer and prove the exact terminal law and work per path. | Active | coord | [T33_coord_20](attempts/T33_coord_20.md) |
 | A18 | Independently reconstruct and challenge the concrete estimator accuracy, all-orders finite sample tests and scale-free limits. Check the formal scope, literature and exact diagnostics. | Active | order | [A18_order_01](attempts/A18_order_01.md) |
 | A19 | Independently audit counted queries and integer table execution in T28–29, T32 and T33. Test pathwise costs against the numerical precision and access assumptions. | Active | runtime | [A19_runtime_01](attempts/A19_runtime_01.md) |
+| V10 | Review query-cost.md at 84431f9 against the six scopes of CostObstruction, the mathematical brief and primary sources. | Active | referee | [V10_referee_10](attempts/V10_referee_10.md) |
 
 ## Research avenues
 
@@ -222,6 +223,7 @@ During research, add each distinct approach as it is identified, including those
 | Counted pooled sampling and optimization | T33 | [T33_coord_20](attempts/T33_coord_20.md) | Pending | Drive pooled pair, terminal and backward draws on explicit finite tapes with counted prefix calls, then iterate through the optimizer and prove the exact terminal law and work per path. |
 | Direct accuracy and order audit | A18 | [A18_order_01](attempts/A18_order_01.md) | Pending | Independently reconstruct and challenge the concrete estimator accuracy, all-orders finite sample tests and scale-free limits. Check the formal scope, literature and exact diagnostics. |
 | Operational cost audit | A19 | [A19_runtime_01](attempts/A19_runtime_01.md) | Pending | Independently audit counted queries and integer table execution in T28–29, T32 and T33. Test pathwise costs against the numerical precision and access assumptions. |
+| Fresh referee for the deterministic query preprint | V10 | [V10_referee_10](attempts/V10_referee_10.md) | Pending | Review query-cost.md at 84431f9 against the six scopes of CostObstruction, the mathematical brief and primary sources. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
