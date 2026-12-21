@@ -122,6 +122,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T38 | Prove a complete probability implication from a pilot and the concrete program to simultaneous asymptotic tests, with explicit conditions on the per-cell inputs and the quiet branch. | Compiled, pending replay | coord | [T38_coord_22](attempts/T38_coord_22.md) |
 | A23 | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. | Active | screenaudit | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) |
 | W11 | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. | Active | samplingpaper | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) |
+| W12 | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. | Active | tapepaper | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) |
 
 ## Research avenues
 
@@ -244,6 +245,7 @@ During research, add each distinct approach as it is identified, including those
 | Simultaneous screened program | T38 | [T38_coord_22](attempts/T38_coord_22.md) | Compiled, pending replay | Prove a complete probability implication from a pilot and the concrete program to simultaneous asymptotic tests, with explicit conditions on the per-cell inputs and the quiet branch. |
 | Review screened confidence and finite inputs | A23 | [A23_screenaudit_01](attempts/A23_screenaudit_01.md) | Pending | Check the actual law, fixed oracle, quiet and promised decisions and simultaneous probability claims of T38. |
 | Sampling manuscript | W11 | [W11_samplingpaper_01](attempts/W11_samplingpaper_01.md) | Pending | Write the verified one-observation sampling, approximation and ideal finite budget argument, with the fixed-reply access model explicit. |
+| Finite tapes and joint probability manuscript | W12 | [W12_tapepaper_01](attempts/W12_tapepaper_01.md) | Pending | Write from the verified integer row, capped tape and simultaneous probability claims including the silent branch and exact probability spaces. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
