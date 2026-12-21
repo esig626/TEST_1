@@ -80,3 +80,7 @@ bash .lake/obj AgreementWords
 ## Outcome
 
 The finite-field event part of L2-C has compiled through `902ac74`. Verification remains pending. The next step is the [variance bound](I10_agree_02.md) for random coordinate permutations to enable application of [I8](I8_correct_01.md). See the [board](../BOARD.md#research-avenues) for subsequent attempts.
+
+## Joint replay update
+
+On 2026-12-21 the [exact conjunct `WordResults`](../../Statement/CostObstruction.lean) of `MinimaxTesting.costObstruction` at `e6d5475` passed `bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction` in the [pinned environment](../ENVIRONMENT.md). The [log](../logs/cost-obstruction-e6d5475.log) records the standard three axioms, Lean acceptance, independent Lean4Lean replay of 45,393 declarations and exit 0. **Proved** within the named exported statement and its proof, including the dependencies used there. See [A11](A11_cost_02.md) and the linked earlier independent audits. Separate extrapolations and broader model claims have no such status. In particular the cost obstruction leaves coarser and randomized evaluations open.

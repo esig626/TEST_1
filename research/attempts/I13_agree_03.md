@@ -94,3 +94,7 @@ bash .lake/obj AgreementBundle
 ## Outcome
 
 At `56ff11d` the adaptive obstruction applies to a two-word statistic with matched low-order marginals. The mask corollary provides the same outputs on actual rows. The next step is the [two-observation risk transfer](I14_agree_04.md). See the [board](../BOARD.md#research-avenues) for remaining requirements and audit progress.
+
+## Joint replay update
+
+On 2026-12-21 the [exact conjunct `WordResults`](../../Statement/CostObstruction.lean) of `MinimaxTesting.costObstruction` at `e6d5475` passed `bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction` in the [pinned environment](../ENVIRONMENT.md). The [log](../logs/cost-obstruction-e6d5475.log) records the standard three axioms, Lean acceptance, independent Lean4Lean replay of 45,393 declarations and exit 0. **Proved** within the named exported statement and its proof, including the dependencies used there. See [A11](A11_cost_02.md) and the linked earlier independent audits. Separate extrapolations and broader model claims have no such status. In particular the cost obstruction leaves coarser and randomized evaluations open.

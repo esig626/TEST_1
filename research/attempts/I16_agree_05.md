@@ -108,3 +108,7 @@ Lean 4.37.0-rc1 and the pinned Mathlib, including `Mathlib.NumberTheory.Bertrand
 ## Outcome
 
 Through `b30b89c` the high-precision obstruction and its coarse limitation both compile. The public estimate satisfies all four tests on the exhibited rows. A universal efficient method satisfying the four tests, a general exclusion of such methods, randomized access and alternative representations remain open here. See [I15](I15_mask_02.md) and the [board](../BOARD.md#research-avenues) for the related relative-accuracy investigation. Next steps are the independent review and joint replay.
+
+## Joint replay update
+
+On 2026-12-21 the [exact conjunct `AbsoluteResults`](../../Statement/CostObstruction.lean) of `MinimaxTesting.costObstruction` at `e6d5475` passed `bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction` in the [pinned environment](../ENVIRONMENT.md). The [log](../logs/cost-obstruction-e6d5475.log) records the standard three axioms, Lean acceptance, independent Lean4Lean replay of 45,393 declarations and exit 0. **Proved** within the named exported statement and its proof, including the dependencies used there. See [A11](A11_cost_02.md) and the linked earlier independent audits. Separate extrapolations and broader model claims have no such status. In particular the cost obstruction leaves coarser and randomized evaluations open.

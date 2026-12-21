@@ -82,3 +82,7 @@ Lean 4.37.0-rc1 with the [recorded toolchain](../ENVIRONMENT.md). Full checks us
 ## Outcome
 
 All four modules compiled without warnings in development. The I15 claims remain sketches. The next mathematical step is the [I17](I17_mask_03.md) assembly for deterministic relative error.
+
+## Joint replay update
+
+On 2026-12-21 the [exact conjunct `TailResults`](../../Statement/CostObstruction.lean) of `MinimaxTesting.costObstruction` at `e6d5475` passed `bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction` in the [pinned environment](../ENVIRONMENT.md). The [log](../logs/cost-obstruction-e6d5475.log) records the standard three axioms, Lean acceptance, independent Lean4Lean replay of 45,393 declarations and exit 0. **Proved** within the named exported statement and its proof, including the dependencies used there. See [A11](A11_cost_02.md) and the linked earlier independent audits. Separate extrapolations and broader model claims have no such status. In particular the cost obstruction leaves coarser and randomized evaluations open.

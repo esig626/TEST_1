@@ -107,3 +107,7 @@ The combined replay command is `bash scripts/verify.sh theorem Statement.MaskRes
 ## Outcome
 
 Development compilation complete. The I11 claims remain sketches until independent audit, axiom check and both kernel replays. The next checks are the combined target above and the application to the paired agreement witnesses. The affine form fits [I13](I13_agree_03.md) and the exact two-word formula feeds [I14](I14_agree_04.md). The remaining deterministic approximation question is in [L2](L2_lit_01.md).
+
+## Joint replay update
+
+On 2026-12-21 the [exact conjunct `MaskResults`](../../Statement/CostObstruction.lean) of `MinimaxTesting.costObstruction` at `e6d5475` passed `bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction` in the [pinned environment](../ENVIRONMENT.md). The [log](../logs/cost-obstruction-e6d5475.log) records the standard three axioms, Lean acceptance, independent Lean4Lean replay of 45,393 declarations and exit 0. **Proved** within the named exported statement and its proof, including the dependencies used there. See [A11](A11_cost_02.md) and the linked earlier independent audits. Separate extrapolations and broader model claims have no such status. In particular the cost obstruction leaves coarser and randomized evaluations open.
