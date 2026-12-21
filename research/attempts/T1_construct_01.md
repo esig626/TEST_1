@@ -19,6 +19,7 @@ Fix the entire two-index array of arbitrary experiments $E_{n,M}$ of the brief w
 | T1-A | For every frozen experiment and real $p\ge2$, the forward order-$p$ converse optimized over arbitrary common auxiliary laws equals $T_p$ defined below. The restricted mixture and the full mixture satisfy the loss bounds below. | sketch | Common auxiliary comparison | F1 dual and mixture comparison |
 | T1-B | For every such experiment, $S\le1-T_p\le\min(S^{1-1/p}, M^{1/p}S)$. For $p=M+2$ this gives all four tests against $E$. | sketch | Norm interpolation | F1 dual |
 | T1-C | The full mixture can have success exponent exactly $\gamma/2$ while the true exponent is $\gamma$ along every exponential growth path of one fixed array. Both success exponents always vanish on linear paths. | sketch | Explicit admissible constraint for all weights, orders and directions | F1 mixture accuracy |
+| T1-C2 | For every $n\ge1$, $M\ge9$, the common/private construction can give $B=1-\sqrt S$ exactly with $1/M\le S\le4/M$. | sketch | Weighted AM–GM and a continuous scalar equation | F1 mixture accuracy |
 | T1-D | The single-observation transform below gives $T_p$ for arbitrary sampling laws, even with zeros in densities and weights. | sketch | Fourier inversion and controlled regularization | Product density identity, Fourier inversion |
 | T1-E | For $p=M+2$ the stated histogram algorithm provides an absolute $\tau$ approximation to $T_p$ in the indicated oracle model. The stronger output tolerance below suffices for all four tests. | sketch | Scalar quantization and convolution | T1-B, T1-D regularization |
 | T1-F | The stated pair-overlap inequalities hold for all experiments. | sketch | Pair comparison below | F1 dual |
@@ -30,6 +31,8 @@ Fix the entire two-index array of arbitrary experiments $E_{n,M}$ of the brief w
 | 2026-12-21, `8d8d851` | Test a common forward order, then change the auxiliary to the optimizer for that order. | T1-A, T1-B | Fixing the order and keeping only mixtures cannot repair the success exponent in T1-C. | A single optimized auxiliary suffices for the comparison with the full mixture. |
 | 2026-12-21, `8d8d851` | Consider Mellin inversion of a pivot likelihood ratio. | Direct negative powers can be infinite on the zero set of a competing law. | The proposed common complex contour with strictly positive real parts for the Mellin variables would require integrability of negative density powers. | Replace the pivot by bounded regularized log densities and use Fourier inversion. |
 | 2026-12-21, `cf90f81` | Derive transform and deterministic histogram evaluation. | T1-D, T1-E | Dense histograms contain exponentially many entries in $M$. | The analytic formula uses bounded dimension at each $M$. Randomized evaluation via pair proposals was relayed to T2. |
+| 2026-12-21, `5ee0705` | Compile scalar interpolation, integrated bounds and the finite comparison. Refine the witness to exact saturation. | T1-B local compiler exit 0. T1-C2 sketch. | Axiom and replay checks pending. | The finite power comparison depends only on the formal dual result and included lemmas. |
+| 2026-12-21, `5ee0705` | Restrict evaluation tolerance to powers of two after a reviewer flagged arbitrary dyadic input length. | T1-E has explicit precision budget without a hidden denominator. | Polynomial evaluation still open. | A general requested tolerance can be rounded down to the next such power. |
 
 ### T1-A. Comparison with the full optimization
 
@@ -93,6 +96,19 @@ If $w_i^{-t}\le M$ the denominator is at least $1-\delta$ and $M^{-1/2}\le w_i^{
 Hence $s\le1-B\le\sqrt S$ by admissibility and F1. For exponential $M$ this squeezes the success exponent to $\gamma/2$ while $S$ has exponent $\gamma$. For linear growth, $S\ge1/M$ and $1-B\ge S$ force both success exponents to zero on every array. The exponential obstruction extends to every bound that never exceeds $B$ on this witness. It leaves open improvements changing the auxiliary class, including T1-A.
 
 
+### T1-C2. Exact saturation of the original accuracy lower bound
+
+The witness can be sharpened to equality for every $n$ and $M\ge9$. Keep the construction of T1-C with a different private probability. Choose $\beta\in[1/4,1/2]$ satisfying $M^{2\beta}=1+(M-1)\beta$. Existence follows by continuity since $\sqrt M\le(M+3)/4$ for $M\ge9$ and $M\ge(M+1)/2$. Put $S=M^{-2\beta}$, $\delta=(1-\beta)S$ and $s=\sqrt S=M^{-\beta}$. Then $1-\delta=M\beta S$, so the true success probability $\delta+(1-\delta)/M$ equals $S$ as required.
+
+For every positive $w_i$ and $t>0$, weighted arithmetic-geometric mean gives
+
+$1-\delta+\delta w_i^{-t}
+=S[\beta M+(1-\beta)w_i^{-t}]
+\ge S M^\beta w_i^{-t(1-\beta)}
+=s w_i^{-t(1-\beta)}.$
+
+The forward contribution is therefore at most $s w_i^{1-\beta}$. The zero-weight and reverse cases have the same bounds as in T1-C. By concavity, the sum is at most $sM^\beta=1$, certifying $B\le1-\sqrt S$. F1 supplies equality. Since $1/M\le S\le4/M$, the exponential success exponents have the same strict gap as in T1-C. The case $M<9$ can use the original witness on any fixed array.
+
 ### T1-D. Exact transform
 
 Take $\mu=M^{-1}\sum_iR_i$, and densities $f_i=dR_i/d\mu$ modified on a null set so $0\le f_i\le M$ everywhere. For $0<d\le1$ write $g_i=(1-d)f_i+d$, $H=n\log(M/d)$ and
@@ -117,7 +133,7 @@ The only occurrence of the laws in the transform is a single **function** of $M+
 
 ### T1-E. Explicit deterministic evaluation and precision
 
-Here is one deliberately dense evaluation using convolutions of the same log vectors. Fix a dyadic $\tau\in(0,1/2)$ for absolute error. Use $p=M+2$ and $d=\tau/(16n)$, so evaluating $F_{p,d}$ in place of $F_p$ costs at most $\tau/8$. Write
+Here is one deliberately dense evaluation using convolutions of the same log vectors. Fix $\tau=2^{-r}$ with integer $r\ge2$ for absolute error. Use $p=M+2$ and $d=\tau/(16n)$, so evaluating $F_{p,d}$ in place of $F_p$ costs at most $\tau/8$. Write
 
 $$\ell=\lceil\log_2(M/d)\rceil,\qquad
 h=2^{-\lceil\log_2(16n/\tau)\rceil},\qquad
@@ -172,9 +188,34 @@ Pending assignment by the coordinator. Author's source check found the fixed-wei
 
 | Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
 | --- | --- | --- | --- | --- | --- |
-| T1-A through T1-F | No full formal declarations yet. | Pending | Pending | Pending | Pending |
+| T1-B, scalar and fixed-weight bounds | [interpolation, dimension_factor, success_margin and integral_interpolation](../../Statement/PowerScalar.lean) are the exact types over real orders and nonnegative vectors. | `5ee070554f5da2603672310ff9d0363f19088ed2c74dc0f4571175c5941b031a`, `Statement.PowerScalar`, `MinimaxTesting.Power` namespace | Local log below | Initial compiler check exit 0. Audit and replay pending. | Pending |
+| T1-B, finite bounds | [powerIntegral_bounds, powerConverse_bounds and powerConverse_finite](../../Statement/PowerFinite.lean) give the exact theorem types. They apply to every frozen `Experiment`, arbitrary universe, and probability measure dominating all individual laws. | Same revision, `Statement.PowerFinite`, `MinimaxTesting.Experiment` namespace | Local log below | Initial compiler check exit 0. Audit and replay pending. | Pending |
+| T1-A, B (exponents), C, C2, D, E, F | No full formal declarations yet. | Pending | Pending | Pending | Pending |
+
+Author's local compiler log using the pinned Lean version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit `0b77e12952ad39077d80d8bd6b66d601f225c321`. The setup here is the coordinator's local environment. The commands below produced no output and exited with status 0 separately on source now at `5ee0705`.
+
+```sh
+source .lake/env.sh
+export LEAN_PATH=$(cat .lake/leanpath) LEAN_NUM_THREADS=1
+flock .lake/lean.lock lean Statement/PowerScalar.lean
+flock .lake/lean.lock lean Statement/PowerScalar.lean -o .lake/build/lib/lean/Statement/PowerScalar.olean
+flock .lake/lean.lock lean Statement/PowerFinite.lean
+```
+
+Required formal replication commands for an independent checker on the recorded revision are below. None is claimed as run here. A successful run for the last theorem checks every dependency it uses. Independent review must also check the scope of every cited declaration.
+
+```sh
+for name in interpolation dimension_factor success_margin integral_interpolation
+do
+  bash scripts/verify.sh theorem Statement.PowerScalar "MinimaxTesting.Power.$name"
+done
+for name in powerIntegral_bounds powerConverse_bounds powerConverse_finite
+do
+  bash scripts/verify.sh theorem Statement.PowerFinite "MinimaxTesting.Experiment.$name"
+done
+```
 
 ## Outcome
 
-Open. The power norm has a route to the four mathematical tests. The number of analytic expressions and dimensions in T1-D is polynomial in $M$, but depends on a whole characteristic function. T1-E is expensive and its input precision can be arbitrarily high. The next work is to formalize scalar interpolation, obtain independent scrutiny of all sketches, and compare the randomized pair method in T2 against the access restrictions. No manuscript or completion claim is warranted.
+Open. The power norm has a route to the four mathematical tests. The number of analytic expressions and dimensions in T1-D is polynomial in $M$, but depends on a whole characteristic function. T1-E is expensive and its input precision can be arbitrarily high. The next work is independent scrutiny and replay, [T3](T3_construct_02.md) on formalizing the transform, and comparison of the randomized pair method in T2 against the access restrictions. No manuscript or completion claim is warranted.
 
