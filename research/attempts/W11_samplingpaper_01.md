@@ -65,3 +65,7 @@ The [pinned environment](../ENVIRONMENT.md) uses Lean 4.37.0-rc1 and Lean4Lean. 
 | W3 background | [GapRecovery](../../Statement/GapRecovery.lean#L84) | `722fa9d` | GapRecovery | Gap.recovery | [34,401 declarations](../logs/gap-722fa9d.log) |
 
 The [draft](../manuscripts/sampling.md) is ready for an independent fresh-context referee. The coordinator handles publication and clean repetition at the recorded revision. No additional Lean run was started for this writing assignment. The separate [finite tape work](W12_tapepaper_01.md) treats composition with the actual integer rows and joint confidence.
+
+## Referee decision
+
+[Fresh review](V11_samplecheck_01.md) of `8e3fccd` led to corrections at `f7e021a`. The revised paper clarifies the rounded gain, integer thresholds, diagonal convention and conditional branch masses. The referee accepted the changes. Independent validation is running in a separate checkout of `4639118`.

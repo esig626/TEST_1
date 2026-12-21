@@ -69,3 +69,7 @@ The [pinned environment](../ENVIRONMENT.md) uses Lean 4.37.0-rc1, its bundled Le
 ## Outcome
 
 The [manuscript](../manuscripts/tapes.md) awaits a fresh referee and the coordinator's clean repeat of Computation at `4639118`. The [board](../BOARD.md#research-avenues) tracks the separate computational requirements. This writing attempt ran no Lean jobs.
+
+## Referee decision
+
+[Fresh review](V12_tapecheck_01.md) of `e5922e0` led to corrections at `d930a05`. The revised paper uses empirical tape frequencies for general tree nodes and the closed count formula only at the specified widths. The referee accepted the changes. Independent validation is running in a separate checkout of `4639118`.
