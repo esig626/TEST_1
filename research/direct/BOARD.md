@@ -45,6 +45,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | Pending | Check the exact Lean type and derivation for D4-01 and D1-02 at 82dd235. Challenge hidden computations in the inverse and cost. | independent review of T1 |
 | [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | Pending | Rederive J1–4 from D2-02 and check numerical side conditions by integer arithmetic. | independent of D2 |
 | [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | Pending | Replace the implicit inverse of D1-02 with an explicit regularised Fourier integral using sufficient densities. Track precision and costs. | pending independent review |
+| [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | Pending | Test discontinuities at n=2 while preserving all single-observation mixture moments. Probe correlations of rare likelihood drops. | pending independent review |
 
 ## Research avenues
 
