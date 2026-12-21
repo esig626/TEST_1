@@ -136,6 +136,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A26 | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. | Sources checked, sketches only | sourcecheck | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) |
 | A27 | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. | Model accepted, cost projection corrected | coverage | [A27_coverage_01](attempts/A27_coverage_01.md) |
 | W16 | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. | Active | coord | [W16_coord_27](attempts/W16_coord_27.md) |
+| W13 | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. | Active | ratepaper | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) |
 
 ## Research avenues
 
@@ -272,6 +273,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent source and alternative formula audit | A26 | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) | Sources checked, sketches only | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. |
 | Independent challenge to the cost and model assumptions | A27 | [A27_coverage_01](attempts/A27_coverage_01.md) | Model accepted, cost projection corrected | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. |
 | Integrated result and reading guide | W16 | [W16_coord_27](attempts/W16_coord_27.md) | Pending | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. |
+| Every limit set and exact finite tests | W13 | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) | Pending | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. |
 
 ### Decisions on partial and superseded routes
 
