@@ -141,7 +141,7 @@ At each stage choose successively from the rows below, using weights proportiona
 
 Record the letter and move to $a-k$. Positive choices give a positive total at the next row. Multiplying the row probabilities cancels the $m_k$ and the intermediate $F_t$ factors by (6). The resulting mass is (5) divided by $A'$. Only two coordinates enter (6), yet the letter choice recovers all coordinates used in §3.
 
-The first three rows have lengths $M^2$, $V=(nd+1)^2$ and $U=(d+1)^2$ respectively. To sample a letter with accepted threshold $0\le t'<m_k$, bisect the block for the unique $j$ with
+The first three rows have lengths $M^2$, $V=(nd+1)^2$ and $U=(d+1)^2$ respectively. Each uses [lexicographic order](../../Statement/ShortDraw.lean) on the pair of indices, with the second coordinate varying fastest. The [search](../../Statement/RandomLookup.lean#L47) and [block search](../../Statement/Interval.lean#L47) both use midpoint $\lfloor(l+r)/2\rfloor$ for integer endpoints $l,r$. To sample a letter with accepted threshold $0\le t'<m_k$, bisect the block for the unique $j$ with
 
 $$
 P_j-P_{l_k}\le t'<P_{j+1}-P_{l_k}.
@@ -162,7 +162,7 @@ $$
 
 The $N$ stages have at most $H$ row choices. Each positive row total $m$ is at most $2^B$. Indeed the letter and increment bounds are $D$ and $D^{t+1}$, the terminal total is at most $WM^n$, and the pool total is at most $2WM^{n+2}$. Use $D\le2^{s+2+h}$ to obtain the common bound. Subtotals of each nonnegative row obey the same bound. A stored total can require **$B+1$ bits**.
 
-Reserve $R$ blocks of $B$ independent fair bits for each row. For a total $m$ use the first $a=\lceil\log_2 m\rceil$ bits per trial as a uniform integer below $2^a$. Accept the first integer strictly below $m$ and invert the cumulative weights. When $m=1$ the empty prefix suffices. Exhaustion aborts the run before lookup. The sample space contains exactly $2^{HBR}$ tapes, including unused bits. The rejection and strict inversion rule appears in [Saad, Freer, Rinard and Mansinghka, §4, Algorithm 3](https://arxiv.org/pdf/2003.03830#page=5). Here we cap the trials and query the letter prefix only inside the selected block.
+Reserve $R$ blocks of $B$ independent fair bits for each row. For a total $m$ use the first $a=\lceil\log_2 m\rceil$ bits per trial as a uniform integer below $2^a$, with the [first bit least significant](../../Statement/RandomBlocks.lean#L31). Accept the first integer strictly below $m$ and invert the cumulative weights. When $m=1$ the empty prefix suffices. Exhaustion aborts the run before lookup. The sample space contains exactly $2^{HBR}$ tapes, including unused bits. The rejection and strict inversion rule appears in [Saad, Freer, Rinard and Mansinghka, §4, Algorithm 3](https://arxiv.org/pdf/2003.03830#page=5). Here we cap the trials and query the letter prefix only inside the selected block.
 
 ## 3. Integer optimization and payout
 
