@@ -17,3 +17,5 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 **W6-C, proved.** [The draft](../manuscripts/certificates.md) at `b5db924` covers exactly the overlap, grid and finite enclosure parts of the [verified joint declaration](../../Statement/Certified.lean) and the established [transfer](../../Statement/Synthesis.lean). Theorem mapping is in the draft. No numerical outputs are used. The proof log at `18ee791` has an [excerpt](../logs/certified-18ee791.log) and a [compressed original](../logs/certified-18ee791.log.gz), verified by byte comparison after decompression.
 
 On 2026-12-21 assigned to [V6](V6_referee_06.md). Clean repeat at `119f6cb` queued after the Fourier and precision checks. No evaluation cost theorem is inferred from a finite slot count.
+
+The fresh referee accepted `84f8552` after the approval predicate, precision sufficiency, off-diagonal condition, eventual comparisons and the two replay graphs were clarified. The detached repetition remains pending.

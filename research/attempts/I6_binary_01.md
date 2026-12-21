@@ -16,10 +16,10 @@ For any $d\in\mathbb N$, let $w$ be a probability vector on $\mathrm{Fin}\,d$, a
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| I6-M | For every $(i,b)$ the equal mixture $\mu$ assigns it mass $w_i/2$. | sketch | Sum both labels' masses and divide by two. | Finite sums |
-| I6-L | For each $(i,b)$ with $w_i\ne0$, the vector of Radon–Nikodym derivatives relative to $\mu$ has coordinate $2p_i(c,b)$ for each $c$. | sketch | Integrate the derivative on that singleton and cancel its positive mixture mass. | I6-M |
-| I6-Q | For every real function $q$ of the observation and normalized likelihood vector, the scalar answer is exactly $\sum_i w_i a_i(r,q)$ with coefficients given below. | sketch | Expand the finite integral, separating zero masses. | I6-M, I6-L |
-| I6-R | The minimax risk over all frozen randomized rules on two independent observations equals $\sum_{i,j}w_i w_j\min(r_i,r_j)$. | sketch | A pointwise maximizing decision has equal conditional success under both labels. | Finite sums, frozen rule lemmas |
+| I6-M | For every $(i,b)$ the equal mixture $\mu$ assigns it mass $w_i/2$. | proved | Sum both labels' masses and divide by two. | Finite sums |
+| I6-L | For each $(i,b)$ with $w_i\ne0$, the vector of Radon–Nikodym derivatives relative to $\mu$ has coordinate $2p_i(c,b)$ for each $c$. | proved | Integrate the derivative on that singleton and cancel its positive mixture mass. | I6-M |
+| I6-Q | For every real function $q$ of the observation and normalized likelihood vector, the scalar answer is exactly $\sum_i w_i a_i(r,q)$ with coefficients given below. | proved | Expand the finite integral, separating zero masses. | I6-M, I6-L |
+| I6-R | The minimax risk over all frozen randomized rules on two independent observations equals $\sum_{i,j}w_i w_j\min(r_i,r_j)$. | proved | A pointwise maximizing decision has equal conditional success under both labels. | Finite sums, frozen rule lemmas |
 
 ### Scalar queries
 
@@ -88,3 +88,7 @@ Lean 4.37.0-rc1 with the pinned dependencies in [ENVIRONMENT](../ENVIRONMENT.md)
 ## Outcome
 
 Direct Lean checks passed. Next steps are [I7](I7_coord_04.md) for adaptive queries and recovery, independent audit and the coordinator's replay of the recorded declarations. No conclusion about unrestricted algorithms or the asymptotic questions follows from I6 alone.
+
+## Joint verification on 2026-12-21
+
+**Proved** for I6-M, I6-L, I6-Q, I6-R. [Joint type](../../Statement/RateAndOracle.lean) `MinimaxTesting.rateAndOracle` at `f2b5fa1`, target source `4a2bb88`. The intermediate lemmas cited above were checked transitively. The [log](../logs/rate-oracle-f2b5fa1.log) records the invocation `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` using [pinned versions](../ENVIRONMENT.md), the three permitted axioms, acceptance by the default kernel, independent replay of 33,114 declarations and exit 0. The separate mathematical reviews are [A6](A6_exact_01.md) and [A7](A7_scope_01.md). This supersedes pending checks within that exact scope. Other cost estimates remain informal. Clean validation is separate.

@@ -16,10 +16,10 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 | ID | Exact claim and assumptions | Label | Lean declaration |
 | --- | --- | --- | --- |
-| I7-T | Every depth-k deterministic tree of adaptive real queries has k locations, possibly padded, that force the same output on any matching oracle. | sketch | [Plan.trace](../../Statement/ExactTrace.lean#L20) |
-| I7-I | If $c>0$ and $2(k+2)<cd$, some d public levels and one fixed law w satisfy the following. For every depth-k tree there exists a law v giving the same output and $e(w)<c e(v)$. For $c\le1$ the risks must differ. | sketch | [blind_trace](../../Statement/ExactTrace.lean#L34) and [indistinguishable](../../Statement/ExactObstruction.lean#L47) |
-| I7-L | At $n=M=2$, when $4(k+2)<d$, some public levels defeat every k-query tree on at least one set of hidden weights for test 1. | sketch | [lower](../../Statement/ExactObstruction.lean#L65) |
-| I7-R | A fixed nonadaptive plan of $2d$ exact scalar queries independent of the levels recovers the exact frozen risk on the entire finite binary family, including ties and zero weights. | sketch | [recoverPlan_correct](../../Statement/ExactObstruction.lean#L38) |
+| I7-T | Every depth-k deterministic tree of adaptive real queries has k locations, possibly padded, that force the same output on any matching oracle. | proved | [Plan.trace](../../Statement/ExactTrace.lean#L20) |
+| I7-I | If $c>0$ and $2(k+2)<cd$, some d public levels and one fixed law w satisfy the following. For every depth-k tree there exists a law v giving the same output and $e(w)<c e(v)$. For $c\le1$ the risks must differ. | proved | [blind_trace](../../Statement/ExactTrace.lean#L34) and [indistinguishable](../../Statement/ExactObstruction.lean#L47) |
+| I7-L | At $n=M=2$, when $4(k+2)<d$, some public levels defeat every k-query tree on at least one set of hidden weights for test 1. | proved | [lower](../../Statement/ExactObstruction.lean#L65) |
+| I7-R | A fixed nonadaptive plan of $2d$ exact scalar queries independent of the levels recovers the exact frozen risk on the entire finite binary family, including ties and zero weights. | proved | [recoverPlan_correct](../../Statement/ExactObstruction.lean#L38) |
 
 ## Model and derivation
 
@@ -38,3 +38,7 @@ I7-R uses $2d$ exact integrals and a direct sum using $O(d^2)$ real operations a
 ## Audit and verification
 
 The [A6 audit](A6_exact_01.md) identified that the inequality for arbitrary positive c only ensures distinct risks when c is at most one. The comment at `1d50900` now reflects that condition. No mathematical statement changed. Lean development compilation passed at `ead7c9d`. The [joint replay declaration](../../Statement/ExactObstruction.lean#L79) includes I5 and I6 through its proof terms. Run `bash scripts/verify.sh theorem Statement.ExactObstruction MinimaxTesting.Reliability.obstruction` with the [pinned environment](../ENVIRONMENT.md). Official replay pending. No numerical experiment is used as proof.
+
+## Joint verification on 2026-12-21
+
+**Proved** for I7-T, I7-I, I7-L, I7-R. [Joint type](../../Statement/RateAndOracle.lean) `MinimaxTesting.rateAndOracle` at `f2b5fa1`, target source `4a2bb88`. The intermediate lemmas cited above were checked transitively. The [log](../logs/rate-oracle-f2b5fa1.log) records the invocation `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` using [pinned versions](../ENVIRONMENT.md), the three permitted axioms, acceptance by the default kernel, independent replay of 33,114 declarations and exit 0. The separate mathematical reviews are [A6](A6_exact_01.md) and [A7](A7_scope_01.md). This supersedes pending checks within that exact scope. Other cost estimates remain informal. Clean validation is separate.

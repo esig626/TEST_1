@@ -14,13 +14,13 @@
 
 ## Claims
 
-**R2-F, sketch.** Fix a finite index set of cuts. For each regime $e$ choose any positive real cut at each index. Assign an arbitrary sequence $u(e,s,n)\in[0,1]$ to each regime and each pattern $s$ of comparisons with its cuts. One family of experiments on $\mathbb N$, indexed by all $n\ge1,M\ge2$, works for every positive rate in both regimes simultaneously. On the growth path for $(e,\gamma)$ use $s_i$ equal to the comparison of $\gamma$ with cut $i$ (less, equal or greater). Then eventually
+**R2-F, proved.** Fix a finite index set of cuts. For each regime $e$ choose any positive real cut at each index. Assign an arbitrary sequence $u(e,s,n)\in[0,1]$ to each regime and each pattern $s$ of comparisons with its cuts. One family of experiments on $\mathbb N$, indexed by all $n\ge1,M\ge2$, works for every positive rate in both regimes simultaneously. On the growth path for $(e,\gamma)$ use $s_i$ equal to the comparison of $\gamma$ with cut $i$ (less, equal or greater). Then eventually
 
 $$ e_n^\star = u(e,s,n)(1-1/M_n). $$
 
 For every real $r$, risk converges to $r$ iff that sequence does. The onset may depend on the rate and the regime. A finite number of cuts permits arbitrary prescriptions on all the intervening intervals and singleton cuts, including the possibility of no cuts.
 
-**R2-B, sketch.** In each regime independently choose $0<a\le b$, $p\in[0,1]$, and two sequences $u,v$ taking values in $[0,1]$, with $u=v$ when $a=b$. One family as above realizes the following sequence $w$ in place of $u(e,s,\cdot)$. The last column gives the exact criterion for every real $r$.
+**R2-B, proved.** In each regime independently choose $0<a\le b$, $p\in[0,1]$, and two sequences $u,v$ taking values in $[0,1]$, with $u=v$ when $a=b$. One family as above realizes the following sequence $w$ in place of $u(e,s,\cdot)$. The last column gives the exact criterion for every real $r$.
 
 | Positive rate | $w_n$ | Risk tends to $r$ iff |
 | --- | --- | --- |
@@ -72,3 +72,7 @@ Axiom list, both kernel results, official log and independent audit pending. The
 ## Outcome
 
 Compiler accepted R2-F and R2-B. The next steps are the coordinator's replay and an independent review. R2-X has no separate Lean statement. This extends [R1](R1_coord_02.md) from selected paths to the entire continuum for finite partitions. Arbitrary uncountable prescriptions and the evaluation of arbitrary input laws remain outside this result.
+
+## Joint verification on 2026-12-21
+
+**Proved** for R2-F, R2-B. [Joint type](../../Statement/RateAndOracle.lean) `MinimaxTesting.rateAndOracle` at `f2b5fa1`, target source `4a2bb88`. The intermediate lemmas cited above were checked transitively. The [log](../logs/rate-oracle-f2b5fa1.log) records the invocation `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` using [pinned versions](../ENVIRONMENT.md), the three permitted axioms, acceptance by the default kernel, independent replay of 33,114 declarations and exit 0. The separate mathematical reviews are [A6](A6_exact_01.md) and [A7](A7_scope_01.md). This supersedes pending checks within that exact scope. Other cost estimates remain informal. Clean validation is separate.

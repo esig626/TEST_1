@@ -16,9 +16,9 @@ This is the algebraic part of a finite-sample obstruction. [I6](I6_binary_01.md)
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| I5-A | For all $d,k$ and all probability vectors $w$ of length $d$, any $k$ expectations of functions on the indices are preserved by a probability vector supported on at most $k+1$ indices. | sketch | [Sparse reduction](../../Statement/ReliabilitySparse.lean) | Finite-dimensional linear dependence |
-| I5-B | For $c>0$ and $2(k+2)<cd$, there are levels $r_i\in[0,1/2]$ and a probability $w$ on $d$ indices such that, for every set of $k$ real functions on the indices, a probability $v$ matches their expectations and $e(w)<c\,e(v)$ for the quadratic expression below. | sketch | [Fixed cardinality separation](../../Statement/ReliabilitySeparation.lean#L90-L158) | I5-A, Cauchy–Schwarz and positive geometric scales |
-| I5-C | For every $k$ and $c>0$ such a $d,r,w$ exists. | sketch | [Unbounded cardinality](../../Statement/ReliabilitySeparation.lean#L160-L171) | I5-B and the Archimedean property |
+| I5-A | For all $d,k$ and all probability vectors $w$ of length $d$, any $k$ expectations of functions on the indices are preserved by a probability vector supported on at most $k+1$ indices. | proved | [Sparse reduction](../../Statement/ReliabilitySparse.lean) | Finite-dimensional linear dependence |
+| I5-B | For $c>0$ and $2(k+2)<cd$, there are levels $r_i\in[0,1/2]$ and a probability $w$ on $d$ indices such that, for every set of $k$ real functions on the indices, a probability $v$ matches their expectations and $e(w)<c\,e(v)$ for the quadratic expression below. | proved | [Fixed cardinality separation](../../Statement/ReliabilitySeparation.lean#L90-L158) | I5-A, Cauchy–Schwarz and positive geometric scales |
+| I5-C | For every $k$ and $c>0$ such a $d,r,w$ exists. | proved | [Unbounded cardinality](../../Statement/ReliabilitySeparation.lean#L160-L171) | I5-B and the Archimedean property |
 | I5-D | On the explicit levels and weights below, $\log(1/e(w))=\Theta(d\log d)$ as $d\to\infty$. | sketch | Direct scale bounds below, informal | I5-B construction |
 
 ## Attempt history
@@ -115,3 +115,7 @@ bash scripts/verify.sh theorem Statement.ReliabilitySeparation MinimaxTesting.Re
 ## Outcome
 
 Independent audit and replay remain open. Integrate with [I6](I6_binary_01.md) and [I7](I7_coord_04.md). The lower bound targets a uniform finite number of exact linear answers. It leaves open access to parameterized families and algorithms with costs depending on precision or a positive risk scale.
+
+## Joint verification on 2026-12-21
+
+**Proved** for I5-A, I5-B, I5-C. [Joint type](../../Statement/RateAndOracle.lean) `MinimaxTesting.rateAndOracle` at `f2b5fa1`, target source `4a2bb88`. The intermediate lemmas cited above were checked transitively. The [log](../logs/rate-oracle-f2b5fa1.log) records the invocation `bash scripts/verify.sh theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` using [pinned versions](../ENVIRONMENT.md), the three permitted axioms, acceptance by the default kernel, independent replay of 33,114 declarations and exit 0. The separate mathematical reviews are [A6](A6_exact_01.md) and [A7](A7_scope_01.md). This supersedes pending checks within that exact scope. Other cost estimates remain informal. Clean validation is separate.

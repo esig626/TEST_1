@@ -42,12 +42,12 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Proved in joint scope | construct | [T8_construct_06](attempts/T8_construct_06.md) |
 | W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Validated | coord | [W3_coord_03](attempts/W3_coord_03.md) |
 | V3 | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. | Accepted | referee | [V3_referee_03](attempts/V3_referee_03.md) |
-| I5 | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. | Active | construct | [I5_construct_07](attempts/I5_construct_07.md) |
-| I6 | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. | Active | binary | [I6_binary_01](attempts/I6_binary_01.md) |
-| I7 | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. | Active | coord | [I7_coord_04](attempts/I7_coord_04.md) |
+| I5 | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. | Proved in joint scope | construct | [I5_construct_07](attempts/I5_construct_07.md) |
+| I6 | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. | Proved in joint scope | binary | [I6_binary_01](attempts/I6_binary_01.md) |
+| I7 | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. | Proved in joint scope | coord | [I7_coord_04](attempts/I7_coord_04.md) |
 | L2 | Investigate deterministic polynomial evaluation of the optimized power deficit with an explicit precision scale. Review counting, approximation and oracle complexity. | Active | lit | [L2_lit_01](attempts/L2_lit_01.md) |
 | A6 | Independently audit I5–7 exact scalar access and T6 bit cost estimates. | Review recorded | exact | [A6_exact_01](attempts/A6_exact_01.md) |
-| R2 | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. | Active | boundary | [R2_boundary_01](attempts/R2_boundary_01.md) |
+| R2 | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. | Proved in joint scope | boundary | [R2_boundary_01](attempts/R2_boundary_01.md) |
 | T9 | Formalize a bounded integrand for the T2 importance proposal, unconditional normalization and uniform output error sufficient for all four tests. | Active | coord | [T9_coord_05](attempts/T9_coord_05.md) |
 | W4 | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. | Active | coord | [W4_coord_04](attempts/W4_coord_04.md) |
 | V4 | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. | Accepted | referee | [V4_referee_04](attempts/V4_referee_04.md) |
@@ -68,7 +68,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T12 | Replace pair-dependent truncation by a common relative grid of capped densities. Control the score and proposal mass before the two-coordinate convolution. | Active | coord | [T12_coord_09](attempts/T12_coord_09.md) |
 | W6 | Present the single-draw overlap tests, finite moment enclosure and relative grid guarantees of the certified target. | Active | coord | [W6_coord_06](attempts/W6_coord_06.md) |
 | I15 | Prove the high-order gap bound under uniform two-coordinate marginals and derive a finite tail bound for the L2-R regime. | Active | mask | [I15_mask_02](attempts/I15_mask_02.md) |
-| V6 | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. | Active | referee | [V6_referee_06](attempts/V6_referee_06.md) |
+| V6 | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. | Accepted | referee | [V6_referee_06](attempts/V6_referee_06.md) |
 | I16 | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. | Active | agree | [I16_agree_05](attempts/I16_agree_05.md) |
 | A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Active | online | [A10_online_01](attempts/A10_online_01.md) |
 
@@ -113,12 +113,12 @@ During research, add each distinct approach as it is identified, including those
 | Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Joint result proved | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
 | Identical table manuscript | W3 | [W3_coord_03](attempts/W3_coord_03.md) | V3 accepted, repeat queued | Write and validate a manuscript covering I3-F,R,O,L only. |
 | Referee for matched tables | V3 | [V3_referee_03](attempts/V3_referee_03.md) | Accepted | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. |
-| Quadratic obstruction for exact finite traces | I5 | [I5_construct_07](attempts/I5_construct_07.md) | Pending | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. |
-| Realization of hidden reliability levels | I6 | [I6_binary_01](attempts/I6_binary_01.md) | Pending | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. |
-| Adaptive scalar access with exact replies | I7 | [I7_coord_04](attempts/I7_coord_04.md) | Pending | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. |
+| Quadratic obstruction for exact finite traces | I5 | [I5_construct_07](attempts/I5_construct_07.md) | Joint result proved | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. |
+| Realization of hidden reliability levels | I6 | [I6_binary_01](attempts/I6_binary_01.md) | Joint result proved | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. |
+| Adaptive scalar access with exact replies | I7 | [I7_coord_04](attempts/I7_coord_04.md) | Joint result proved | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. |
 | Independent review of deterministic computation | L2 | [L2_lit_01](attempts/L2_lit_01.md) | Pending | Investigate deterministic polynomial evaluation of the optimized power deficit with an explicit precision scale. Review counting, approximation and oracle complexity. |
 | Audit exact scalar oracle obstruction | A6 | [A6_exact_01](attempts/A6_exact_01.md) | Pending | Independently audit I5–7 exact scalar access and T6 bit cost estimates. |
-| Continuum of rates with prescribed boundaries | R2 | [R2_boundary_01](attempts/R2_boundary_01.md) | Pending | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. |
+| Continuum of rates with prescribed boundaries | R2 | [R2_boundary_01](attempts/R2_boundary_01.md) | Joint result proved | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. |
 | Normalize the power deficit using pairwise overlap | T9 | [T9_coord_05](attempts/T9_coord_05.md) | Pending | Formalize a bounded integrand for the T2 importance proposal, unconditional normalization and uniform output error sufficient for all four tests. |
 | Fourier theorem and sample-size manuscript | W4 | [W4_coord_04](attempts/W4_coord_04.md) | Pending | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. |
 | Referee for Fourier theorem | V4 | [V4_referee_04](attempts/V4_referee_04.md) | Pending | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. |
@@ -175,8 +175,9 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I3 at `8e22b0a` | proved | [A3](attempts/A3_cost_01.md), [A4](attempts/A4_fourier_01.md) | No open objection | Analytic | [Both kernels](logs/gap-722fa9d.log) | Scalar information only |
 | C1, T6, T7 and T8 within joint scope | proved | [A5](attempts/A5_oracle_01.md) and [A6](attempts/A6_exact_01.md) | Cost claims separate | Exact rational diagnostics | [Both kernels](logs/certified-18ee791.log) | No polynomial bound |
 | I4 at `f9dc391` | proved | [A5](attempts/A5_oracle_01.md) | No objection in stated model | See A5 | [Both kernels](logs/precision-2c59026.log) | Finite additive tolerances only |
-| I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | Pending | Exact adaptive queries |
-| L2, R2, T9, I8 | sketch | [A7](attempts/A7_scope_01.md) | Scope reviewed | See audit | Pending | Open |
+| I5–7 through `1d50900` | proved | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | [Replay](logs/rate-oracle-f2b5fa1.log) | Exact adaptive queries |
+| L2, T9, I8 | sketch | [A7](attempts/A7_scope_01.md) | Scope reviewed | See audit | Pending | Open |
+| R2 | proved | [A7](attempts/A7_scope_01.md) | Scope accepted | Analytic | [Both kernels](logs/rate-oracle-f2b5fa1.log) | Includes every positive rate |
 | I9, T10 | sketch | [A8](attempts/A8_methods_01.md) | No open objection to the stated scope | Exact rational checks | Pending | I10 and T11 require separate audits |
 | I10, I11, I13 and I14 through `3c4d557` | sketch | [A9](attempts/A9_discrepancy_01.md) | Mask cardinality clarified | Three exact diagnostics | Pending | Limited to fine accuracy |
 
@@ -191,7 +192,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat pending. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
 | C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Verified `MinimaxTesting.Experiment.certified` at `18ee791`. Write W6 and repeat at `119f6cb`. |
-| I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Replay with R2 using `MinimaxTesting.rateAndOracle` at `f2b5fa1` using source `4a2bb88`. |
+| I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Both kernels accepted with R2 using `MinimaxTesting.rateAndOracle` at `f2b5fa1` using source `4a2bb88`. |
 | L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Positive correction and agreement counts compiled. I10 variance and I11 mask realization underway. |
 | T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay with T10 at `f47941a`. T11 addresses online samples. |
 
@@ -208,6 +209,6 @@ On the Pi check the tail and first ten lines of each log before rerunning. The l
 | [Equal mixture tables](manuscripts/mixture-gap.md) revised at `7621da7` | [I3](attempts/I3_formal_02.md) | None | [referee](attempts/V3_referee_03.md) | [Clean repeat](logs/clean-gap-722fa9d.log) | V3 accepted corrections | Validated |
 | [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 | [Finite precision](manuscripts/precision.md) revised at `8bd6b0e` | [I4](attempts/I4_precision_01.md) | None | [V5](attempts/V5_referee_05.md) | Clean repeat queued | Corrections accepted | Pending repeat |
-| [Finite certificates](manuscripts/certificates.md) at `b5db924` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | Clean repeat queued | In review | Pending |
+| [Finite certificates](manuscripts/certificates.md) revised at `84f8552` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | Clean repeat queued | V6 accepted corrections | Pending repeat |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
