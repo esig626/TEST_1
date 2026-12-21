@@ -129,6 +129,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V11 | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. | In review | samplecheck | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) |
 | V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | In review | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
 | H2 | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. | Active | coord | [H2_coord_25](attempts/H2_coord_25.md) |
+| L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Active | sources | [L3_sources_01](attempts/L3_sources_01.md) |
 
 ## Research avenues
 
@@ -258,6 +259,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh sampling referee | V11 | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) | In review | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. |
 | Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | In review | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
 | Navigation and reproducibility | H2 | [H2_coord_25](attempts/H2_coord_25.md) | Pending | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
+| Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Pending | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
