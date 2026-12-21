@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**Awaiting inspection.** No work has been claimed. Update this status when research begins.
+**Research active, question open.** Working branch `research/strong-converse`, frozen base `0110369`. No manuscript authorised by the evidence to date.
 
 ## Work available
 
@@ -10,7 +10,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 
 | ID | Question or deliverable | State | Agent | Attempt records |
 | --- | --- | --- | --- | --- |
-| F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Unclaimed | | |
+| F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Active | formal | [F1_formal_01](attempts/F1_formal_01.md) |
 | T1 | Construct a tensorisation of the full mixture. Apply the [four tests](BRIEF.md#four-tests-of-tightness) and report [analytical size and evaluation cost](BRIEF.md#computational-usefulness) under both growth laws. | Unclaimed | | |
 | I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Unclaimed | | |
 | I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Unclaimed | | |
@@ -24,6 +24,7 @@ During research, add each distinct approach as it is identified, including those
 
 | Approach and work item | Requirement addressed | Agent and attempt | Evidence or first obstruction | Next action or reason resolved |
 | --- | --- | --- | --- | --- |
+| Decision rules, minimax, Hölder and order two | F1 | [F1_formal_01](attempts/F1_formal_01.md) | Pending | Prove the full frozen proposition in all universes using rule analysis, finite dimensional minimax, measurable selection, directional Hölder and order two accuracy. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
