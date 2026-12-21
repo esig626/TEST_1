@@ -91,6 +91,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T20 | Show that the corrected dyadic replies and rational grid give a common integer denominator and finite numerator bounds for every choice in the two-coordinate sampler. | Active | counts | [T20_counts_01](attempts/T20_counts_01.md) |
 | T21 | Compose bounded rejection primitives with the actual tilted proposal and the optimizer, explicitly controlling the probability of rejected draws and bad outputs. | Active | coord | [T21_coord_14](attempts/T21_coord_14.md) |
 | A14 | Independently test the I18 geometric construction, threshold, exponent and grid claims, challenge the relabeling obstruction and compare to primary sources. | Active | geometric | [A14_geometric_01](attempts/A14_geometric_01.md) |
+| T22 | Turn per-cell failure at most 2/K into one simultaneous event for every sample size and label count, including both growth laws and every positive real rate. Prove the measure bound without cross-cell independence. | Active | allcells | [T22_allcells_01](attempts/T22_allcells_01.md) |
 
 ## Research avenues
 
@@ -182,6 +183,7 @@ During research, add each distinct approach as it is identified, including those
 | Integer weights for tilted sampling | T20 | [T20_counts_01](attempts/T20_counts_01.md) | Pending | Show that the corrected dyadic replies and rational grid give a common integer denominator and finite numerator bounds for every choice in the two-coordinate sampler. |
 | Finite random-bit probability of error | T21 | [T21_coord_14](attempts/T21_coord_14.md) | Pending | Compose bounded rejection primitives with the actual tilted proposal and the optimizer, explicitly controlling the probability of rejected draws and bad outputs. |
 | Audit high-order label projections | A14 | [A14_geometric_01](attempts/A14_geometric_01.md) | Pending | Independently test the I18 geometric construction, threshold, exponent and grid claims, challenge the relabeling obstruction and compare to primary sources. |
+| Simultaneous confidence for both growth laws | T22 | [T22_allcells_01](attempts/T22_allcells_01.md) | Pending | Turn per-cell failure at most 2/K into one simultaneous event for every sample size and label count, including both growth laws and every positive real rate. Prove the measure bound without cross-cell independence. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
