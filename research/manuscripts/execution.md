@@ -396,7 +396,7 @@ $$
 \mathrm{slots}+P+\mathrm{units}+\mathrm{work}+\mathrm{store}.
 $$
 
-For resource accounting the formulas also make sense outside the accuracy hypotheses. Set
+Here only the resource formulas extend to arbitrary natural inputs. Subtraction in these counters truncates at zero. In particular, use $M\max(M-1,0)$ for $q$ and $\max(M-2,0)$ in the call budget (10). At $Q=0$ no active estimator or $1/Q$ accuracy statement is involved. Set
 
 $$
 \begin{aligned}
