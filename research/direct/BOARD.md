@@ -40,13 +40,13 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | 03a–d sketch | Conditional grid reduction. Exponential weight search and inner estimates remain. | pending D3 |
 | [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | J1–4 sketch | Total variation obstruction. Check the numerical side conditions and derivatives. | D3-06 |
 | [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | T1 sketch | 82dd235 built. Axiom audit and kernel replays running. | D3-05 |
-| [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | Pending | Control forward tails at boundary weights with order slack. Seek certified termination for D1-03. | pending separate D3 |
+| [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | 04a–d sketch | Single-scale support test. Query and enumeration cost unresolved. | D3 pending |
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | K1–3 sketch | TV and pairwise moment discontinuity. Mixture moments survive. | D3-07 |
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | T1 sketch | Exact type at 82dd235 confirmed. Inverse not costed. | D4-01 audit |
 | [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | J-audit sketch | Independent integer certificates and full-weight checks of J1–4. | D2-02 audit |
 | [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | Pending | Replace the implicit inverse of D1-02 with an explicit regularised Fourier integral using sufficient densities. Track precision and costs. | pending independent review |
-| [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | Pending | Test discontinuities at n=2 while preserving all single-observation mixture moments. Probe correlations of rare likelihood drops. | pending independent review |
-| [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | Pending | Audit K1–3 in D2-03 and reproduce its arithmetic with independent code. Challenge support and full optimisation. | independent of D2 |
+| [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | L1–3 sketch | Two draws, fixed one-law mixture moment convergence. Richer tests survive. | D3-09 |
+| [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | K1–3 sketch | Independent script and audit. | D2-03 audit |
 | [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | Pending | Audit 03a–d in D1-03. Check order and weight meshes for both endpoints and hidden work. | independent of D1 |
 | [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | Pending | Give D1-05 explicit inversion using positive perturbations of log densities, smooth Fourier tests and an extended monotone limit. | pending D3 |
 | [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | Pending | Prove extended density formula for the two directions of D1-05. Include singularity and divergence without finiteness assumptions on moments. | scope or independent third party |
