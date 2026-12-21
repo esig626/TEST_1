@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Results](RESULTS.md) · [Verification index](VERIFICATION.md) · [Primary references](LITERATURE.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**All mathematical replays and manuscript reviews passed. Final scope decision pending.** The [results](RESULTS.md) give the criterion and its numerical scope. [Pi setup](ENVIRONMENT.md), [frozen statement replay](logs/statement-ede2b48.log), [first joint check](logs/classification-c81c698.log) and [clean joint repeat](logs/clean-classification-c81c698.log). Working branch `research/strong-converse`, frozen base `0110369`. W1–16 validated.
+**Constructive resolution accepted on 2026-12-21.** [Independent scope verdict](attempts/A28_finalscope_01.md#final-scope-verdict). The [results](RESULTS.md) give the criterion and its numerical scope. [Pi setup](ENVIRONMENT.md), [frozen statement replay](logs/statement-ede2b48.log), [first joint check](logs/classification-c81c698.log) and [clean joint repeat](logs/clean-classification-c81c698.log). Working branch `research/strong-converse`, frozen base `0110369`. W1–16 validated.
 
 ## Work available
 
@@ -143,7 +143,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V13 | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. | Accepted | ratecheck | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) |
 | V14 | Review execution.md at a3f2392 against the original problem, primary sources and the verified declaration scopes. | Accepted | execverify | [V14_execverify_01](attempts/V14_execverify_01.md) |
 | V15 | Review screening.md at 3080879 against the original problem, primary sources and the verified declaration scopes. | Accepted | screenverify | [V15_screenverify_01](attempts/V15_screenverify_01.md) |
-| A28 | Review every condition in the original brief against the complete claimed constructive resolution, its evidence and all route decisions. Identify overlooked requirements, unresolved objections and any remaining viable route needed for closure. | Provisional review, archive check pending | finalscope | [A28_finalscope_01](attempts/A28_finalscope_01.md) |
+| A28 | Review every condition in the original brief against the complete claimed constructive resolution, its evidence and all route decisions. Identify overlooked requirements, unresolved objections and any remaining viable route needed for closure. | Accepted | finalscope | [A28_finalscope_01](attempts/A28_finalscope_01.md) |
 
 ## Research avenues
 
@@ -287,7 +287,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for W13 | V13 | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) | Accepted | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. |
 | Fresh referee for W14 | V14 | [V14_execverify_01](attempts/V14_execverify_01.md) | Accepted | Review execution.md at a3f2392 against the original problem, primary sources and the verified declaration scopes. |
 | Fresh referee for W15 | V15 | [V15_screenverify_01](attempts/V15_screenverify_01.md) | Accepted | Review screening.md at 3080879 against the original problem, primary sources and the verified declaration scopes. |
-| Independent final scope review | A28 | [A28_finalscope_01](attempts/A28_finalscope_01.md) | Provisional review, archive check pending | Review every condition in the original brief against the complete claimed constructive resolution, its evidence and all route decisions. Identify overlooked requirements, unresolved objections and any remaining viable route needed for closure. |
+| Independent final scope review | A28 | [A28_finalscope_01](attempts/A28_finalscope_01.md) | Accepted | Review every condition in the original brief against the complete claimed constructive resolution, its evidence and all route decisions. Identify overlooked requirements, unresolved objections and any remaining viable route needed for closure. |
 
 ### Decisions on partial and superseded routes
 
@@ -313,15 +313,15 @@ Before proposing completion, have an independent reviewer check for missed appro
 
 | Requirement and scope | Verified claim and proof reference | Unresolved cases or routes | Independent reviewer and verdict |
 | --- | --- | --- | --- |
-| Frozen formulation and all mixture optimizations | [mixtureProof](../Statement/Formal.lean), [W1](manuscripts/mixture.md). Arbitrary universe, measurable rules, every mixing vector, both divergence directions. | No change of benchmark | Final scope review pending |
-| Test 1 and direct comparison | [synthesis](../Statement/Synthesis.lean), [W4](manuscripts/fourier.md), Theorem 1. Relative error, margin and two inequalities against the optimized scalar. | No equality of the two bounds assumed | Final scope review pending |
-| Tests 2 and 3 | [W4](manuscripts/fourier.md), Theorem 2. Both extended lower and upper limits. [recovery](../Statement/GapRecovery.lean), [W3](manuscripts/mixture-gap.md), Theorems 1–3. | The scalar alone can lose half of the exponential success exponent. The joint transform recovers it. Linear success exponents are zero. | Final scope review pending |
-| Test 4, every rate on both grids | [Regions](../Statement/Classification.lean), [intervals](../Statement/RateIntervals.lean), [simultaneous inverse](../Statement/GridInverse.lean) and [W7](manuscripts/boundaries.md). One fixed array, two sets for the endpoints, all intermediate limits and nonconvergence. | A single transition need not exist. No topological simplification required. | Final scope review pending |
-| Finite sample sets | [W4](manuscripts/fourier.md), Theorem 4 and [OrderClaims](../Statement/Execution.lean). Fixed label count, both substitutions, first and permanent indices, explicit gaps and exact inequalities. | Equality can require all orders. No finite termination at equality asserted. | Final scope review pending |
-| Analytical size and precision | [W4](manuscripts/fourier.md), Theorems 1 and 5, [W5](manuscripts/precision.md), [W6](manuscripts/certificates.md), [W8](manuscripts/exact-queries.md) and [W10](manuscripts/query-cost.md). | Parameterized law integrals differ from scalar replies. Deterministic obstructions are access and accuracy specific. | Final scope review pending |
-| Numerical work and space at stated precision | [Streaming](../Statement/Streaming.lean), [Computation](../Statement/Computation.lean), [PathClaims](../Statement/Resolution.lean), [schedule](../Statement/ResourceSchedule.lean), [polynomial budgets](../Statement/ResourceBounds.lean). | Indexed arithmetic and shared arrays. Charge the external integrations separately. See [A27](attempts/A27_coverage_01.md). | Final scope review pending |
-| Arbitrary laws and the scale of a finite numerical certificate | [DecisionClaims](../Statement/Resolution.lean), [joint grid](../Statement/JointGrid.lean) and [pilot](../Statement/PilotScreen.lean). Completion on the simultaneous event. | A known zero-or-positive floor retains the finite lower comparison. Without it, quiet cells retain the explicit tolerance test and all asymptotic tests. W4 remains unconditional. | Final scope review pending |
-| Audit, verification, write-up and validation | [Index](VERIFICATION.md), [review register](#manuscripts-and-final-review) and [route decisions](#decisions-on-partial-and-superseded-routes). | All clean repeats and fresh manuscript reviews passed | Final scope review pending |
+| Frozen formulation and all mixture optimizations | [mixtureProof](../Statement/Formal.lean), [W1](manuscripts/mixture.md). Arbitrary universe, measurable rules, every mixing vector, both divergence directions. | No change of benchmark | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Test 1 and direct comparison | [synthesis](../Statement/Synthesis.lean), [W4](manuscripts/fourier.md), Theorem 1. Relative error, margin and two inequalities against the optimized scalar. | No equality of the two bounds assumed | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Tests 2 and 3 | [W4](manuscripts/fourier.md), Theorem 2. Both extended lower and upper limits. [recovery](../Statement/GapRecovery.lean), [W3](manuscripts/mixture-gap.md), Theorems 1–3. | The scalar alone can lose half of the exponential success exponent. The joint transform recovers it. Linear success exponents are zero. | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Test 4, every rate on both grids | [Regions](../Statement/Classification.lean), [intervals](../Statement/RateIntervals.lean), [simultaneous inverse](../Statement/GridInverse.lean) and [W7](manuscripts/boundaries.md). One fixed array, two sets for the endpoints, all intermediate limits and nonconvergence. | A single transition need not exist. No topological simplification required. | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Finite sample sets | [W4](manuscripts/fourier.md), Theorem 4 and [OrderClaims](../Statement/Execution.lean). Fixed label count, both substitutions, first and permanent indices, explicit gaps and exact inequalities. | Equality can require all orders. No finite termination at equality asserted. | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Analytical size and precision | [W4](manuscripts/fourier.md), Theorems 1 and 5, [W5](manuscripts/precision.md), [W6](manuscripts/certificates.md), [W8](manuscripts/exact-queries.md) and [W10](manuscripts/query-cost.md). | Parameterized law integrals differ from scalar replies. Deterministic obstructions are access and accuracy specific. | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Numerical work and space at stated precision | [Streaming](../Statement/Streaming.lean), [Computation](../Statement/Computation.lean), [PathClaims](../Statement/Resolution.lean), [schedule](../Statement/ResourceSchedule.lean), [polynomial budgets](../Statement/ResourceBounds.lean). | Indexed arithmetic and shared arrays. Charge the external integrations separately. See [A27](attempts/A27_coverage_01.md). | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Arbitrary laws and the scale of a finite numerical certificate | [DecisionClaims](../Statement/Resolution.lean), [joint grid](../Statement/JointGrid.lean) and [pilot](../Statement/PilotScreen.lean). Completion on the simultaneous event. | A known zero-or-positive floor retains the finite lower comparison. Without it, quiet cells retain the explicit tolerance test and all asymptotic tests. W4 remains unconditional. | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
+| Audit, verification, write-up and validation | [Index](VERIFICATION.md), [review register](#manuscripts-and-final-review) and [route decisions](#decisions-on-partial-and-superseded-routes). | All clean repeats and fresh manuscript reviews passed | [A28 accepted](attempts/A28_finalscope_01.md#final-scope-verdict) |
 
 ## Comparing results
 
@@ -371,7 +371,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | R3–4 | proved in joint scope | [A25](attempts/A25_gridcheck_01.md) | Full joint interval classification | Exact rational checks | [Both kernels](logs/classification-c81c698.log) | No independent assignment to overlapping intervals |
 | L3 | sketch | [A26](attempts/A26_sourcecheck_01.md) | Bibliography qualified | Exact diagnostics | No proof asserted | Optional alternative transforms |
 | Access and implementation | sketch | [A27](attempts/A27_coverage_01.md) | Corrected scaling, explicit assumptions | Integer and rational diagnostics | See individual targets | No bit machine or arbitrary integration bound |
-| Full brief | Provisional assessment | [A28](attempts/A28_finalscope_01.md) | No uncovered mathematical requirement identified | Independent checks in review | Repeat passed | Confirm the completed archive and register |
+| Full brief | Proved within the mapped scopes | [A28](attempts/A28_finalscope_01.md#final-scope-verdict) | All requirements covered | Independent checks in review | Repeat passed | Archive and 16 accepted manuscripts checked |
 
 ## Handover
 
@@ -395,7 +395,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T27 | [Score of the given experiment](attempts/T27_coord_17.md) | Compiled at `da0f660`. Direct tunable error | A18 accepted, included in Classification. |
 | T30 | [Order tests](attempts/T30_coord_18.md) | Compiled at `b81fd23`. Exact sample membership | A18 accepted, included in Classification. |
 | T31 | [Pilot](attempts/T31_coord_19.md) at `abf7ed4` | Deliberately loses finite accuracy on quiet cells | A18 accepted the scope after clarifying label growth. Exported in the joint target. See T38 for the confidence transfer. |
-| A17 | [Interim review](attempts/A17_scope_01.md) | See T27–40 and A27 for the computational account | T30 addresses equality. T31 addresses unbounded overlap scales for asymptotics. A fresh scope review remains necessary at the end. |
+| A17 | [Interim review](attempts/A17_scope_01.md) | See T27–40 and A27 for the computational account | T30 addresses equality. T31 addresses unbounded overlap scales for asymptotics. A28 completed the final scope review. |
 | T28, T29, T32 | [Interval](attempts/T28_interval_01.md), [forward](attempts/T29_table_01.md) and [assembly](attempts/T32_table_02.md) at `dd40e7f` | A19 accepted | All included in Execution. |
 | T33–34 | [Loop](attempts/T33_coord_20.md), [state](attempts/T34_register_01.md) | A19 and A20 accepted after sharing the observed draws | Recompiled through WorkDeliver and Registers. Covered by Classification. |
 | T35–37 | [Decoder](attempts/T35_radix_01.md), [counters](attempts/T36_coord_21.md), [scans](attempts/T37_scans_01.md) | A21 accepted the schedule model | Separate external costs and implementation estimates from the checked counters. |
@@ -410,7 +410,13 @@ The [verification index](VERIFICATION.md) records the commands, pinned versions,
 
 For an independent reproduction, use a clean detached checkout at the indicated revision, the [pinned environment](ENVIRONMENT.md) and the exact commands in the log headers. Serialize large exports on the Pi. Run `python3 research/check-evidence.py` on the research branch with history present to check the archived evidence. Verification counts concern only the exported declarations and dependencies. Archived diagnostic programs, exploratory sketches and earlier estimates do not acquire proof status.
 
-The final independent review is [A28](attempts/A28_finalscope_01.md). Check its verdict and the requirement table above before treating the investigation as complete.
+### Coordinator decision on 2026-12-21
+
+I accept the constructive resolution under the [completion conditions](BRIEF.md#conditions-for-a-final-result). The [independent reviewer](attempts/A28_finalscope_01.md#final-scope-verdict) checked the complete archive at `01e7a78`. I checked all nine rows of the requirement table, the decisions on superseded approaches, the 16 accepted manuscript revisions and the [25 successful outputs](VERIFICATION.md). There are no unresolved objections to the stated results. This decision supersedes provisional statuses in historical records.
+
+The unconditional comparison is the [analytical theorem](manuscripts/fourier.md). The [rate classification](manuscripts/rate-sets.md) includes both grids with no threshold assumption. The exact closed sample tests can use infinitely many orders. The [execution theorem](manuscripts/execution.md) concerns a specified arithmetic and oracle model. The [screening theorem](manuscripts/screening.md) retains the finite comparison on the simultaneous good event with a supplied scale. Without a scale the quiet branch keeps a tolerance certificate and the asymptotic guarantees. Evaluation of arbitrary integrals is external. The optional coarse deterministic question remains outside this resolution.
+
+No further research task is pending under the original brief. The branch is available for review in [draft PR 1](https://github.com/esig626/TEST_1/pull/1). No changes to the default branch or merge were made.
 
 ## Manuscripts and final review
 
