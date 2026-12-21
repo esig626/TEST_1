@@ -32,6 +32,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A4 | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. | Active | fourier | [A4_fourier_01](attempts/A4_fourier_01.md) |
 | I4 | Finite-query obstruction and recovery with joint normalized likelihood access. | Active | precision | [I4_precision_01](attempts/I4_precision_01.md) |
 | W2 | Write and independently validate the verified moment and simultaneous grid results only. | Active | coord | [W2_coord_02](attempts/W2_coord_02.md) |
+| P1 | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. | Active | coord | [P1_coord_01](attempts/P1_coord_01.md) |
 
 ## Research avenues
 
@@ -64,6 +65,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent Fourier proof and cost audit | A4 | [A4_fourier_01](attempts/A4_fourier_01.md) | Pending | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. |
 | Absolute precision lower bound | I4 | [I4_precision_01](attempts/I4_precision_01.md) | Pending | Finite-query obstruction and recovery with joint normalized likelihood access. |
 | Single-observation moment manuscript | W2 | [W2_coord_02](attempts/W2_coord_02.md) | Pending | Write and independently validate the verified moment and simultaneous grid results only. |
+| Accuracy for approximate scores | P1 | [P1_coord_01](attempts/P1_coord_01.md) | Pending | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
