@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,42 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Give polynomial integer choices of the grid, prefix precision, rational gain resolution and optimizer horizon for a stated positive scale. Combine T13–17 and one-letter overlap. |
 | Dependencies and their verification status | T12 grid budget, T13–16 sampler and T17 GainRound at 4c73fef. C1 certified bounds. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+All new claims are **sketch** pending the joint replays. The following budgets apply to every frozen cell with arbitrary sampling laws and fixed deterministic cumulative replies independent of the draws. Set $\ell(v)=1+\lfloor\log_2 v\rfloor$ on positive integers, $\ell(0)=1$. Fix a positive integer K. In the zero case test all the one-letter overlaps as in [C1](C1_cert_01.md) and return zero. Otherwise let some off-diagonal overlap be at least $2^{-b}$.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T19-P.** Take
+$$Q=440M^3,\quad\eta=1/Q,\qquad J=nQ,\qquad\beta=J/(J+1),$$
+$$u=\ell(Q)+(n+2)\ell(M)+bn,\qquad d=Ju,\qquad
+s=\ell(6n)+M\ell(d+2)+u.$$
+Use all grid codes up through index d plus the discard code. Use the absolute tolerance $2^{-s}$ for the one-observation prefix probabilities and exact endpoints. Then $M^{n+2}\beta^d$ and $6n(d+2)^M M^{n+2}2^{-s}$ are both at most $\eta A$, and $1-\eta\le\beta^n$. Indeed, $v\le2^{\ell(v)}$ and $\beta^J\le1/2$. Also $2^{-bn}\le A$ by counting both orientations of the witnessing pair and integrating the product of minima. No product query is used for these choices.
 
-## Attempt history
+**T19-N.** Use the rounded gains of [T17](T17_gain_01.md). For $N=M^2Q^3+2KQ^2$, $N\eta^3/M\ge\log M$ and $2/(N\eta^2)\le1/K$. [T16](T16_coord_11.md) gives failure probability at most $1/K$ under ideal independent draws. The theorem applies to arbitrary encodings and replies satisfying the mathematical assumptions. Efficient access in the algorithm uses the pair-first encoding of [T14](T14_convolution_01.md) and fixed dyadic replies. [T21](T21_coord_14.md) accounts for capped random draws. A predetermined stopping point avoids pretending that the unknown optimizing score can be checked during the algorithm.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+## Tightness, access and cost
 
-## Tightness and cost
+Each successful outcome passes the finite comparison and the success-factor bound. A cellwise probability cannot be substituted for a universal quantifier over rates. [T22](T22_allcells_01.md) addresses joint confidence, both lower and upper error and success exponents, both sets of rates, their boundaries and sample sets. The exact comparison and the separate gap for the full scalar mixture remain those of [W4](W4_coord_04.md) and [W3](W3_coord_03.md).
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+For the stated oracle one may ask for error $2^{-s-1}$, round to the nearest multiple of $2^{-s}$, clip to $[0,1]$ and fix both endpoints. The oracle integrates predicates computed from the joint density vector on one observation. If the nonzero scale is unknown, one may use a separate exact zero flag, then refine certified overlap enclosures to obtain a positive lower endpoint. The scale b can be arbitrarily large, even within a single cell. Without that flag or an equivalent promise one cannot in general do this by finite positive-precision queries alone. See [I4](I4_precision_01.md).
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+The following operation estimates are sketches outside the arithmetic conjunction. Put $I=1+M\ell(d+2)$ and $S=1+nd$. The number of scalar prefix calls is at most $2M(M-1)(d+1)^2+NnI$ using cached block endpoints. The tables store $O(M^2(n+1)S^2)$ numbers and require $O(M^2(n+1)S^2(d+1)^2)$ arithmetic steps. There are M simplex weights, M nonnegativity constraints and one normalization. Charge gain and integer arithmetic separately as in [A13-C](A13_arithmetic_01.md#a13-c-cost-scope-and-recovery), which gives the full work and memory bounds, and [T17](T17_gain_01.md) for the integer formulas. These tables grow with n. The analytically bounded formula is the Fourier transform in W4. Its continuous law-dependent input can require infinitely many scalar values. No cost has been hidden in an assumption that arbitrary one-observation integrals are computable.
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+| Budget | Fixed $\gamma>0$, exponential grid | Fixed $\gamma>0$, linear grid |
+| --- | --- | --- |
+| d | $O(n^2 e^{3n\gamma}(b+n))$ | $O(n^5(b+\log n))$ |
+| s | $O(n(b+n)+e^{n\gamma}\ell(d+2))$ | $O(n(b+\log n+\ell(d+2)))$ |
+| N | $O(e^{11n\gamma}+K e^{6n\gamma})$ | $O(n^{11}+Kn^6)$ |
+| Prefix calls | $O(e^{2n\gamma}(d+1)^2+NnI)$ | $O(n^2(d+1)^2+NnI)$ |
+| Outside-oracle work and memory | Polynomial in $e^{n\gamma},n,b,K$ | Polynomial in $n,b,K$ |
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+## Verification and audit
 
-## Impossibility and recovery
+Local compilation succeeded on the [pinned setup](../ENVIRONMENT.md). The initial rewrite of the denominator powers expanded the wrong factor. Explicit bases and casting lemmas fixed elaboration. [A13](A13_arithmetic_01.md) independently reconstructed T19 and checked examples. The exact target is [MinimaxTesting.arithmetic](../../Statement/Arithmetic.lean) at `19a2407`, reproducible via `bash scripts/verify.sh theorem Statement.Arithmetic MinimaxTesting.arithmetic`. Also eligible for a larger joint replay preserving that type. Axiom check and both replays pending.
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
+| Claim | Exact declarations in MinimaxTesting.Prefix | Revision |
+| --- | --- | --- |
+| P | [width_bounds, level_bits, answer_bits, grid_bits](../../Statement/SamplingBits.lean) | `dfcd81b` |
+| P,N | [scale_lower, no_pair, steps_bound](../../Statement/SamplingScale.lean) | `bcc3188` |
+| N | [budget](../../Statement/SamplingBudget.lean) | `bcc3188` |
 
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Local arithmetic identities apply to real-valued vectors or integer encodings as specified by each conjunct. No claim of unconditional deterministic polynomial evaluation or general impossibility.
