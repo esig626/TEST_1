@@ -1,6 +1,6 @@
 # Shared research board
 
-[Research brief](BRIEF.md) · [Verification index](VERIFICATION.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
+[Research brief](BRIEF.md) · [Verification index](VERIFICATION.md) · [Primary references](LITERATURE.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
 **Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction, the mixed-moment comparisons and the Fourier theorem passed both kernels. The Fourier theorem covers all four mathematical tests, both grids and the sample sets. W1–8 validated. W9–12 passed fresh review, independent repeats pending. The normalized objective, online optimizer and common density grid also passed both kernels. The [probability theorem](logs/computation-4639118.log) passed both kernels. [Classification](../Statement/Classification.lean) covers R3–4 and T27–40, with verification and validation pending.
 
@@ -129,7 +129,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V11 | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. | Accepted | samplecheck | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) |
 | V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | Accepted | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
 | H2 | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. | Active | coord | [H2_coord_25](attempts/H2_coord_25.md) |
-| L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Active | sources | [L3_sources_01](attempts/L3_sources_01.md) |
+| L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Reference guide, sketches only | sources | [L3_sources_01](attempts/L3_sources_01.md) |
 | R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Compiled, pending replay | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
 | R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Compiled, pending replay | coord | [R4_coord_26](attempts/R4_coord_26.md) |
 | A25 | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. | Active | gridcheck | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) |
@@ -262,14 +262,14 @@ During research, add each distinct approach as it is identified, including those
 | Fresh sampling referee | V11 | [V11_samplecheck_01](attempts/V11_samplecheck_01.md) | Accepted | Referee sampling.md at 8e3fccd against the frozen problem, Computation source, prior results and primary literature. |
 | Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | Accepted | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
 | Navigation and reproducibility | H2 | [H2_coord_25](attempts/H2_coord_25.md) | Active | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
-| Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Active | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
+| Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Reference guide, sketches only | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
 | Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Compiled, pending replay | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
 | Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Compiled, pending replay | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
 | Independent rate classification review | A25 | [A25_gridcheck_01](attempts/A25_gridcheck_01.md) | Pending | Reconstruct and challenge the arbitrary simultaneous array construction, interval countable conditions and all endpoint conventions. |
 
 ### Decisions on partial and superseded routes
 
-This register records the coordinator's decisions after [A22](attempts/A22_avenues_01.md). Earlier sketches, including stronger versions with similar notation, keep their original status. Ordered assertions and quantitative costs in the [last joint export](../Statement/Resolution.lean) await verification. The audit table below preserves the revision reviewed for each group.
+This register records the coordinator's decisions after [A22](attempts/A22_avenues_01.md). Earlier sketches, including stronger versions with similar notation, keep their original status. Ordered assertions and quantitative costs in the [last joint export](../Statement/Classification.lean) await verification. The audit table below preserves the revision reviewed for each group.
 
 | Question and earlier route | Decision and surviving evidence |
 | --- | --- |
