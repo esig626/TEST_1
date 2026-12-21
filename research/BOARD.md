@@ -55,6 +55,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I8 | On finite alphabets obtain a TV-controlled positive probability matching every test in a finite-dimensional space from truncated discrepancy bounds. Extend to second moments if possible. | Active | correct | [I8_correct_01](attempts/I8_correct_01.md) |
 | I9 | Formalize agreement count separation in L2-C using binomial moments, alternating sums and an explicit finite gap bound. | Active | agree | [I9_agree_01](attempts/I9_agree_01.md) |
 | W5 | Write and validate a manuscript on finite additive precision, exact boundary decisions and family-specific recovery. | Active | coord | [W5_coord_05](attempts/W5_coord_05.md) |
+| T10 | Prove a finite regret inequality and an explicit optimization guarantee for normalized scores with nonnegative supporting vectors. Track gradient precision and work. | Active | coord | [T10_coord_06](attempts/T10_coord_06.md) |
 
 ## Research avenues
 
@@ -110,6 +111,7 @@ During research, add each distinct approach as it is identified, including those
 | Correction preserving exact query replies | I8 | [I8_correct_01](attempts/I8_correct_01.md) | Pending | On finite alphabets obtain a TV-controlled positive probability matching every test in a finite-dimensional space from truncated discrepancy bounds. Extend to second moments if possible. |
 | Separation from agreement counts | I9 | [I9_agree_01](attempts/I9_agree_01.md) | Pending | Formalize agreement count separation in L2-C using binomial moments, alternating sums and an explicit finite gap bound. |
 | Scope of finite precision | W5 | [W5_coord_05](attempts/W5_coord_05.md) | Pending | Write and validate a manuscript on finite additive precision, exact boundary decisions and family-specific recovery. |
+| Simplex optimization by multiplicative weights | T10 | [T10_coord_06](attempts/T10_coord_06.md) | Pending | Prove a finite regret inequality and an explicit optimization guarantee for normalized scores with nonnegative supporting vectors. Track gradient precision and work. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
