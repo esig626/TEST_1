@@ -14,16 +14,16 @@
 
 ## Claims
 
-All statements fix arbitrary integers $n\ge1$ and $M\ge2$. The observation space is the discrete naturals. Let $E_t$ give label $i$ the single-observation law $t\delta_0+(1-t)\delta_{i+1}$, for every $0\le t\le1$. The original minimax risk is $r(t)=(1-1/M)t^n$ by [reveal_risk](../../Statement/Realization.lean). Every claim below remains a sketch pending independent audit and replay.
+All statements fix arbitrary integers $n\ge1$ and $M\ge2$. The observation space is the discrete naturals. Let $E_t$ give label $i$ the single-observation law $t\delta_0+(1-t)\delta_{i+1}$, for every $0\le t\le1$. The original minimax risk is $r(t)=(1-1/M)t^n$ by [reveal_risk](../../Statement/Realization.lean). The six finite claims passed independent audit and replay. Their stated access restrictions are essential.
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| I4.1 | For every real scalar query defined below the exact value on $E_t$ is affine in $t$. There are no regularity or boundedness assumptions on the integrand. | sketch | [reveal_eval](../../Statement/Precision.lean#L110) | Radon–Nikodym integral over each singleton of positive mass |
-| I4.2 | Every deterministic procedure with finite dependence at the exact $E_0$ oracle fails test 1 on some $E_t$ and admissible real oracle. With any answer alphabet admitting strictly interior replies, finite dependence at one such $E_0$ oracle precludes even deciding positivity of risk for every $t$ and every admissible oracle. | sketch | [no_separation and obstruction](../../Statement/Precision.lean#L231) | I4.1, frozen risk |
-| I4.3 | Fix any probability space of seeds, drawn independently of the input and reply table. Suppose finite dependence holds almost surely at one strictly interior $E_0$ oracle and the positive-output event is measurable for every admissible oracle. For every fixed $p>1/2$ the chance of correct positivity classification cannot be at least $p$ on all $E_t$ and admissible oracles. | sketch | [randomized](../../Statement/Precision.lean#L442) | I4.1, dominated convergence |
-| I4.4 | Fix $t>0$ in the family. A finite determining set at the exact zero oracle of any procedure that separates risk positivity there and on every admissible real oracle at $t$ contains a query with tolerance smaller than its displacement. For probes bounded by one the displacement is at most $2t$, attained by a sign query. | sketch | [needed and maximal](../../Statement/Precision.lean#L295) | I4.1, frozen risk |
-| I4.5 | On this family, with an exact flag for $t=0$, a bounded scalar query at successively halved tolerances gives a terminating rule for every real admissible oracle. It meets test 1 and $1-z\le2(1-r(t))$. | sketch | [recovery](../../Statement/Precision.lean#L407) | Frozen risk, Bernoulli inequality |
-| I4.6 | At any $0<t<1$, even restricting all inputs to $0<u<1$, no deterministic predicate with finite dependence at the exact oracle at $t$ decides $r(u)\le r(t)$ on every real admissible oracle. The same holds for $r(t)\le r(u)$. | sketch | [boundary](../../Statement/Precision.lean#L498) | I4.1 and strict increase of frozen risk |
+| I4.1 | For every real scalar query defined below the exact value on $E_t$ is affine in $t$. There are no regularity or boundedness assumptions on the integrand. | proved | [reveal_eval](../../Statement/Precision.lean#L110) | Radon–Nikodym integral over each singleton of positive mass |
+| I4.2 | Every deterministic procedure with finite dependence at the exact $E_0$ oracle fails test 1 on some $E_t$ and admissible real oracle. With any answer alphabet admitting strictly interior replies, finite dependence at one such $E_0$ oracle precludes even deciding positivity of risk for every $t$ and every admissible oracle. | proved | [no_separation and obstruction](../../Statement/Precision.lean#L231) | I4.1, frozen risk |
+| I4.3 | Fix any probability space of seeds, drawn independently of the input and reply table. Suppose finite dependence holds almost surely at one strictly interior $E_0$ oracle and the positive-output event is measurable for every admissible oracle. For every fixed $p>1/2$ the chance of correct positivity classification cannot be at least $p$ on all $E_t$ and admissible oracles. | proved | [randomized](../../Statement/Precision.lean#L442) | I4.1, dominated convergence |
+| I4.4 | Fix $t>0$ in the family. A finite determining set at the exact zero oracle of any procedure that separates risk positivity there and on every admissible real oracle at $t$ contains a query with tolerance smaller than its displacement. For probes bounded by one the displacement is at most $2t$, attained by a sign query. | proved | [needed and maximal](../../Statement/Precision.lean#L295) | I4.1, frozen risk |
+| I4.5 | On this family, with an exact flag for $t=0$, a bounded scalar query at successively halved tolerances gives a terminating rule for every real admissible oracle. It meets test 1 and $1-z\le2(1-r(t))$. | proved | [recovery](../../Statement/Precision.lean#L407) | Frozen risk, Bernoulli inequality |
+| I4.6 | At any $0<t<1$, even restricting all inputs to $0<u<1$, no deterministic predicate with finite dependence at the exact oracle at $t$ decides $r(u)\le r(t)$ on every real admissible oracle. The same holds for $r(t)\le r(u)$. | proved | [boundary](../../Statement/Precision.lean#L498) | I4.1 and strict increase of frozen risk |
 
 ## Attempt history
 
@@ -76,7 +76,7 @@ The endpoint requires subtraction and comparison at each step. The dyadic power 
 
 ## Independent audit
 
-Requested through the coordinator. Independent derivation, comparison with primary literature, adversarial checks and review of the precise Lean type remain pending. No novelty claim.
+[A5](A5_oracle_01.md) accepted the stated claims. The Enough hypothesis requires interior answers for every real target. It allows unbounded integer parts. It excludes a fixed finite reply alphabet. The displacement 2t is relative to the exact zero transcript. No novelty claim.
 
 ## Formal verification
 
@@ -84,7 +84,7 @@ All claims are bundled in the conjunction [results](../../Statement/Precision.le
 
 | Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
 | --- | --- | --- | --- | --- | --- |
-| I4.1–6 | [Full conjunction](../../Statement/Precision.lean#L544) for each $n,M$ with proofs of $0<n$ and $2\le M$ | `f9dc391`, `Statement.Precision`, `MinimaxTesting.Precision.results` | `bash scripts/verify.sh theorem Statement.Precision MinimaxTesting.Precision.results`, Lean 4.37.0-rc1 | Local elaboration exit 0 without diagnostics. Official axiom audit and both replays pending. | Pending |
+| I4.1–6 | [Full conjunction](../../Statement/Precision.lean#L544) for each $n,M$ with proofs of $0<n$ and $2\le M$ | `f9dc391`, `Statement.Precision`, `MinimaxTesting.Precision.results` | `bash scripts/verify.sh theorem Statement.Precision MinimaxTesting.Precision.results`, Lean 4.37.0-rc1 | [Exit 0 at `2c59026`](../logs/precision-2c59026.log), permitted axioms only, Lean and Lean4Lean accepted 28,011 declarations. | A5 |
 
 Development check on the source committed as `f9dc391`, using the pinned local dependency path, returned exit 0 and no output.
 
@@ -96,4 +96,4 @@ flock .lake/lean.lock lean Statement/Precision.lean
 
 ## Outcome
 
-The finite obstruction is specific to the stated additive oracle. The stronger resource models and independent asymptotic problems remain open. Next steps are independent audit and replay at `f9dc391`. Continue the [research avenues](../BOARD.md#research-avenues) on certified evaluation with separately supplied scale information and alternative access models.
+The finite obstruction is specific to the stated additive oracle. The stronger resource models and independent asymptotic problems remain open. The [replay](../logs/precision-2c59026.log) includes the original source at `f9dc391`. A6 reviews exact scalar queries separately. Continue the [research avenues](../BOARD.md#research-avenues) on certified evaluation with separately supplied scale information and alternative access models.
