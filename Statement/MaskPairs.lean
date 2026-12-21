@@ -1,7 +1,7 @@
 import Statement
 import Statement.MaskSeries
 import Statement.AgreementMask
-import Mathlib.Data.Nat.Choose.Cast
+import Statement.Imports.ChooseCast
 
 /-! Two-position marginals control intersections of arbitrarily many words. -/
 

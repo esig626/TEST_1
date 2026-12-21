@@ -1,7 +1,5 @@
 import Statement
-import Mathlib.Analysis.Convex.Cone.Extension
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+import Statement.Imports.ConeExtension
 
 /-! Positive correction for a finite collection of exact linear observations. -/
 

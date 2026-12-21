@@ -1,6 +1,6 @@
 import Statement
 import Statement.MaskExpansion
-import Mathlib.Tactic.Abel
+import Statement.Imports.Abel
 
 /-! Word masks with distinct ordered nonzero differences. -/
 

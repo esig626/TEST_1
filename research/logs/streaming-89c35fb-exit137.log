@@ -1,0 +1,14 @@
+$ bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+89c35fbf636a0e24919b2eccf946d805e7976c8cb575b126df3573d2518e7f99
+?? Statement/AgreementCoarse.lean
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+[Excerpt. Repeated module-system warnings omitted.]
+warning: Statement/Multiplicative.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Multiplicative.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+scripts/verify.sh: line 50: 1552359 Killed                     lake build "+$module"
+exit=137

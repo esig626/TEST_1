@@ -1,7 +1,6 @@
 import Statement
 import Statement.Agreement
-import Mathlib.Algebra.Polynomial.Roots
-import Mathlib.RingTheory.Polynomial.Basic
+import Statement.Imports.PolynomialRoots
 
 /-! Uniform subsets of positions, binomial moments and polynomial words. -/
 

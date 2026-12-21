@@ -1,6 +1,6 @@
 import Statement
 import Statement.MaskExpansion
-import Mathlib.Data.Nat.Choose.Cast
+import Statement.Imports.ChooseCast
 
 /-! Binomial weights for the word mask construction at arbitrary sample sizes. -/
 

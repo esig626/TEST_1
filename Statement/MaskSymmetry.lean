@@ -1,8 +1,7 @@
 import Statement
 import Statement.PowerFinite
 import Statement.CertificateMean
-import Mathlib.Algebra.Group.Fin.Basic
-import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
+import Statement.Imports.CyclicMeasures
 
 /-! Uniform optimality for finite experiments admitting every cyclic shift of the labels. -/
 

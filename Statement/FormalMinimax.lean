@@ -1,5 +1,5 @@
 import Statement.FormalRules
-import Mathlib.Analysis.LocallyConvex.Separation
+import Statement.Imports.Separation
 
 /-!
 Separate the attainable error vectors from the open lower orthant. This directly

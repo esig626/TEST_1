@@ -1,8 +1,7 @@
 import Statement
 import Statement.ReliabilityCost
 import Statement.ReliabilitySparse
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
+import Statement.Imports.FieldArithmetic
 
 /-! Linear observations of an unknown mixing distribution need not control
 the expected minimum of two independent draws from the reliability levels. -/

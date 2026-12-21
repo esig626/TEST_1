@@ -1,7 +1,6 @@
 import Statement
 import Statement.AgreementBudget
-import Mathlib.Algebra.Field.ZMod
-import Mathlib.Data.Nat.Prime.Infinite
+import Statement.Imports.PrimeFields
 
 /-! Unbounded label sizes and arbitrary polynomial depth for exact deterministic
 probes at two observations. -/

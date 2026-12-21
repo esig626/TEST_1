@@ -1,7 +1,7 @@
 import Statement
 import Statement.MaskRelative
 import Statement.AgreementScale
-import Mathlib.Algebra.Field.ZMod
+import Statement.Imports.Residues
 
 /-! Relative precision obstruction in all sufficiently large cells of either grid. -/
 

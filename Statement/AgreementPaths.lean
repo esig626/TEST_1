@@ -1,7 +1,7 @@
 import Statement
 import Statement.AgreementScale
 import Statement.AgreementTail
-import Mathlib.Algebra.Field.ZMod
+import Statement.Imports.Residues
 
 /-! Adaptive precision obstruction in every sufficiently large cell and along
 both the exponential and linear ceiling paths. -/

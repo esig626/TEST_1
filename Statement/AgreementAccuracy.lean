@@ -1,7 +1,7 @@
 import Statement
 import Statement.CertificateMean
 import Statement.PowerFinite
-import Mathlib.Analysis.MeanInequalities
+import Statement.Imports.MeanInequalities
 
 /-! Transferring a numerical separation of risks to the power score. -/
 

@@ -1,6 +1,5 @@
 import Statement
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
+import Statement.Imports.Arithmetic
 
 /-! Consistent nonnegative bin probabilities without a traversal of the alphabet. -/
 set_option autoImplicit false

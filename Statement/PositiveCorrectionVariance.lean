@@ -1,9 +1,7 @@
 import Statement
 import Statement.PositiveCorrection
 import Statement.PositiveCorrectionBasis
-import Mathlib.Analysis.InnerProductSpace.PiL2
-import Mathlib.Tactic.FieldSimp
-import Mathlib.Tactic.Linarith
+import Statement.Imports.InnerProducts
 
 /-! Convert a pointwise variance inequality to a simultaneous discrepancy bound
 on one finite-dimensional space of tests. -/

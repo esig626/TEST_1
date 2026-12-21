@@ -1,6 +1,6 @@
 import Statement
 import Statement.AgreementProjection
-import Mathlib.Data.Fintype.Perm
+import Statement.Imports.Permutations
 
 /-! Permuting the alphabet independently at each word position. -/
 

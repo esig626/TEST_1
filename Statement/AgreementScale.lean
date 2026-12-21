@@ -1,7 +1,7 @@
 import Statement
 import Statement.AgreementBudget
 import Statement.RatePaths
-import Mathlib.NumberTheory.Bertrand
+import Statement.Imports.Bertrand
 
 /-! Integer parameter choices for every sufficiently large label count. -/
 

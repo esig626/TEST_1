@@ -1,6 +1,6 @@
 import Statement
 import Statement.Realization
-import Mathlib.MeasureTheory.Integral.DominatedConvergence
+import Statement.Imports.DominatedConvergence
 
 /-!
 # Additive precision and finite termination

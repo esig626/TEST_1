@@ -1,6 +1,5 @@
 import Statement
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.FieldSimp
+import Statement.Imports.Arithmetic
 
 /-! Finite horizon regret with arbitrary deterministic answer-dependent gains. -/
 set_option autoImplicit false

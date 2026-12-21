@@ -1,5 +1,5 @@
 import Statement.FormalMinimax
-import Mathlib.MeasureTheory.Integral.Pi
+import Statement.Imports.ProductIntegrals
 
 /-! The frozen product density and the attained dual formula. -/
 

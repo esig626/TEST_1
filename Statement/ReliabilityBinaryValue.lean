@@ -1,9 +1,6 @@
 import Statement
 import Statement.ReliabilityCost
-import Mathlib.MeasureTheory.Integral.Bochner.SumMeasure
-import Mathlib.Tactic.FinCases
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+import Statement.Imports.BinaryMeasures
 
 /-! A finite binary experiment with observed reliability level and hidden mixing weights.
 The reference law is the equal mixture of the two one-observation laws. -/

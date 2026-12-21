@@ -1,6 +1,5 @@
 import Statement
-import Mathlib.LinearAlgebra.Dimension.Constructions
-import Mathlib.LinearAlgebra.Dimension.Finite
+import Statement.Imports.Dimension
 
 /-! Finite support reduction for linear observations of an unknown probability. -/
 

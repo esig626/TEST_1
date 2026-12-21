@@ -1,6 +1,5 @@
 import Statement.FormalRules
-import Mathlib.MeasureTheory.Integral.MeanInequalities
-import Mathlib.Tactic.FieldSimp
+import Statement.Imports.IntegralInequalities
 
 /-!
 The binary Rényi inequalities use extended nonnegative arithmetic throughout.

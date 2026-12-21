@@ -1,6 +1,5 @@
 import Statement
-import Mathlib.Analysis.MeanInequalities
-import Mathlib.Tactic.Linarith
+import Statement.Imports.PowerInequalities
 
 /-!
 Pointwise power norm inequalities for T1. The vector can have zero entries.

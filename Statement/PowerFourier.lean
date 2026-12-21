@@ -1,9 +1,6 @@
 import Statement
 import Statement.PowerScalar
-import Mathlib.MeasureTheory.Integral.Pi
-import Mathlib.Analysis.Distribution.SchwartzSpace.Fourier
-import Mathlib.Analysis.Calculus.BumpFunction.InnerProduct
-import Mathlib.Analysis.SpecialFunctions.Pow.Deriv
+import Statement.Imports.Fourier
 
 /-! Fourier inversion for expectations of a compactly supported power score. -/
 

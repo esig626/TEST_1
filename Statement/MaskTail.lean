@@ -1,6 +1,6 @@
 import Statement
 import Statement.MaskExpansion
-import Mathlib.Data.Nat.Choose.Cast
+import Statement.Imports.ChooseCast
 
 /-! Finite binomial tail bounds normalized by the coefficient of the two-word event. -/
 

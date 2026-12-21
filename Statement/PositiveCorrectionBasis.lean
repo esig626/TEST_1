@@ -1,7 +1,5 @@
 import Statement
-import Mathlib.Analysis.Normed.Module.FiniteDimension
-import Mathlib.LinearAlgebra.Determinant
-import Mathlib.Tactic.Linarith
+import Statement.Imports.Determinants
 
 /-! Auerbach's determinant argument and truncation for weighted absolute moments. -/
 

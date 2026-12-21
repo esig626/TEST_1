@@ -1,7 +1,7 @@
 import Statement
 import Statement.PowerRoot
 import Statement.PowerScalar
-import Mathlib.MeasureTheory.Integral.Pi
+import Statement.Imports.ProductIntegrals
 
 /-! Mixed moments of a bounded vector from individual observations. -/
 

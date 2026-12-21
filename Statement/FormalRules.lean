@@ -1,5 +1,5 @@
 import Statement
-import Mathlib.Tactic.Linarith
+import Statement.Imports.LinearArithmetic
 
 /-! Basic properties of the frozen rules, risks and mixtures. -/
 

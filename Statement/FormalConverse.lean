@@ -1,5 +1,5 @@
 import Statement.FormalHolder
-import Mathlib.Data.EReal.BigOperators
+import Statement.Imports.ExtendedRealSums
 
 /-! The full order- and direction-optimized converse with a common mixture. -/
 

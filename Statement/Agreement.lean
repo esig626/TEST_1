@@ -1,8 +1,5 @@
 import Statement
-import Mathlib.Data.Nat.Choose.Sum
-import Mathlib.Tactic.LinearCombination
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+import Statement.Imports.Choose
 
 /-! Finite agreement counts with prescribed binomial moments. -/
 

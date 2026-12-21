@@ -1,5 +1,5 @@
 import Statement
-import Mathlib.Tactic.Linarith
+import Statement.Imports.LinearArithmetic
 
 /-!
 Transfer of the finite accuracy guarantee. These are implications about two real

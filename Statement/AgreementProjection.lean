@@ -1,6 +1,6 @@
 import Statement
 import Statement.AgreementWords
-import Mathlib.Algebra.Order.BigOperators.Expect
+import Statement.Imports.Expectations
 
 /-! Products of centered equality kernels on uniform words. -/
 

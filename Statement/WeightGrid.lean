@@ -1,6 +1,6 @@
 import Statement
 import Statement.PowerTransform
-import Mathlib.Algebra.Order.Floor.Semiring
+import Statement.Imports.Floors
 
 /-!
 A finite grid for the power score. Its construction normalizes nonnegative

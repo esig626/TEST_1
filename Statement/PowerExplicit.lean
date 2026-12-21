@@ -1,6 +1,6 @@
 import Statement
 import Statement.PowerFourierTransform
-import Mathlib.Analysis.SpecialFunctions.SmoothTransition
+import Statement.Imports.SmoothTransition
 
 /-!
 The Fourier expression with a specified elementary cutoff.

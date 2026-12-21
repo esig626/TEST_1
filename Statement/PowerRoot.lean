@@ -1,6 +1,5 @@
 import Statement
-import Mathlib.Algebra.Polynomial.Eval.Degree
-import Mathlib.Tactic.Linarith
+import Statement.Imports.Degrees
 
 /-! Increasing polynomial approximations to the nonnegative real pth root on the unit interval. -/
 
