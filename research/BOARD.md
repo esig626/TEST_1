@@ -12,7 +12,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | --- | --- | --- | --- | --- |
 | F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Active | formal | [F1_formal_01](attempts/F1_formal_01.md) |
 | T1 | Construct a tensorisation of the full mixture. Apply the [four tests](BRIEF.md#four-tests-of-tightness) and report [analytical size and evaluation cost](BRIEF.md#computational-usefulness) under both growth laws. | Active | construct | [T1_construct_01](attempts/T1_construct_01.md) |
-| I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Unclaimed | | |
+| I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Active | obstruction | [I1_obstruction_01](attempts/I1_obstruction_01.md) |
 | I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Unclaimed | | |
 | E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Unclaimed | | |
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Unclaimed | | |
@@ -26,6 +26,7 @@ During research, add each distinct approach as it is identified, including those
 | --- | --- | --- | --- | --- |
 | Decision rules, minimax, Hölder and order two | F1 | [F1_formal_01](attempts/F1_formal_01.md) | Pending | Prove the full frozen proposition in all universes using rule analysis, finite dimensional minimax, measurable selection, directional Hölder and order two accuracy. |
 | Power means and characteristic functions | T1 | [T1_construct_01](attempts/T1_construct_01.md) | Pending | Assess all tests and costs of single-observation transforms. |
+| Success exponent and oracle obstructions | I1 | [I1_obstruction_01](attempts/I1_obstruction_01.md) | Pending | Challenge all tests under both laws and specify access and recovery. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
