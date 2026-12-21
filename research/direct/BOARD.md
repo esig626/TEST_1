@@ -61,13 +61,13 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | 08a–d sketch | Sparse rank and LP. Full projected rank still open. | pending D3 |
 | [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | 06a–e sketch | Finite-alphabet cost audit. Correct dyadic storage by one bit per factor. | D1-06 audit |
 | [D3-14](attempts/D3-14.md) | D3 | scope | 2026-12-22, 5feb443 | S1–3 P1 A3 sketch | Conditional scope check. New scale computability objection. | D1-07 reply pending |
-| [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | T3 sketch | Typed one-letter analytical expression, locally built. Check primitive charges and replay. | D3-16 |
+| [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | T3 sketch | 8405db5 source. Checking at 4db1424. | D3-16 |
 | [D6-01](attempts/D6-01.md) | D6 | coordinator | 2026-12-22, afdb149 | Pending | Repeat the complete T2 check at 93d07b3 in a fresh detached worktree of this repository. Only use the pinned toolchain and prepared dependencies. | fresh referee pending |
 | [D7-01](attempts/D7-01.md) | D7 | avenues reviewer | 2026-12-22, 2825003 | Pending | Challenge current assumptions and search for untried direct methods in the primary literature. Interim review, no closure verdict. | fresh independent search |
 | [D3-15](attempts/D3-15.md) | D3 | impossibility | 2026-12-22, 37968fc | 08a–d sketch | Bounded projected rank audit. Full rank remains. | D1-08 audit |
-| [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | Pending | Review Plan.analytical, including the cost of all primitive operations and the interpretation of the integration slots. | independent of coordinator |
-| [D2-06](attempts/D2-06.md) | D2 | avenues reviewer | 2026-12-22, e9fb58f | Pending | Test a cubic graph reduction identified in D7-01 on the rational finite subclass. Separate conditional hardness from general impossibility. | pending independent audit |
-| [D1-09](attempts/D1-09.md) | D1 | coordinator | 2026-12-22, 4db1424 | Pending | Replace all two-factor cell traversals by coefficient recovery via integer powering. Account for the D1-07 oracle and all hidden work. | pending D3 |
+| [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | T3 sketch | Checked operator counts, precision and cutoff caveats remain. | D4-05 audit |
+| [D2-06](attempts/D2-06.md) | D2 | avenues reviewer | 2026-12-22, e9fb58f | G1–4 sketch | Cubic graph promise gap. Numerical side conditions and hypotheses under review. | D3-17 |
+| [D1-09](attempts/D1-09.md) | D1 | coordinator | 2026-12-22, 4db1424 | P2 sketch | Coefficient powering and independent A3 check. No finite H bound. | D3-18 |
 | [D6-02](attempts/D6-02.md) | D6 | coordinator | 2026-12-22, fac19f7 | Pending | Repeat the analytical expression count and equality at 4db1424 in an independently built clean worktree. | pending fresh referee |
 | [D3-17](attempts/D3-17.md) | D3 | impossibility | 2026-12-22, 70e4349 | Pending | Audit the candidate graph gap of the fresh avenues reviewer, including a separate scalar verification and primary sources. | independent of D2-06 |
 
