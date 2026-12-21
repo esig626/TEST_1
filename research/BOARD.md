@@ -10,8 +10,8 @@
 | --- | --- | --- | --- | --- |
 | F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Unclaimed | | |
 | T1 | Tensorise the full optimised mixture converse. Quantify the loss at finite $n,M$ and at both error limits. | Unclaimed | | |
-| E1 | Characterise the strong converse and the other possible limits for $M_n=\lceil\exp(n\gamma)\rceil$. | Unclaimed | | |
-| L1 | Characterise the strong converse and the other possible limits for $M_n=\lceil n\gamma\rceil$. | Unclaimed | | |
+| E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Unclaimed | | |
+| L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Unclaimed | | |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Unclaimed | | |
 
 ## How to claim work

@@ -1,10 +1,10 @@
-# Strong converse behaviour and finite sample complexity
+# Reliable discrimination, strong converse behaviour and finite sample complexity
 
 [Shared board](BOARD.md) · [Frozen Lean statement](../Statement.lean#L120-L129) · [Original formulation](../README.md)
 
 ## Research question
 
-When does the optimal probability of incorrect identification tend to one as the number of hypotheses grows? Can we tell from the individual sampling laws how many observations are needed for reliable identification, and when error is nearly certain?
+As the sample size and the number of hypotheses grow, when does the optimal probability of incorrect identification tend to zero, and when does it tend to one? Can we determine from the individual sampling laws how many observations suffice for reliable identification and when error is nearly certain?
 
 Answer both questions in full generality for each of the following regimes, for every $\gamma>0$.
 
@@ -37,13 +37,14 @@ If a different accuracy guarantee emerges, quantify precisely what it preserves 
 
 The supplied manuscript gives a mathematical argument for the mixture guarantee. `MinimaxTesting.MixtureTheorem` is currently a Lean proposition with no proof. During exploration record any dependence on it. Discharge that dependence before counting a result as proved.
 
-## 2. Locate the strong converse
+## 2. Characterise reliable discrimination and the strong converse
 
-For each regime determine necessary and sufficient conditions on the individual sampling laws and $\gamma$ for
+For each growth regime, establish necessary and sufficient conditions on the individual sampling laws and $\gamma$ for each limit separately.
 
-$$\lim_{n\to\infty}e_n^\star=1.$$
+* **Reliable discrimination.** When does $\lim_{n\to\infty}e_n^\star=0$?
+* **Strong converse.** When does $\lim_{n\to\infty}e_n^\star=1$?
 
-Characterise reliable discrimination, intermediate behaviour and possible failure of convergence. Determine whether the set of rates giving a strong converse is an interval. If a critical rate exists, identify it and establish what happens below, at and above it. Do not infer reliable discrimination from failure of a converse condition. Do not presume a KL or Rényi radius gives the transition.
+For each limit, determine the set of rates $\gamma$ for which it holds and whether that set is an interval. If critical rates exist, identify them, determine whether they coincide and analyse the boundary cases. Characterise intermediate behaviour and possible failure of convergence. Failure of a sufficient condition for one limit does not establish the other. Do not presume a KL or Rényi radius gives the transition.
 
 If a requested universal conclusion is impossible, prove the precise obstruction and state the strongest general conclusion that survives. Distinguish failure of a particular inequality from impossibility for a specified class of information measures or for the unrestricted problem.
 
