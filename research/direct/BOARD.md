@@ -29,9 +29,9 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 
 | ID and record | Work item | Agent | Date and base revision | Claim IDs and labels | State and next action | Independent reviewer |
 | --- | --- | --- | --- | --- | --- | --- |
-| [D0-01](attempts/D0-01.md) | D0 | coordinator | 2026-12-22, 5e18339 | Pending | Specify the Lean target, its negation and admissibility for the full optimisation. Scope independently compares the definitions with the brief. | scope |
-| [D1-01](attempts/D1-01.md) | D1 | construction | 2026-12-22, 5e18339 | Pending | Separate the joint likelihood ratios by multiplicative convolution. Check both directions, singularities, optimisation and hidden evaluation work. | pending D3 |
-| [D2-01](attempts/D2-01.md) | D2 | impossibility | 2026-12-22, 5e18339 | Pending | Test information and cost obstructions for unrestricted joint access. Track precision through both endpoints and the full optimisation. | pending D3 |
+| [D0-01](attempts/D0-01.md) | D0 | coordinator | 2026-12-22, 5e18339 | schema only | Compare [Target](../../Statement/Direct/Target.lean) and its negation against full scope. Concrete semantics pending. | scope |
+| [D1-01](attempts/D1-01.md) | D1 | construction | 2026-12-22, 5e18339 | 01a–d sketch | Clipped Fourier inversion. Uniform stopping and joint cost unresolved. | D3-04 |
+| [D2-01](attempts/D2-01.md) | D2 | impossibility | 2026-12-22, 5e18339 | I1–6 sketch | Finite output obstruction only. Continue with D2-02. | D3-04 |
 | [D1-02](attempts/D1-02.md) | D1 | coordinator | 2026-12-22, 30661d8 | Pending | Use the characteristic function of log densities and zero counts. Formalise sufficiency for both divergences and an exact analytical transform with separate cost review. | pending D3 |
 | [D3-01](attempts/D3-01.md) | D3 | coordinator | 2026-12-22, 547a3f1 | Pending | Audit the requested sources, Sibson and product restrictions. Follow connections to transform inversion. | second reading pending |
 | [D3-02](attempts/D3-02.md) | D3 | coordinator | 2026-12-22, 01b81f3 | Pending | Audit the supplied fixed-mixture checks including the cell obstruction. Track the effect of optimisation. | second reading pending |
