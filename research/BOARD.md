@@ -28,6 +28,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A3 | Audit T2 sampling, A2-G/R and I3. | Active | cost | [A3_cost_01](attempts/A3_cost_01.md) |
 | W1 | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. | Active | coord | [W1_coord_01](attempts/W1_coord_01.md) |
 | X2 | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. | Active | coord | [X2_coord_02](attempts/X2_coord_02.md) |
+| V1 | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. | Active | referee | [V1_referee_01](attempts/V1_referee_01.md) |
 
 ## Research avenues
 
@@ -56,6 +57,7 @@ During research, add each distinct approach as it is identified, including those
 | Algorithmic and adversarial review | A3 | [A3_cost_01](attempts/A3_cost_01.md) | Pending | Audit T2 sampling, A2-G/R and I3. |
 | Verified starting theorem manuscript | W1 | [W1_coord_01](attempts/W1_coord_01.md) | Pending | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. |
 | Fourier criterion and sample sets | X2 | [X2_coord_02](attempts/X2_coord_02.md) | Pending | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. |
+| Fresh manuscript review | V1 | [V1_referee_01](attempts/V1_referee_01.md) | Pending | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
@@ -95,5 +97,6 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 | Preprint and revision | Theorem to Lean mapping | Certified computations, if any | Fresh referee and report | Coordinator and repeat checks | Outstanding objections | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
+| [Mixture](manuscripts/mixture.md) at `e18b6d5` | [F1](attempts/F1_formal_01.md), validation source `9b2858b` | None | [referee](attempts/V1_referee_01.md) | Coordinator clean replay in progress | Await report | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
