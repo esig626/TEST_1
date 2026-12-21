@@ -192,7 +192,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 ### Active verification queue
 
-On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. The `.lake/proposal-optimizer.log` job starts after the clean synthesis export. I8–10 and I13 await a combined target. T11 and I11 require separate scheduling.
+On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. The `.lake/proposal-optimizer.log` job starts after the clean synthesis export. The I8–10 and I13 joint target at `56ff11d` is queued as `.lake/agreement.log` after the clean precision export. I11 at `b88b12a`, I14 at `3c4d557` and T11 at `c812568` require further scheduling. Large logs have a lossless .gz file and a short audit excerpt.
 
 ## Manuscripts and final review
 
@@ -203,5 +203,6 @@ On the Pi check the tail and first ten lines of each log before rerunning. The l
 | [Equal mixture tables](manuscripts/mixture-gap.md) revised at `7621da7` | [I3](attempts/I3_formal_02.md) | None | [referee](attempts/V3_referee_03.md) | [Clean repeat](logs/clean-gap-722fa9d.log) | V3 accepted corrections | Validated |
 | [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 | [Finite precision](manuscripts/precision.md) revised at `8bd6b0e` | [I4](attempts/I4_precision_01.md) | None | [V5](attempts/V5_referee_05.md) | Clean repeat queued | Corrections accepted | Pending repeat |
+| [Finite certificates](manuscripts/certificates.md) at `b5db924` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | Clean repeat queued | In review | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
