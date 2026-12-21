@@ -17,6 +17,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Active | coord | [E1_coord_01](attempts/E1_coord_01.md) |
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Active | coord | [L1_coord_01](attempts/L1_coord_01.md) |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Active | coord | [N1_coord_01](attempts/N1_coord_01.md) |
+| T2 | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. | Active | coord | [T2_coord_01](attempts/T2_coord_01.md) |
 
 ## Research avenues
 
@@ -30,6 +31,7 @@ During research, add each distinct approach as it is identified, including those
 | Finite inversion and limits | N1 | [N1_coord_01](attempts/N1_coord_01.md) | Pending | Formalise sharp finite implications of the two-sided guarantee and limit equivalences for arbitrary arrays. Investigate sample sets. |
 | Realizability and exponential grids | E1 | [E1_coord_01](attempts/E1_coord_01.md) | Pending | Determine rate sets via the grid of ceiling cells and realize unrestricted risks. |
 | Linear grids and uniform success floor | L1 | [L1_coord_01](attempts/L1_coord_01.md) | Pending | Determine rate sets for the linear grid and the subexponential squeeze. |
+| Adaptive integration and sampling | T2 | [T2_coord_01](attempts/T2_coord_01.md) | Pending | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
