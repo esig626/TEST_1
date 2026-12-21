@@ -36,16 +36,20 @@ structure Ticket where
   calls : ℕ
   units : ℕ
 
+/-- Charge D = 2^s + 2 C and W = D^n (J+1)^(nd) using repeated
+multiplication. The exponents and the schedule parameters are supplied. -/
+def scaleCharge := a.M + a.s + a.n + a.n*a.d + 5
+
 def execute (A : Pairs a.M → ℕ → ℕ) (x : Input a.n a.B a.R a.N) : Ticket :=
-  let f := fun i j => Table.schedule a.M a.d a.n (A (i,j))
+  let q := a.M*(a.M-1)
   let t := Table.assemble a.M a.d a.n a.J A
-  let c := ∑ i, ∑ j ∈ Finset.univ.erase i, (f i j).calls
-  let w := ∑ i, ∑ j ∈ Finset.univ.erase i, (f i j).writes
-  let v := ∑ i, ∑ j ∈ Finset.univ.erase i, (f i j).steps
+  let c := q*(2*a.U)
+  let w := q*(3*a.U+(a.n+1)*a.V)
+  let v := q*(a.n*a.V*a.U)
   let r := run a t.out A a.N (init a.M) x
   let y := issue a t.out.mass r.1.1
   let h := c+r.1.2
-  ⟨y.1,h,w+(2*v+t.muls+t.adds)+a.M+h+a.randomBits+r.2+y.2⟩
+  ⟨y.1,h,w+(2*v+t.muls+t.adds)+a.M+scaleCharge a+h+a.randomBits+r.2+y.2⟩
 
 noncomputable def plain (A : Pairs a.M → ℕ → ℕ) :=
   let t := Table.assemble a.M a.d a.n a.J A
@@ -75,17 +79,26 @@ theorem billed (hm : 2 ≤ a.M) (A : Pairs a.M → ℕ → ℕ) (x : Input a.n a
   have hh : c+r.1.2 ≤ a.calls := by
     rw [hs.1,← hc]
     exact Nat.add_le_add_left h _
-  have h₀ : a.slots + a.M ≤ a.setup := by unfold Resource.Input.setup; omega
+  have h₀ : a.slots + scaleCharge a ≤ a.setup := by unfold Resource.Input.setup scaleCharge; omega
   have h₁ : 9 ≤ a.operandBits := by unfold Resource.Input.operandBits; omega
-  have h₂ : w ≤ a.slots := (Nat.le_add_right _ _).trans hw
+  have h₂ : w + a.M ≤ a.slots := by
+    refine le_trans (Nat.add_le_add_left ?_ w) hw
+    exact (Nat.le_self_pow (by decide : 2 ≠ 0) a.M).trans (Nat.le_mul_of_pos_right _ (by omega))
+  obtain ⟨ec,ew,ev⟩ := Table.costs a.M a.d a.n A
+  change c = a.M*(a.M-1)*(2*a.U) at ec
+  change w = a.M*(a.M-1)*(3*a.U+(a.n+1)*a.V) at ew
+  change v = a.M*(a.M-1)*(a.n*a.V*a.U) at ev
   have h₃ : 2*v+t.muls+t.adds ≤ a.setup := hv
   have hu : (execute a A x).units ≤ 2*a.units := by
-    change w+(2*v+t.muls+t.adds)+a.M+(c+r.1.2)+a.randomBits+r.2+
+    dsimp only [execute]
+    rw [← ec, ← ew, ← ev]
+    change w+(2*v+t.muls+t.adds)+a.M+scaleCharge a+(c+r.1.2)+a.randomBits+r.2+
       (issue a t.out.mass r.1.1).2 ≤ _
     unfold Resource.Input.units
     have hr := hs.2
     omega
-  refine ⟨hy.trans (by rw [hs.1]),hh,hu,?_⟩
+  refine ⟨hy.trans (by rw [hs.1]),?_,hu,?_⟩
+  · rw [ec] at hh; exact hh
   rw [Resource.Input.work, ← Nat.mul_assoc]
   exact Nat.mul_le_mul_right _ hu
 
