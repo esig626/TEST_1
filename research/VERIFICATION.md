@@ -15,7 +15,7 @@ Each row identifies the exact command arguments and revisions for a single verif
 | W5 | `theorem Statement.Precision MinimaxTesting.Precision.results` | [2c59026](logs/precision-2c59026.log) | [2c59026](logs/clean-precision-2c59026.log) | 28,011 |
 | W6 | `theorem Statement.Certified MinimaxTesting.Experiment.certified` | [18ee791](logs/certified-18ee791.log) [full](logs/certified-18ee791.log.gz) | [119f6cb](logs/clean-certified-119f6cb.log) [full](logs/clean-certified-119f6cb.log.gz) | 53,564 |
 | W7–8 | `theorem Statement.RateAndOracle MinimaxTesting.rateAndOracle` | [f2b5fa1](logs/rate-oracle-f2b5fa1.log) | [4a2bb88](logs/clean-rate-oracle-4a2bb88.log) [full](logs/clean-rate-oracle-4a2bb88.log.gz) | 33,114 |
-| W9 | `theorem Statement.Streaming MinimaxTesting.streaming` | [e6d5475](logs/streaming-e6d5475.log) | Pending at `e6d5475` | 53,559 |
+| W9 | `theorem Statement.Streaming MinimaxTesting.streaming` | [e6d5475](logs/streaming-e6d5475.log) | [e6d5475](logs/clean-streaming-e6d5475.log) | 53,559 |
 | W10 | `theorem Statement.CostObstruction MinimaxTesting.costObstruction` | [e6d5475](logs/cost-obstruction-e6d5475.log) | Pending at `e6d5475` | 45,393 |
 | W11–12 | `theorem Statement.Computation MinimaxTesting.computation` | [4639118](logs/computation-4639118.log) | Pending at `4639118` | 54,626 |
 | R3–4, T27–40 | `theorem Statement.Classification MinimaxTesting.classification` | Pending at `c81c698` | Pending at `c81c698` | Pending |

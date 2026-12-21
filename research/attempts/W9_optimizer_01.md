@@ -61,3 +61,7 @@ The conjunction leaves $D$, the cost of access to the laws, scale precision, pre
 | W9-A/D/F/G | [Streaming.lean, lines 15–78](../../Statement/Streaming.lean#L15-L78) | `e6d54751e28e28951636cb60de9268a63b46d5d1851686dbfeaf93e30be90d79`, `Statement.Streaming`, `MinimaxTesting.streaming` | `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming` with [pinned Lean 4.37.0-rc1 and Lean4Lean](../ENVIRONMENT.md) | [Frozen checks passed, only propext, Classical.choice and Quot.sound, both kernels accepted 53,559 declarations, exit 0](../logs/streaming-e6d5475.log) |
 
 The draft awaits a fresh referee and the coordinator's independent clean repeat at the recorded source. Continue the [sampling work](../BOARD.md#research-avenues) separately. No guarantee for an implementation or for unconditional estimation of the original score is claimed here.
+
+## Final validation
+
+**Validated 2026-12-21.** The [fresh referee](V9_referee_09.md) accepted the manuscript at `07789c2`. The coordinator independently ran `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming` in the [pinned environment](../ENVIRONMENT.md) at detached revision `e6d5475`. All frozen checks passed. The transitive axiom list was `[propext, Classical.choice, Quot.sound]`. Lean accepted and Lean4Lean replayed 53,559 declarations with exit 0. See the [log](../logs/clean-streaming-e6d5475.log). No open referee objection remains in this scope.
