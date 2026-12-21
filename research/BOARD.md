@@ -80,6 +80,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A11 | Check all finite and path quantifiers for I14 budget, I15 tail, I16 absolute precision, I17 relative precision and their common replay type. | Active | cost | [A11_cost_02](attempts/A11_cost_02.md) |
 | T14 | Prove efficient forward and backward sampling identities for finite exponent bins tilted by a pair minimum using polynomial two-coordinate sum states. | Active | convolution | [T14_convolution_01](attempts/T14_convolution_01.md) |
 | T15 | Realize rounded product-vector expectations exactly as finite path means over a one-draw alphabet with arbitrary ordering and a measurable index on individual observations. | Active | pushforward | [T15_pushforward_01](attempts/T15_pushforward_01.md) |
+| T16 | Connect approximate per-pair projected objectives to the Fourier score and transfer the online optimizer guarantee to approved outputs. | Active | coord | [T16_coord_11](attempts/T16_coord_11.md) |
 
 ## Research avenues
 
@@ -160,6 +161,7 @@ During research, add each distinct approach as it is identified, including those
 | Exact scalar cost review | A11 | [A11_cost_02](attempts/A11_cost_02.md) | Pending | Check all finite and path quantifiers for I14 budget, I15 tail, I16 absolute precision, I17 relative precision and their common replay type. |
 | Convolution for the tilted pair sampler | T14 | [T14_convolution_01](attempts/T14_convolution_01.md) | Pending | Prove efficient forward and backward sampling identities for finite exponent bins tilted by a pair minimum using polynomial two-coordinate sum states. |
 | Finite pushforward of the density grid | T15 | [T15_pushforward_01](attempts/T15_pushforward_01.md) | Pending | Realize rounded product-vector expectations exactly as finite path means over a one-draw alphabet with arbitrary ordering and a measurable index on individual observations. |
+| Assembling the sample error bound | T16 | [T16_coord_11](attempts/T16_coord_11.md) | Pending | Connect approximate per-pair projected objectives to the Fourier score and transfer the online optimizer guarantee to approved outputs. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
