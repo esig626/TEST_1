@@ -60,6 +60,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I10 | Bound the second moment of linear queries on permuted polynomial words via centered coordinate projections and subset probabilities. | Active | agree | [I10_agree_02](attempts/I10_agree_02.md) |
 | A8 | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. | Active | methods | [A8_methods_01](attempts/A8_methods_01.md) |
 | I11 | Prove the finite transitive mask part of L2-S for the unrestricted risk and optimized score, including uniform optimality. | Active | mask | [I11_mask_01](attempts/I11_mask_01.md) |
+| T11 | Bound the error probability for one proposal vector per iteration by pathwise regret and elementary finite martingale moments. | Active | coord | [T11_coord_07](attempts/T11_coord_07.md) |
 
 ## Research avenues
 
@@ -120,6 +121,7 @@ During research, add each distinct approach as it is identified, including those
 | Variance under coordinate permutations | I10 | [I10_agree_02](attempts/I10_agree_02.md) | Pending | Bound the second moment of linear queries on permuted polynomial words via centered coordinate projections and subset probabilities. |
 | Independent verification of word and optimization methods | A8 | [A8_methods_01](attempts/A8_methods_01.md) | Pending | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. |
 | Cyclic mask realization | I11 | [I11_mask_01](attempts/I11_mask_01.md) | Pending | Prove the finite transitive mask part of L2-S for the unrestricted risk and optimized score, including uniform optimality. |
+| Online optimization from fresh samples | T11 | [T11_coord_07](attempts/T11_coord_07.md) | Pending | Bound the error probability for one proposal vector per iteration by pathwise regret and elementary finite martingale moments. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
