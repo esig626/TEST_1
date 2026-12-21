@@ -16,7 +16,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Unclaimed | | |
 | E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Unclaimed | | |
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Unclaimed | | |
-| N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Unclaimed | | |
+| N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Active | coord | [N1_coord_01](attempts/N1_coord_01.md) |
 
 ## Research avenues
 
@@ -27,6 +27,7 @@ During research, add each distinct approach as it is identified, including those
 | Decision rules, minimax, Hölder and order two | F1 | [F1_formal_01](attempts/F1_formal_01.md) | Pending | Prove the full frozen proposition in all universes using rule analysis, finite dimensional minimax, measurable selection, directional Hölder and order two accuracy. |
 | Power means and characteristic functions | T1 | [T1_construct_01](attempts/T1_construct_01.md) | Pending | Assess all tests and costs of single-observation transforms. |
 | Success exponent and oracle obstructions | I1 | [I1_obstruction_01](attempts/I1_obstruction_01.md) | Pending | Challenge all tests under both laws and specify access and recovery. |
+| Finite inversion and limits | N1 | [N1_coord_01](attempts/N1_coord_01.md) | Pending | Formalise sharp finite implications of the two-sided guarantee and limit equivalences for arbitrary arrays. Investigate sample sets. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
