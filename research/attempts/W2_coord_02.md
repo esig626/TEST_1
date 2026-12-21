@@ -19,3 +19,5 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 ## Validation
 
 The [referee](V2_referee_02.md) accepted the clarifications at `64169cb`. Coordinator repeating both supplied verification commands in a clean worktree at `9b2858b`. Verdict pending.
+
+The [clean realization repeat](../logs/clean-rates-9b2858b.log) passed at `9b2858b` with 27,196 declarations. Comparison remains queued.
