@@ -66,6 +66,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A9 | Reconstruct and challenge I10 projection, permutation, variance and correction, then I11 and I13 as available. | Active | discrepancy | [A9_discrepancy_01](attempts/A9_discrepancy_01.md) |
 | I14 | Use masks to realize the finite adaptive query lower bound for high absolute accuracy on the actual unrestricted risk at n=2. | Active | agree | [I14_agree_04](attempts/I14_agree_04.md) |
 | T12 | Replace pair-dependent truncation by a common relative grid of capped densities. Control the score and proposal mass before the two-coordinate convolution. | Active | coord | [T12_coord_09](attempts/T12_coord_09.md) |
+| W6 | Present the single-draw overlap tests, finite moment enclosure and relative grid guarantees of the certified target. | Active | coord | [W6_coord_06](attempts/W6_coord_06.md) |
 
 ## Research avenues
 
@@ -132,6 +133,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent review of word and mask constructions | A9 | [A9_discrepancy_01](attempts/A9_discrepancy_01.md) | Pending | Reconstruct and challenge I10 projection, permutation, variance and correction, then I11 and I13 as available. |
 | Two-observation application of matched agreement probes | I14 | [I14_agree_04](attempts/I14_agree_04.md) | Pending | Use masks to realize the finite adaptive query lower bound for high absolute accuracy on the actual unrestricted risk at n=2. |
 | Common density quantization | T12 | [T12_coord_09](attempts/T12_coord_09.md) | Pending | Replace pair-dependent truncation by a common relative grid of capped densities. Control the score and proposal mass before the two-coordinate convolution. |
+| Finite certificates manuscript | W6 | [W6_coord_06](attempts/W6_coord_06.md) | Pending | Present the single-draw overlap tests, finite moment enclosure and relative grid guarantees of the certified target. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
