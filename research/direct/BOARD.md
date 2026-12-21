@@ -70,6 +70,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-09](attempts/D1-09.md) | D1 | coordinator | 2026-12-22, 4db1424 | P2 sketch | Coefficient powering and independent A3 check. No finite H bound. | D3-18 |
 | [D6-02](attempts/D6-02.md) | D6 | coordinator | 2026-12-22, fac19f7 | Pending | Repeat the analytical expression count and equality at 4db1424 in an independently built clean worktree. | pending fresh referee |
 | [D3-17](attempts/D3-17.md) | D3 | impossibility | 2026-12-22, 70e4349 | Pending | Audit the candidate graph gap of the fresh avenues reviewer, including a separate scalar verification and primary sources. | independent of D2-06 |
+| [D3-18](attempts/D3-18.md) | D3 | scope | 2026-12-22, a5ef7e7 | Pending | Review coefficient powering, digit recovery and hidden work of D1-09. | independent of coordinator |
 
 ## Research avenues
 
