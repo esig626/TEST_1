@@ -41,6 +41,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A5 | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. | Active | oracle | [A5_oracle_01](attempts/A5_oracle_01.md) |
 | T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Active | construct | [T8_construct_06](attempts/T8_construct_06.md) |
 | W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Active | coord | [W3_coord_03](attempts/W3_coord_03.md) |
+| V3 | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. | Active | referee | [V3_referee_03](attempts/V3_referee_03.md) |
 
 ## Research avenues
 
@@ -82,6 +83,7 @@ During research, add each distinct approach as it is identified, including those
 | Oracle and truncation audit | A5 | [A5_oracle_01](attempts/A5_oracle_01.md) | Pending | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. |
 | Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Pending | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
 | Identical table manuscript | W3 | [W3_coord_03](attempts/W3_coord_03.md) | Pending | Write and validate a manuscript covering I3-F,R,O,L only. |
+| Referee for matched tables | V3 | [V3_referee_03](attempts/V3_referee_03.md) | Pending | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
