@@ -37,7 +37,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-02](attempts/D3-02.md) | D3 | coordinator | 2026-12-22, 01b81f3 | B3 sketch | Fixed mixture loss and a completion with equal optimised values. | D3-04 |
 | [D3-03](attempts/D3-03.md) | D3 | coordinator | 2026-12-22, d396206 | C2 sketch | Optimised product tangents have strict residuals in both directions. | D3-04 |
 | [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | A1 B1 B2 C1 sketch | Reviewed 01a–d and I1–6. Clipping can cost exponentially even at fixed M. | D3-01 to D3-03 |
-| [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | 03a–d sketch | Conditional grid reduction. Exponential weight search and inner estimates remain. | D3-08 |
+| [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | 03a–d sketch | Use corrected floor in D3-22. Exponential weight search and inner estimates remain. | D3-08, D3-20 |
 | [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | J1–4 sketch | Total variation obstruction. Check the numerical side conditions and derivatives. | D3-06 |
 | [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | T1 proved | Both kernels passed at 82dd235. See verification register. | D3-05 |
 | [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | 04a–d sketch | Rational correction and tail checks. See D1-07. | D3-10 |
@@ -47,7 +47,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | T2 sketch | Explicit Fourier formula accepted by scope. Full cost open. | D3-11 |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | L1–3 sketch | Two draws, fixed one-law mixture moment convergence. Richer tests survive. | D3-09 |
 | [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | K1–3 sketch | Independent script and audit. | D2-03 audit |
-| [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | 03a–d sketch | Checked margins at both endpoints. Inner enclosures still required. | D1-03 audit |
+| [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | 03a–d sketch | Aggregate weight estimate corrected by D3-22. Earlier arithmetic retained as history. | D3-20 |
 | [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | T2 sketch | 93d07b3 built. Axiom audit and kernel checks underway. | D3-11 |
 | [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | E1 sketch | 93d07b3 built as T2 dependency. | D3-11 |
 | [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | N1–4 sketch | Effective inputs and non-effective one-observation tests distinguished. | D3-12 |
@@ -73,12 +73,12 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-18](attempts/D3-18.md) | D3 | scope | 2026-12-22, a5ef7e7 | P2 A4 sketch | Checked packed powers. Histogram scan can remain exponential. | D1-09 |
 | [D2-07](attempts/D2-07.md) | D2 | avenues reviewer | 2026-12-22, c1ca790 | V2 V4 sketch | Simultaneous compression tests. No optimised lower bound yet. | D3-19 |
 | [D1-10](attempts/D1-10.md) | D1 | construction | 2026-12-22, 45475e2 | signed tests sketch | Centred secants for finite bodies. Audit and follow weighted tail route. | D3-20 |
-| [D3-19](attempts/D3-19.md) | D3 | scope | 2026-12-22, e168ff4 | V1 V2 V4 A5 sketch | Audited simultaneous tables. A5 tests the surviving reverse score and trial error. | A5 audit pending |
+| [D3-19](attempts/D3-19.md) | D3 | scope | 2026-12-22, e168ff4 | V1 V2 V4 A5 sketch | Simultaneous tables audited. The relevant V4 trial is below B. | D3-22 |
 | [D1-11](attempts/D1-11.md) | D1 | coordinator | 2026-12-22, 45e8f03 | F2 sketch | Finite Fourier body with a tail certificate. Hidden work and M dependence under review. | D3-21 |
 | [D3-20](attempts/D3-20.md) | D3 | impossibility | 2026-12-22, a8258fc | Pending | Audit D1-10 once published. Check the uniform relative secant bounds and what fails at unbounded ratios. | independent of D1 |
 | [D1-12](attempts/D1-12.md) | D1 | construction | 2026-12-22, b3b7536 | Pending | Replace exact equality at the scale support oracle by a quantitative weighted tail query. Test simultaneous finite certification and whether it uses only one observation. | pending independent review |
 | [D3-21](attempts/D3-21.md) | D3 | scope | 2026-12-22, 1dcb9cb | Pending | Check D1-11 finite Fourier approximation, complex strip, tail-to-energy errors and work estimates. | independent of coordinator |
-| [D3-22](attempts/D3-22.md) | D3 | coordinator | 2026-12-22, 7d234d5 | Pending | Check A5 after the common optimisation. Recalculate and correct the inherited weight-grid error in 03c, 03d and D3-08 in light of D3-20. | independent of scope |
+| [D3-22](attempts/D3-22.md) | D3 | coordinator | 2026-12-22, 7d234d5 | A5-G sketch | A5 confirmed. Use the corrected weight floor for every grid application. | D3-20 on grid |
 
 ## Research avenues
 
