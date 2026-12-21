@@ -73,6 +73,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Active | online | [A10_online_01](attempts/A10_online_01.md) |
 | W7 | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. | Active | coord | [W7_coord_07](attempts/W7_coord_07.md) |
 | W8 | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. | Active | coord | [W8_coord_08](attempts/W8_coord_08.md) |
+| I17 | Combine the I15 bounds and matched mask queries to exclude relative accuracy 1/(128 t!) for the two targets within an explicit budget. | Active | mask | [I17_mask_03](attempts/I17_mask_03.md) |
 
 ## Research avenues
 
@@ -146,6 +147,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent online and quantization review | A10 | [A10_online_01](attempts/A10_online_01.md) | Pending | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. |
 | Threshold and boundary manuscript | W7 | [W7_coord_07](attempts/W7_coord_07.md) | Pending | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. |
 | Exact query manuscript | W8 | [W8_coord_08](attempts/W8_coord_08.md) | Pending | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. |
+| Relative precision with a shared scale | I17 | [I17_mask_03](attempts/I17_mask_03.md) | Pending | Combine the I15 bounds and matched mask queries to exclude relative accuracy 1/(128 t!) for the two targets within an explicit budget. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
