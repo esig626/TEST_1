@@ -63,3 +63,7 @@ These bounds exclude deterministic estimation of either target within the specif
 ## Outcome
 
 The manuscript awaits a fresh referee and the coordinator's independent clean repeat at `e6d5475`. This attempt records the existing replay and adds no Lean jobs or separate verification claims. The general research question remains open.
+
+## Final validation
+
+**Validated 2026-12-21.** The [fresh referee](V10_referee_10.md) accepted the manuscript at `5c9de2f`. The coordinator independently ran `bash scripts/verify.sh theorem Statement.CostObstruction MinimaxTesting.costObstruction` in the [pinned environment](../ENVIRONMENT.md) at detached revision `e6d5475`. All frozen checks passed. The transitive axiom list was `[propext, Classical.choice, Quot.sound]`. Lean accepted and Lean4Lean replayed 45,393 declarations with exit 0. See the [log](../logs/clean-cost-obstruction-e6d5475.log). No open referee objection remains in this scope.
