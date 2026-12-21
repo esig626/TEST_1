@@ -37,6 +37,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V2 | Review the two verified results in moments.md at 9c33f75. | Active | referee | [V2_referee_02](attempts/V2_referee_02.md) |
 | C1 | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. | Active | cert | [C1_cert_01](attempts/C1_cert_01.md) |
 | T6 | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. | Active | coord | [T6_coord_03](attempts/T6_coord_03.md) |
+| T7 | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. | Active | construct | [T7_construct_05](attempts/T7_construct_05.md) |
 
 ## Research avenues
 
@@ -74,6 +75,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for moment theorem | V2 | [V2_referee_02](attempts/V2_referee_02.md) | Pending | Review the two verified results in moments.md at 9c33f75. |
 | Single-observation zero and scale tests | C1 | [C1_cert_01](attempts/C1_cert_01.md) | Pending | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. |
 | Finite moment certificate | T6 | [T6_coord_03](attempts/T6_coord_03.md) | Pending | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. |
+| Renormalized simplex grid | T7 | [T7_construct_05](attempts/T7_construct_05.md) | Pending | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
