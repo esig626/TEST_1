@@ -38,7 +38,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | C1 | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. | Active | cert | [C1_cert_01](attempts/C1_cert_01.md) |
 | T6 | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. | Active | coord | [T6_coord_03](attempts/T6_coord_03.md) |
 | T7 | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. | Active | construct | [T7_construct_05](attempts/T7_construct_05.md) |
-| A5 | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grid T7 at their recorded revisions. | Active | oracle | [A5_oracle_01](attempts/A5_oracle_01.md) |
+| A5 | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. | Active | oracle | [A5_oracle_01](attempts/A5_oracle_01.md) |
 | T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Active | construct | [T8_construct_06](attempts/T8_construct_06.md) |
 | W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Active | coord | [W3_coord_03](attempts/W3_coord_03.md) |
 
@@ -79,7 +79,7 @@ During research, add each distinct approach as it is identified, including those
 | Single-observation zero and scale tests | C1 | [C1_cert_01](attempts/C1_cert_01.md) | Pending | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. |
 | Finite moment certificate | T6 | [T6_coord_03](attempts/T6_coord_03.md) | Pending | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. |
 | Renormalized simplex grid | T7 | [T7_construct_05](attempts/T7_construct_05.md) | Compiled | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. |
-| Oracle and truncation audit | A5 | [A5_oracle_01](attempts/A5_oracle_01.md) | Pending | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grid T7 at their recorded revisions. |
+| Oracle and truncation audit | A5 | [A5_oracle_01](attempts/A5_oracle_01.md) | Pending | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. |
 | Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Pending | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
 | Identical table manuscript | W3 | [W3_coord_03](attempts/W3_coord_03.md) | Pending | Write and validate a manuscript covering I3-F,R,O,L only. |
 
@@ -113,6 +113,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T2 at `790ef46`, A2-G/R and I3 | sketch | [cost_review](attempts/A3_cost_01.md) | Independent derivation complete | See A3 | Pending | Open |
 | T4, T5, P1, X2 and I3-O/L through `a9c60fd` | sketch | [fourier_audit](attempts/A4_fourier_01.md) | Scope checked | See A4 | Synthesis queued | Open |
 | I3 at `8e22b0a` | proved | [A3](attempts/A3_cost_01.md), [A4](attempts/A4_fourier_01.md) | No open objection | Analytic | [Both kernels](logs/gap-722fa9d.log) | Scalar information only |
+| I4, C1, T6, T7 and T8 | sketch | [oracle](attempts/A5_oracle_01.md) | In review | Pending | Pending | Open |
 
 ## Handover
 
@@ -131,5 +132,6 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | --- | --- | --- | --- | --- | --- | --- |
 | [Mixture](manuscripts/mixture.md) revised after `e18b6d5` | [F1](attempts/F1_formal_01.md), validation source `9b2858b` | None | [referee](attempts/V1_referee_01.md) | [Clean repeat](logs/clean-f1-9b2858b.log) | Both abstract issues resolved at `1ea29c1` | Validated |
 | [Moments](manuscripts/moments.md) revised at `64169cb` | [X1](attempts/X1_coord_01.md), [E1](attempts/E1_coord_01.md) | None | [referee](attempts/V2_referee_02.md) | Clean repeats queued | V2 accepted corrections | Pending repeats |
+| [Equal mixture tables](manuscripts/mixture-gap.md) at `d3c1dae` | [I3](attempts/I3_formal_02.md) | None | Await fresh referee | Clean repeat required | None yet | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
