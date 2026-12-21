@@ -139,4 +139,3 @@ theorem averageGain : AverageGuarantees := by
   exact GainInt.bit_bound h2 hL hd (hu.trans (Nat.mul_le_mul_left _ hMQ))
 
 end MinimaxTesting.MW
-
