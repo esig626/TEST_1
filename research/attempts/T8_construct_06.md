@@ -17,8 +17,8 @@ Take any array of frozen experiments indexed by $(n,M)$, held fixed as $\gamma>0
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
 | T8-A | For every $N>0$ and simplex $w$, some $v\in G_N$ satisfies $v_i\ge Nw_i/(N+M)$ at all labels. For every $c\ge0$ and simplex vectors $v\ge cw$, $1-F(v)\ge c(1-F(w))$. | sketch | [Ceilings, residuals and integration](../../Statement/WeightGridRelative.lean#L19-L143) | T7 grid, power interpolation, homogeneity, Minkowski |
-| T8-B | Every $N>M$ gives $NT/(N+M)\le Y\le T$ and $1-T\le1-Y\le N(1-T)/(N-M)$. If $N\ge4M^2$, $T-Y\le E/(4M)$. | sketch | [Infimum comparisons and finite margin](../../Statement/WeightGridRelative.lean#L145-L232) | T7 and T8-A |
-| T8-C | Every $N\ge4M^2$ gives the finite inequalities below and the row hypothesis of [precision_limits](../../Statement/ScorePrecision.lean#L48-L53). Thus the four tests hold for any such choices at all valid indices of either growth law. | sketch | [Approval and finite tests](../../Statement/WeightGridTests.lean#L18-L46) | T8-B, P1, mixture theorem |
+| T8-B | Every $N>M$ gives $NT/(N+M)\le Y\le T$ and $1-T\le1-Y\le N(1-T)/(N-M)$. If $N\ge4M^2$, $T-Y\le E/(4M)$. | proved | [Infimum comparisons and finite margin](../../Statement/WeightGridRelative.lean#L145-L232) | T7 and T8-A |
+| T8-C | Every $N\ge4M^2$ gives the finite inequalities below and the row hypothesis of [precision_limits](../../Statement/ScorePrecision.lean#L48-L53). Thus the four tests hold for any such choices at all valid indices of either growth law. | proved | [Approval and finite tests](../../Statement/WeightGridTests.lean#L18-L46) | T8-B, P1, mixture theorem |
 | T8-D | The execution costs and numerical margins given below suffice under T4-C's enclosure assumptions. | sketch | Algebra and direct enumeration | T4-C, T7-C, T8-B, P1 |
 
 ## Attempt history
@@ -118,3 +118,9 @@ bash scripts/verify.sh theorem Statement.WeightGridTests MinimaxTesting.Experime
 ## Outcome
 
 The exact finite optimization meets the four mathematical comparisons subject to review and replay. The dense implementation remains expensive and the score precision remains input dependent. The next step is independent review and integration with [T6](T6_coord_03.md).
+
+## Joint verification on 2026-12-21
+
+**Proved** within the [exact type](../../Statement/Certified.lean#L13-L86) of `MinimaxTesting.Experiment.certified` at `18ee791` with source `119f6cb`. Relative grid bounds, the approved finite score and its four tests via the verified transfer in [P1](P1_coord_01.md). The auxiliary construction and arithmetic estimates are not separately claimed here.
+
+`bash scripts/verify.sh theorem Statement.Certified MinimaxTesting.Experiment.certified` passed on the [pinned toolchain](../ENVIRONMENT.md). The [log](../logs/certified-18ee791.log) records only `propext`, `Classical.choice` and `Quot.sound`, acceptance by the Lean kernel, Lean4Lean replay of 53,564 declarations and exit 0. Review by [A5](A5_oracle_01.md) and for the cost discussion [A6](A6_exact_01.md). This supersedes the pending status above for this scope. The clean validation and manuscript are tracked on the board.

@@ -93,3 +93,9 @@ bash scripts/verify.sh theorem Statement.WeightGrid MinimaxTesting.Experiment.po
 ## Outcome
 
 Open for independent audit and replay. The exact optimization error can be combined with the numerical errors in [T6](T6_coord_03.md). The next question is the relative version in [T8](T8_construct_06.md).
+
+## Joint verification on 2026-12-21
+
+**Proved** within the [exact type](../../Statement/Certified.lean#L13-L86) of `MinimaxTesting.Experiment.certified` at `18ee791` with source `119f6cb`. The joint target directly asserts cardinality and nonemptiness for $N\ge4M^2$ and the stronger relative estimates for $N>M$. It uses the grid construction and the additive error argument. The separate all-N intermediate specifications are not being reported as standalone replays.
+
+`bash scripts/verify.sh theorem Statement.Certified MinimaxTesting.Experiment.certified` passed on the [pinned toolchain](../ENVIRONMENT.md). The [log](../logs/certified-18ee791.log) records only `propext`, `Classical.choice` and `Quot.sound`, acceptance by the Lean kernel, Lean4Lean replay of 53,564 declarations and exit 0. Review by [A5](A5_oracle_01.md) and for the cost discussion [A6](A6_exact_01.md). This supersedes the pending status above for this scope. The clean validation and manuscript are tracked on the board.

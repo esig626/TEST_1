@@ -35,11 +35,11 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | P1 | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. | Proved, cost separate | coord | [P1_coord_01](attempts/P1_coord_01.md) |
 | T5 | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. | Proved, cost separate | construct | [T5_construct_04](attempts/T5_construct_04.md) |
 | V2 | Review the two verified results in moments.md at 9c33f75. | Accepted | referee | [V2_referee_02](attempts/V2_referee_02.md) |
-| C1 | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. | Active | cert | [C1_cert_01](attempts/C1_cert_01.md) |
-| T6 | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. | Active | coord | [T6_coord_03](attempts/T6_coord_03.md) |
-| T7 | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. | Active | construct | [T7_construct_05](attempts/T7_construct_05.md) |
+| C1 | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. | Proved in joint scope | cert | [C1_cert_01](attempts/C1_cert_01.md) |
+| T6 | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. | Proved in joint scope | coord | [T6_coord_03](attempts/T6_coord_03.md) |
+| T7 | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. | Proved in joint scope | construct | [T7_construct_05](attempts/T7_construct_05.md) |
 | A5 | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. | Review recorded | oracle | [A5_oracle_01](attempts/A5_oracle_01.md) |
-| T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Active | construct | [T8_construct_06](attempts/T8_construct_06.md) |
+| T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Proved in joint scope | construct | [T8_construct_06](attempts/T8_construct_06.md) |
 | W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Validated | coord | [W3_coord_03](attempts/W3_coord_03.md) |
 | V3 | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. | Accepted | referee | [V3_referee_03](attempts/V3_referee_03.md) |
 | I5 | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. | Active | construct | [I5_construct_07](attempts/I5_construct_07.md) |
@@ -101,11 +101,11 @@ During research, add each distinct approach as it is identified, including those
 | Accuracy for approximate scores | P1 | [P1_coord_01](attempts/P1_coord_01.md) | Synthesis proved, cost separate | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
 | Explicit radial cutoff | T5 | [T5_construct_04](attempts/T5_construct_04.md) | Synthesis proved, cost separate | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. |
 | Fresh referee for moment theorem | V2 | [V2_referee_02](attempts/V2_referee_02.md) | Accepted | Review the two verified results in moments.md at 9c33f75. |
-| Single-observation zero and scale tests | C1 | [C1_cert_01](attempts/C1_cert_01.md) | Compiled, A5 reviewed | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. |
-| Finite moment certificate | T6 | [T6_coord_03](attempts/T6_coord_03.md) | Compiled, A5 reviewed | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. |
-| Renormalized simplex grid | T7 | [T7_construct_05](attempts/T7_construct_05.md) | Compiled | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. |
+| Single-observation zero and scale tests | C1 | [C1_cert_01](attempts/C1_cert_01.md) | Joint result proved | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. |
+| Finite moment certificate | T6 | [T6_coord_03](attempts/T6_coord_03.md) | Joint result proved | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. |
+| Renormalized simplex grid | T7 | [T7_construct_05](attempts/T7_construct_05.md) | Joint result proved | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. |
 | Oracle and truncation audit | A5 | [A5_oracle_01](attempts/A5_oracle_01.md) | Reviewed | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. |
-| Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Compiled, A5 reviewed | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
+| Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Joint result proved | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
 | Identical table manuscript | W3 | [W3_coord_03](attempts/W3_coord_03.md) | V3 accepted, repeat queued | Write and validate a manuscript covering I3-F,R,O,L only. |
 | Referee for matched tables | V3 | [V3_referee_03](attempts/V3_referee_03.md) | Accepted | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. |
 | Quadratic obstruction for exact finite traces | I5 | [I5_construct_07](attempts/I5_construct_07.md) | Pending | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. |
@@ -163,7 +163,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T2 at `790ef46`, A2-G/R and I3 | sketch | [cost_review](attempts/A3_cost_01.md) | Independent derivation complete | See A3 | Pending | Open |
 | T4-A/B/D, T5 identity, P1, X2 and R1 through `a9c60fd` | proved | [fourier_audit](attempts/A4_fourier_01.md) | Scope checked | See A4 | [Both kernels](logs/synthesis-01d1a31.log) | No cost theorem |
 | I3 at `8e22b0a` | proved | [A3](attempts/A3_cost_01.md), [A4](attempts/A4_fourier_01.md) | No open objection | Analytic | [Both kernels](logs/gap-722fa9d.log) | Scalar information only |
-| I4, C1, T6, T7 and T8 | sketch | [oracle](attempts/A5_oracle_01.md) | Scope checked | Exact rational diagnostics | Pending | Open |
+| C1, T6, T7 and T8 within joint scope | proved | [A5](attempts/A5_oracle_01.md) and [A6](attempts/A6_exact_01.md) | Cost claims separate | Exact rational diagnostics | [Both kernels](logs/certified-18ee791.log) | No polynomial bound |
 | I4 at `f9dc391` | proved | [A5](attempts/A5_oracle_01.md) | No objection in stated model | See A5 | [Both kernels](logs/precision-2c59026.log) | Finite additive tolerances only |
 | I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | Pending | Exact adaptive queries |
 | L2, R2, T9, I8 | sketch | [A7](attempts/A7_scope_01.md) | Scope reviewed | See audit | Pending | Open |
@@ -179,7 +179,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, clean repeat at `722fa9d` passed |
 | T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat pending. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
-| C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Replaying `MinimaxTesting.Experiment.certified` at `18ee791` |
+| C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Verified `MinimaxTesting.Experiment.certified` at `18ee791`. Write W6 and repeat at `119f6cb`. |
 | I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Replay with R2 using `MinimaxTesting.rateAndOracle` at `f2b5fa1` using source `4a2bb88`. |
 | L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Positive correction and agreement counts compiled. I10 variance and I11 mask realization underway. |
 | T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay with T10 at `f47941a`. T11 addresses online samples. |

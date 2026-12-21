@@ -23,10 +23,10 @@ The proof also uses $D_{ij}$, the overlap of the two product densities, and $H=\
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| C1-M | The arithmetic mean of the individual laws dominates all of them. Relative to this mean, $\sum_i f_i=M$ and simultaneously every $f_i\le M$ almost everywhere. | sketch | [CertificateMean](../../Statement/CertificateMean.lean#L16) | Radon–Nikodym uniqueness |
-| C1-O | For every distinct pair, $d_{ij}^n\le D_{ij}\le2r$. Each of $d$ and $D$ has a row with off-diagonal sum at least $r$. Some distinct pair has $(M-1)d_{ij}\ge r$. Also $r\le H\le M(M-1)r$. Risk vanishes iff every off-diagonal $d_{ij}$ is zero. | sketch | [CertificateOverlap](../../Statement/CertificateOverlap.lean#L38), [total mass](../../Statement/Certificate.lean#L38) | FormalDual, FormalRules and product integrals |
-| C1-A | For every distinct pair, $D_{ij}\le A_{ij}^n$, $A_{ij}^{2n}\le D_{ij}(2-D_{ij})$, $r\ge L_{ij}$ and $r\ge A_{ij}^{2n}/4$. Some row of $(A_{ij}^n)_{ij}$ has off-diagonal sum at least $r$. Risk vanishes iff every off-diagonal affinity is zero. | sketch | [CertificateAffinity](../../Statement/CertificateAffinity.lean#L63) | C1-O and product integrals |
-| C1-S | At $r=0$ also $B=t=0$ and the exact enclosure passes P1. At $r>0$ there is a distinct pair with $d_{ij}>0$ and a dyadic radius for which every valid enclosure of that or smaller radius passes P1. For any distinct pair the condition $(16M+4)\delta\le L_{ij}$ suffices. In particular $2^a\ge32M+8$, $2^{-b}\le d_{ij}$ and $\delta\le2^{-(a+bn)}$ suffice for natural $a,b$. | sketch | [Certificate](../../Statement/Certificate.lean#L76) | C1-O, C1-A, FourierTests and [P1](P1_coord_01.md) |
+| C1-M | The arithmetic mean of the individual laws dominates all of them. Relative to this mean, $\sum_i f_i=M$ and simultaneously every $f_i\le M$ almost everywhere. | proved | [CertificateMean](../../Statement/CertificateMean.lean#L16) | Radon–Nikodym uniqueness |
+| C1-O | For every distinct pair, $d_{ij}^n\le D_{ij}\le2r$. Each of $d$ and $D$ has a row with off-diagonal sum at least $r$. Some distinct pair has $(M-1)d_{ij}\ge r$. Also $r\le H\le M(M-1)r$. Risk vanishes iff every off-diagonal $d_{ij}$ is zero. | proved | [CertificateOverlap](../../Statement/CertificateOverlap.lean#L38), [total mass](../../Statement/Certificate.lean#L38) | FormalDual, FormalRules and product integrals |
+| C1-A | For every distinct pair, $D_{ij}\le A_{ij}^n$, $A_{ij}^{2n}\le D_{ij}(2-D_{ij})$, $r\ge L_{ij}$ and $r\ge A_{ij}^{2n}/4$. Some row of $(A_{ij}^n)_{ij}$ has off-diagonal sum at least $r$. Risk vanishes iff every off-diagonal affinity is zero. | proved | [CertificateAffinity](../../Statement/CertificateAffinity.lean#L63) | C1-O and product integrals |
+| C1-S | At $r=0$ also $B=t=0$ and the exact enclosure passes P1. At $r>0$ there is a distinct pair with $d_{ij}>0$ and a dyadic radius for which every valid enclosure of that or smaller radius passes P1. For any distinct pair the condition $(16M+4)\delta\le L_{ij}$ suffices. In particular $2^a\ge32M+8$, $2^{-b}\le d_{ij}$ and $\delta\le2^{-(a+bn)}$ suffice for natural $a,b$. | proved | [Certificate](../../Statement/Certificate.lean#L76) | C1-O, C1-A, FourierTests and [P1](P1_coord_01.md) |
 | C1-C | The conditional oracle and bit costs below concern obtaining the scale only. | sketch | Cost derivation below | A zero flag for termination at zero and certified enclosures when positive |
 
 ### Derivation
@@ -119,3 +119,9 @@ bash scripts/verify.sh theorem Statement.Certificate MinimaxTesting.Experiment.o
 ## Outcome
 
 Open pending the independent derivation, review and official replay of `7615004`. The next mathematical dependency for a terminating deterministic evaluation algorithm is a validated score enclosure procedure at the indicated precision for the stated law access. The bit-cost sketch also needs separate review. No changes to the frozen statement or the full mixture optimization.
+
+## Joint verification on 2026-12-21
+
+**Proved** within the [exact type](../../Statement/Certified.lean#L13-L86) of `MinimaxTesting.Experiment.certified` at `18ee791` with source `119f6cb`. Mean domination, overlap and affinity comparisons and stopping criteria. C1-C remains a cost sketch.
+
+`bash scripts/verify.sh theorem Statement.Certified MinimaxTesting.Experiment.certified` passed on the [pinned toolchain](../ENVIRONMENT.md). The [log](../logs/certified-18ee791.log) records only `propext`, `Classical.choice` and `Quot.sound`, acceptance by the Lean kernel, Lean4Lean replay of 53,564 declarations and exit 0. Review by [A5](A5_oracle_01.md) and for the cost discussion [A6](A6_exact_01.md). This supersedes the pending status above for this scope. The clean validation and manuscript are tracked on the board.
