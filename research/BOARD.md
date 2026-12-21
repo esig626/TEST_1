@@ -70,7 +70,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I15 | Prove the high-order gap bound under uniform two-coordinate marginals and derive a finite tail bound for the L2-R regime. | Active | mask | [I15_mask_02](attempts/I15_mask_02.md) |
 | V6 | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. | Accepted | referee | [V6_referee_06](attempts/V6_referee_06.md) |
 | I16 | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. | Active | agree | [I16_agree_05](attempts/I16_agree_05.md) |
-| A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Active | online | [A10_online_01](attempts/A10_online_01.md) |
+| A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Review recorded | online | [A10_online_01](attempts/A10_online_01.md) |
 | W7 | Write the verified R2 rate set and threshold realization theorems with the simultaneous quantifiers explicit. | Active | coord | [W7_coord_07](attempts/W7_coord_07.md) |
 | W8 | Present I5–7 exact scalar query obstruction and finite family recovery with exact access restrictions. | Active | coord | [W8_coord_08](attempts/W8_coord_08.md) |
 | I17 | Combine the I15 bounds and matched mask queries to exclude relative accuracy 1/(128 t!) for the two targets within an explicit budget. | Active | mask | [I17_mask_03](attempts/I17_mask_03.md) |
@@ -192,25 +192,26 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | R2 | proved | [A7](attempts/A7_scope_01.md) | Scope accepted | Analytic | [Both kernels](logs/rate-oracle-f2b5fa1.log) | Includes every positive rate |
 | I9, T10 | sketch | [A8](attempts/A8_methods_01.md) | No open objection to the stated scope | Exact rational checks | Pending | I10 and T11 require separate audits |
 | I10, I11, I13 and I14 through `3c4d557` | sketch | [A9](attempts/A9_discrepancy_01.md) | Mask cardinality clarified | Three exact diagnostics | Pending | Limited to fine accuracy |
+| T11 and T12 at `b7dd371` | sketch | [A10](attempts/A10_online_01.md) | No open objection | Exact diagnostics | Queued | Finite input assumed |
 
 ## Handover
 
 | Attempt ID | Latest revision and record | Open objections or missing checks | Next action and owner |
 | --- | --- | --- | --- |
 | F1, W1 | [F1](attempts/F1_formal_01.md) at `39492f2` | Referee accepted `1ea29c1` | [V1](attempts/V1_referee_01.md) complete and clean repeat passed |
-| E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 extending to prescribed thresholds |
+| E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 proved by joint replay, W7 in review |
 | T3 and X1 | [X1](attempts/X1_coord_01.md) at `9d3fb37` | Unbounded moment expansion | W2 validated at `64169cb`, T4 verified by synthesis |
 | I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, clean repeat at `722fa9d` passed |
 | T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat pending. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
-| C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Verified `MinimaxTesting.Experiment.certified` at `18ee791`. Write W6 and repeat at `119f6cb`. |
+| C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Verified `MinimaxTesting.Experiment.certified` at `18ee791`. V6 accepted W6, repeat at `119f6cb`. |
 | I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Both kernels accepted with R2 using `MinimaxTesting.rateAndOracle` at `f2b5fa1` using source `4a2bb88`. |
-| L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Positive correction and agreement counts compiled. I10 variance and I11 mask realization underway. |
-| T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay with T10 at `f47941a`. T11 addresses online samples. |
+| L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Positive correction and agreement counts compiled. I10 variance, I11 realization and I14–16 quantitative estimates compiled. I17 investigates relative precision. |
+| T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay T9–12 together at `b7dd371`. T13 constructs a consistent approximate law. |
 
 ### Active verification queue
 
-On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. The `.lake/proposal-optimizer.log` job starts after the clean synthesis export. The I8–10 and I13 joint target at `56ff11d` is queued as `.lake/agreement.log` after the clean precision export. I11 at `b88b12a`, I14 at `3c4d557` and T11 at `c812568` require further scheduling. Large logs have a lossless .gz file and a short audit excerpt.
+On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. The `.lake/streaming.log` job starts after the clean synthesis export. The I8–10 and I13 joint target at `56ff11d` is queued as `.lake/agreement.log` after the clean precision export. I11 at `b88b12a`, I14 at `aa15aa6` and I15–17 need scheduling. The W7–8 validation `.lake/clean-rate-oracle.log` follows clean-certified. Large logs have a lossless .gz file and a short audit excerpt.
 
 ## Manuscripts and final review
 
@@ -222,5 +223,7 @@ On the Pi check the tail and first ten lines of each log before rerunning. The l
 | [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 | [Finite precision](manuscripts/precision.md) revised at `8bd6b0e` | [I4](attempts/I4_precision_01.md) | None | [V5](attempts/V5_referee_05.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 | [Finite certificates](manuscripts/certificates.md) revised at `84f8552` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | Clean repeat queued | V6 accepted corrections | Pending repeat |
+| [Rate boundaries](manuscripts/boundaries.md) at `5752cc9` | [R2](attempts/R2_boundary_01.md) | None | [V7](attempts/V7_referee_07.md) | Queued at `4a2bb88` | In review | Pending |
+| [Exact queries](manuscripts/exact-queries.md) at `5752cc9` | [I7](attempts/I7_coord_04.md) | None | [V8](attempts/V8_referee_08.md) | Queued at `4a2bb88` | In review | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.

@@ -1,6 +1,6 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+
 
 ## Assignment
 
@@ -12,54 +12,24 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Replace pair-dependent truncation by a common relative grid of capped densities. Control the score and proposal mass before the two-coordinate convolution. |
 | Dependencies and their verification status | T2, T9, T10 and T11. The numerical implementation uses unary bin prefix queries, no conditional densities. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+All claims are **sketch** pending joint replay. Use $H,G_w,h_w,A,T$ from [T9](T9_coord_05.md) and the mean reference law from [C1](C1_cert_01.md).
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**T12-G.** For $0\le\beta\le1$ use the first level in $M,M\beta,\ldots,M\beta^d$ no larger than the input, defaulting to zero. Apply this separately to each one-observation density. Write x and y for the original and rounded product vectors, used only in the comparison proof. Almost everywhere, $0\le y_i\le x_i$ and $\beta^n x_i\le y_i+\delta$, $\delta=M^n\beta^d$. Indeed, either all factors satisfy the lower multiplicative comparison or a dropped factor is at most $M\beta^d$ and all others are at most M. The density cap holds on all sampled coordinates simultaneously.
 
-## Attempt history
+**T12-I.** Let $Y=\int H(y)$ and $Z_w=\int G_w(y)$ under the product reference, and let $F_w=1-\operatorname{powerIntegral}(w)$ at order $p=M+2$. Then
+$$Y\le A,\qquad \beta^n A\le Y+M^2\delta,\qquad Z_w\le F_w,\qquad \beta^n F_w\le Z_w+\delta.$$
+For $c x_i\le y_i+\delta$, $c,\delta\ge0$, use the supporting vector for the norm at $w y$ in the expression for $G_w$. Its entries lie in $[0,1]$, so the additive loss after weighting is at most δ. For H apply the same coordinate bound to minima. Apply both comparisons a second time with $y\le x$, then integrate. **The rounded vector need not have unit integral in each coordinate.** Subtracting its integrated norm from one would introduce an extra term. This method retains the actual deficit.
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+**T12-B.** For integer $J\ge1$, take $\beta=J/(J+1)$ and $d=J b_0$. Then $1-n/J\le\beta^n$ and $\beta^d\le2^{-b_0}$ by Bernoulli's inequality twice.
 
-## Tightness and cost
+## Precision and computational scope
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+**T12-C, sketch outside replay.** If the one-letter overlap of one distinct pair is at least $2^{-b}$, take $L=2^{-bn}\le A$. Use $J=\lceil n/\eta\rceil$ and $b_0=\lceil\log_2(M^{n+2}/(\eta L))\rceil$ for $0<\eta<1$. This gives $A-Y\le2\eta A$ and $0\le F_w-Z_w\le2\eta A$ for every w since $F_w\le A$. The error is uniform in the weights before optimization. There are $d+2$ scalar codes with $d=O((n/\eta)(nb+(n+2)\log M+\log(1/\eta)))$. The joint alphabet can have $(d+2)^M$ slots. Binary indices cost $O(M\log(d+2))$ bits. Preparing the positive levels exactly by successive rational powers costs $O(dB^2)$ bit operations and $O(dB)$ bits with $B=O(1+\log M+d\log(J+1))$. Each query predicate can locate codes by $O(M\log(d+2))$ comparisons given exact local densities. Access to certified integrals of those predicates is additional. For $1/\eta=O(M^3)$ the level bound is $O(n e^{3n\gamma}(nb+n^2))$ and $O(n^4(nb+n\log n))$ for fixed positive γ eventually on the exponential and linear paths respectively. There is no bound depending only on n for arbitrary b.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+2026-12-21. [T2](T2_coord_01.md) needed separate ratio tails, a lower bound on the denominator and zero codes. Using the common density grid avoids those divisions before rounding. The new quantization uses one distribution before finite precision. Rounding cumulative probabilities separately for each observed pair can break exact agreement of those distributions. [T13](T13_coord_10.md) must bound each pair contribution against the common original before summing. The four comparisons follow conditionally from T9 only after controlling the remaining numerical and optimization errors. No unconditional computational result follows from this step alone.
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+## Verification
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+[A10](A10_online_01.md) reviewed [DensityBounds](../../Statement/DensityBounds.lean) at `56ff11d`, [DensityGrid](../../Statement/DensityGrid.lean) at `74592b9`, [DensityIntegral](../../Statement/DensityIntegral.lean) at `d4a08cd` and [GridBudget](../../Statement/GridBudget.lean) at `416f96d`. The [combined type](../../Statement/Streaming.lean) at `b7dd371` compiles and is queued for `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming`. Arithmetic and sampler complexity are separate.
