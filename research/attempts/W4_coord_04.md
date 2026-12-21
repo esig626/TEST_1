@@ -18,4 +18,4 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-Fresh review and independent clean rerun at `01d1a31` pending. The initial replay at that revision had only an unrelated untracked precision source and an audit note. No frozen or supporting Lean module had uncommitted changes.
+The [fresh review](V4_referee_04.md) accepted `c0917dd` after clarifying intermediate limits for growing label counts, the scope of integration, the majorant and qualified names. Independent clean rerun at `01d1a31` pending. The initial replay at that revision had only an unrelated untracked precision source and an audit note. No frozen or supporting Lean module had uncommitted changes.

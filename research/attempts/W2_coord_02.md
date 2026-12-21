@@ -18,6 +18,6 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-The [referee](V2_referee_02.md) accepted the clarifications at `64169cb`. Coordinator repeating both supplied verification commands in a clean worktree at `9b2858b`. Verdict pending.
+The [referee](V2_referee_02.md) accepted the clarifications at `64169cb`. The coordinator repeated both supplied verification commands in a clean worktree at `9b2858b`. Both targets passed.
 
-The [clean realization repeat](../logs/clean-rates-9b2858b.log) passed at `9b2858b` with 27,196 declarations. Comparison remains queued.
+The [clean realization repeat](../logs/clean-rates-9b2858b.log) passed at `9b2858b` with 27,196 declarations. The [comparison repeat](../logs/clean-comparison-9b2858b.log) passed with 35,402 declarations. Both repeats used only propext, Classical.choice, Quot.sound. The preprint is validated at `64169cb`.

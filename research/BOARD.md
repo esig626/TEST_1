@@ -31,7 +31,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V1 | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. | Accepted | referee | [V1_referee_01](attempts/V1_referee_01.md) |
 | A4 | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. | Review recorded | fourier_audit | [A4_fourier_01](attempts/A4_fourier_01.md) |
 | I4 | Finite-query obstruction and recovery with joint normalized likelihood access. | Proved | precision | [I4_precision_01](attempts/I4_precision_01.md) |
-| W2 | Write and independently validate the verified moment and simultaneous grid results only. | Active | coord | [W2_coord_02](attempts/W2_coord_02.md) |
+| W2 | Write and independently validate the verified moment and simultaneous grid results only. | Validated | coord | [W2_coord_02](attempts/W2_coord_02.md) |
 | P1 | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. | Proved, cost separate | coord | [P1_coord_01](attempts/P1_coord_01.md) |
 | T5 | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. | Proved, cost separate | construct | [T5_construct_04](attempts/T5_construct_04.md) |
 | V2 | Review the two verified results in moments.md at 9c33f75. | Accepted | referee | [V2_referee_02](attempts/V2_referee_02.md) |
@@ -46,11 +46,11 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I6 | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. | Active | binary | [I6_binary_01](attempts/I6_binary_01.md) |
 | I7 | Combine I5 and I6 for arbitrary adaptive finite scalar query procedures with exact real answers, and establish a sufficient recovery input. | Active | coord | [I7_coord_04](attempts/I7_coord_04.md) |
 | L2 | Investigate deterministic polynomial evaluation of the optimized power deficit with an explicit precision scale. Review counting, approximation and oracle complexity. | Active | lit | [L2_lit_01](attempts/L2_lit_01.md) |
-| A6 | Independently audit I5–7 exact scalar access and T6 bit cost estimates. | Active | exact | [A6_exact_01](attempts/A6_exact_01.md) |
+| A6 | Independently audit I5–7 exact scalar access and T6 bit cost estimates. | Review recorded | exact | [A6_exact_01](attempts/A6_exact_01.md) |
 | R2 | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. | Active | boundary | [R2_boundary_01](attempts/R2_boundary_01.md) |
 | T9 | Formalize a bounded integrand for the T2 importance proposal, unconditional normalization and uniform output error sufficient for all four tests. | Active | coord | [T9_coord_05](attempts/T9_coord_05.md) |
 | W4 | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. | Active | coord | [W4_coord_04](attempts/W4_coord_04.md) |
-| V4 | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. | Active | referee | [V4_referee_04](attempts/V4_referee_04.md) |
+| V4 | Fresh context review of W4 at 754c56b against frozen problem, Lean 01d1a31 and primary sources. | Accepted | referee | [V4_referee_04](attempts/V4_referee_04.md) |
 | A7 | Audit L2 deterministic cost lower bound, R2 thresholds, RateAndOracle and T9 normalization. | Active | scope | [A7_scope_01](attempts/A7_scope_01.md) |
 | I8 | On finite alphabets obtain a TV-controlled positive probability matching every test in a finite-dimensional space from truncated discrepancy bounds. Extend to second moments if possible. | Active | correct | [I8_correct_01](attempts/I8_correct_01.md) |
 | I9 | Formalize agreement count separation in L2-C using binomial moments, alternating sums and an explicit finite gap bound. | Active | agree | [I9_agree_01](attempts/I9_agree_01.md) |
@@ -86,7 +86,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh manuscript review | V1 | [V1_referee_01](attempts/V1_referee_01.md) | Accepted | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. |
 | Independent Fourier proof and cost audit | A4 | [A4_fourier_01](attempts/A4_fourier_01.md) | Includes T5 and P1 | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. |
 | Absolute precision lower bound | I4 | [I4_precision_01](attempts/I4_precision_01.md) | Compiled | Finite-query obstruction and recovery with joint normalized likelihood access. |
-| Single-observation moment manuscript | W2 | [W2_coord_02](attempts/W2_coord_02.md) | Pending repeats | Write and independently validate the verified moment and simultaneous grid results only. |
+| Single-observation moment manuscript | W2 | [W2_coord_02](attempts/W2_coord_02.md) | Validated | Write and independently validate the verified moment and simultaneous grid results only. |
 | Accuracy for approximate scores | P1 | [P1_coord_01](attempts/P1_coord_01.md) | Synthesis proved, cost separate | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
 | Explicit radial cutoff | T5 | [T5_construct_04](attempts/T5_construct_04.md) | Synthesis proved, cost separate | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. |
 | Fresh referee for moment theorem | V2 | [V2_referee_02](attempts/V2_referee_02.md) | Accepted | Review the two verified results in moments.md at 9c33f75. |
@@ -143,7 +143,8 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I3 at `8e22b0a` | proved | [A3](attempts/A3_cost_01.md), [A4](attempts/A4_fourier_01.md) | No open objection | Analytic | [Both kernels](logs/gap-722fa9d.log) | Scalar information only |
 | I4, C1, T6, T7 and T8 | sketch | [oracle](attempts/A5_oracle_01.md) | Scope checked | Exact rational diagnostics | Pending | Open |
 | I4 at `f9dc391` | proved | [A5](attempts/A5_oracle_01.md) | No objection in stated model | See A5 | [Both kernels](logs/precision-2c59026.log) | Finite additive tolerances only |
-| I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | In review | See A6 | Pending | Exact adaptive queries |
+| I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | Pending | Exact adaptive queries |
+| L2, R2, T9 | sketch | [A7](attempts/A7_scope_01.md) | In review | See audit | Pending | Open |
 
 ## Handover
 
@@ -151,20 +152,27 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | --- | --- | --- | --- |
 | F1, W1 | [F1](attempts/F1_formal_01.md) at `39492f2` | Referee accepted `1ea29c1` | [V1](attempts/V1_referee_01.md) complete and clean repeat passed |
 | E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 extending to prescribed thresholds |
-| T3 and X1 | [X1](attempts/X1_coord_01.md) at `9d3fb37` | Unbounded moment expansion | Clean repeat at `9b2858b`, then address T4 |
+| T3 and X1 | [X1](attempts/X1_coord_01.md) at `9d3fb37` | Unbounded moment expansion | W2 validated at `64169cb`, T4 verified by synthesis |
 | I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, repeat at `722fa9d` queued |
-| T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. W4 draft `754c56b`, validate. |
+| T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat pending. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
-| C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Run `MinimaxTesting.Experiment.certified` after comparison export |
-| I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | Prove separation and recovery. Arrange A6. |
+| C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Replaying `MinimaxTesting.Experiment.certified` at `18ee791` |
+| I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Replay with R2 using `MinimaxTesting.rateAndOracle` at `4a2bb88`. |
+| L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Audit A7. Formalize positive correction and agreement counts. |
+| T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay, bridge to sampler and cost |
+
+### Active verification queue
+
+On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. T9 and later targets require separate scheduling.
 
 ## Manuscripts and final review
 
 | Preprint and revision | Theorem to Lean mapping | Certified computations, if any | Fresh referee and report | Coordinator and repeat checks | Outstanding objections | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
 | [Mixture](manuscripts/mixture.md) revised after `e18b6d5` | [F1](attempts/F1_formal_01.md), validation source `9b2858b` | None | [referee](attempts/V1_referee_01.md) | [Clean repeat](logs/clean-f1-9b2858b.log) | Both abstract issues resolved at `1ea29c1` | Validated |
-| [Moments](manuscripts/moments.md) revised at `64169cb` | [X1](attempts/X1_coord_01.md), [E1](attempts/E1_coord_01.md) | None | [referee](attempts/V2_referee_02.md) | [Realization accepted](logs/clean-rates-9b2858b.log), comparison running | V2 accepted corrections | Pending repeats |
+| [Moments](manuscripts/moments.md) revised at `64169cb` | [X1](attempts/X1_coord_01.md), [E1](attempts/E1_coord_01.md) | None | [referee](attempts/V2_referee_02.md) | [Realization accepted](logs/clean-rates-9b2858b.log), [comparison accepted](logs/clean-comparison-9b2858b.log) | V2 accepted corrections | Validated |
 | [Equal mixture tables](manuscripts/mixture-gap.md) revised at `7621da7` | [I3](attempts/I3_formal_02.md) | None | [referee](attempts/V3_referee_03.md) | Clean repeat queued | V3 accepted corrections | Pending |
-| [Fourier bounds](manuscripts/fourier.md) at `754c56b` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | Pending | Clean repeat queued | None yet | Pending |
+| [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | Clean repeat queued | Corrections accepted | Pending repeat |
+| [Finite precision](manuscripts/precision.md) at `cce7e0a` | [I4](attempts/I4_precision_01.md) | None | Await fresh referee | Clean repeat queued | None yet | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
