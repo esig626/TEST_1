@@ -55,10 +55,10 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | 04a–d sketch | Rational repair accepted. Enumeration and unbounded oracle remain. | D1-04 audit |
 | [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | 06a–e sketch | Finite-alphabet evaluation and log-cell approximation. Check M dependence. | D3-13 |
 | [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | E1 T2 A2 sketch | Identity scope accepted, access and truncation still under review. | D1-07 for A2 |
-| [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | Pending | Formalise the conditional separation in N1–2, without narrowing formal coverage of the main question. | pending D3 |
+| [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | restricted_model sketch | Conditional on tests and numerical effectiveness. Local Lean build only. | D3-14 |
 | [D3-12](attempts/D3-12.md) | D3 | coordinator | 2026-12-22, ad47fee | Pending | Check N1–N4 against the full cost and access rules. Distinguish arbitrary one-observation oracles from numerical implementation. | independent of D2 |
 | [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | P1 sketch | Scale profile cutoff replaces short lists. Worst-case oracle uncosted. | D3-14 |
-| [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | Pending | Seek joint polynomial work or identify the structural bottleneck in the finite alphabet algorithm. Preserve full common optimisation. | pending independent audit |
+| [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | 08a–d sketch | Sparse rank and LP. Full projected rank still open. | pending D3 |
 | [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | 06a–e sketch | Finite-alphabet cost audit. Correct dyadic storage by one bit per factor. | D1-06 audit |
 | [D3-14](attempts/D3-14.md) | D3 | scope | 2026-12-22, 5feb443 | Pending | Check D1-07 and its single-law scale cutoff, and review the D4-04 conditional theorem when published. | independent of coordinator |
 | [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | Pending | Prove an analytical expression count for T2 with a concrete single-letter input interface. Keep implementation obligations separate. | pending D3 |
