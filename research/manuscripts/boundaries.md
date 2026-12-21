@@ -34,7 +34,7 @@ In each regime independently choose $0<a\le b$, $p\in[0,1]$ and sequences $u_n,v
 
 **Proof.** Apply Theorem 1 with two cuts and the five displayed prescriptions. If the cuts coincide the open middle interval is empty and the two endpoint rows agree.
 
-In particular for $0<p<1$, the reliability and strong-converse regions have respective cut values a and b. Membership at either endpoint is decided by the corresponding sequence. A sequence without a limit precludes convergence there. More general finite prescriptions allow multiple disjoint intervals in either region. The result does not impose any nesting on the cell laws. For a criterion applied to a given array and the associated finite sample tests, see the [Fourier result](fourier.md).
+For $0<p<1$, the reliable set consists of $(0,a)$ together with a if $u_n\to0$ and b if $v_n\to0$. The strong-converse set consists of $(b,\infty)$ together with a if $u_n\to1$ and b if $v_n\to1$. When $a<b$, the usual initial and final intervals with respective thresholds a and b occur together exactly when u does not tend to one and v does not tend to zero. For instance, $u_n=1$ and $v_n=0$ give an isolated point in each set. For $a=b$ the common sequence decides the membership of the single cut. At any cut a sequence without a limit precludes convergence there. More general finite prescriptions allow multiple disjoint intervals in either region. The result does not impose any nesting on the cell laws. For a criterion applied to a given array and the associated finite sample tests, see the [Fourier result](fourier.md).
 
 ## Verification
 
