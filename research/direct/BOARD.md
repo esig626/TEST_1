@@ -47,6 +47,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | Pending | Replace the implicit inverse of D1-02 with an explicit regularised Fourier integral using sufficient densities. Track precision and costs. | pending independent review |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | Pending | Test discontinuities at n=2 while preserving all single-observation mixture moments. Probe correlations of rare likelihood drops. | pending independent review |
 | [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | Pending | Audit K1–3 in D2-03 and reproduce its arithmetic with independent code. Challenge support and full optimisation. | independent of D2 |
+| [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | Pending | Audit 03a–d in D1-03. Check order and weight meshes for both endpoints and hidden work. | independent of D1 |
 
 ## Research avenues
 
