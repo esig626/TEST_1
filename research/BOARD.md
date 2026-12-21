@@ -29,6 +29,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | W1 | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. | Active | coord | [W1_coord_01](attempts/W1_coord_01.md) |
 | X2 | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. | Active | coord | [X2_coord_02](attempts/X2_coord_02.md) |
 | V1 | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. | Active | referee | [V1_referee_01](attempts/V1_referee_01.md) |
+| A4 | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. | Active | fourier | [A4_fourier_01](attempts/A4_fourier_01.md) |
 
 ## Research avenues
 
@@ -58,6 +59,7 @@ During research, add each distinct approach as it is identified, including those
 | Verified starting theorem manuscript | W1 | [W1_coord_01](attempts/W1_coord_01.md) | Pending | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. |
 | Fourier criterion and sample sets | X2 | [X2_coord_02](attempts/X2_coord_02.md) | Pending | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. |
 | Fresh manuscript review | V1 | [V1_referee_01](attempts/V1_referee_01.md) | Pending | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. |
+| Independent Fourier proof and cost audit | A4 | [A4_fourier_01](attempts/A4_fourier_01.md) | Pending | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
