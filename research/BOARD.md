@@ -136,10 +136,11 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A26 | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. | Sources checked, sketches only | sourcecheck | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) |
 | A27 | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. | Model accepted, cost projection corrected | coverage | [A27_coverage_01](attempts/A27_coverage_01.md) |
 | W16 | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. | Draft for review | coord | [W16_coord_27](attempts/W16_coord_27.md) |
-| W13 | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. | Active | ratepaper | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) |
+| W13 | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. | Draft for review | ratepaper | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) |
 | W14 | Describe the active estimator, exact schedule, charged path, operand bounds, and arithmetic and storage model with explicit substitutions. | Active | executionpaper | [W14_executionpaper_01](attempts/W14_executionpaper_01.md) |
 | W15 | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. | Active | screenpaper | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) |
 | V16 | Independently challenge the integrated result and its maps to Lean revisions, assumptions, primary references and proof evidence. | Active | overviewcheck | [V16_overviewcheck_01](attempts/V16_overviewcheck_01.md) |
+| V13 | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. | Active | ratecheck | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) |
 
 ## Research avenues
 
@@ -276,10 +277,11 @@ During research, add each distinct approach as it is identified, including those
 | Independent source and alternative formula audit | A26 | [A26_sourcecheck_01](attempts/A26_sourcecheck_01.md) | Sources checked, sketches only | Check the L3 references and challenge the three optional deductions, separating prior results from sketches and assessing any consequence for the brief. |
 | Independent challenge to the cost and model assumptions | A27 | [A27_coverage_01](attempts/A27_coverage_01.md) | Model accepted, cost projection corrected | Attempt to refute the end-to-end computational interpretation. Trace access, precision, overheads, memory and randomness to the Lean targets and the actual brief. |
 | Integrated result and reading guide | W16 | [W16_coord_27](attempts/W16_coord_27.md) | Draft for review | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. |
-| Every limit set and exact finite tests | W13 | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) | Pending | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. |
+| Every limit set and exact finite tests | W13 | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) | Draft for review | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. |
 | Arithmetic and one-observation cost | W14 | [W14_executionpaper_01](attempts/W14_executionpaper_01.md) | Pending | Describe the active estimator, exact schedule, charged path, operand bounds, and arithmetic and storage model with explicit substitutions. |
 | Unrestricted screening and simultaneous inference | W15 | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) | Pending | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. |
 | Referee the joint account | V16 | [V16_overviewcheck_01](attempts/V16_overviewcheck_01.md) | Pending | Independently challenge the integrated result and its maps to Lean revisions, assumptions, primary references and proof evidence. |
+| Fresh referee for W13 | V13 | [V13_ratecheck_01](attempts/V13_ratecheck_01.md) | Pending | Review rate-sets.md at aa54b3d against the original problem, primary sources and the verified declaration scopes. |
 
 ### Decisions on partial and superseded routes
 
@@ -420,6 +422,7 @@ The command in each log header is the reproduction command. Use the [pinned envi
 | [Query cost](manuscripts/query-cost.md) revised at `5c9de2f` | [W10](attempts/W10_cost_01.md), [joint type](../Statement/CostObstruction.lean) | None | [V10](attempts/V10_referee_10.md) | [Passed](logs/clean-cost-obstruction-e6d5475.log) | V10 accepted | Validated |
 | [One-observation sampling](manuscripts/sampling.md) at `f7e021a` | [W11](attempts/W11_samplingpaper_01.md), [Computation](../Statement/Computation.lean) | None | [V11](attempts/V11_samplecheck_01.md) | [Passed](logs/clean-computation-4639118.log) | V11 accepted | Validated |
 | [Finite tapes](manuscripts/tapes.md) at `d930a05` | [W12](attempts/W12_tapepaper_01.md), [Computation](../Statement/Computation.lean) | None | [V12](attempts/V12_tapecheck_01.md) | [Passed](logs/clean-computation-4639118.log) | V12 accepted | Validated |
+| [All limit sets and finite tests](manuscripts/rate-sets.md) at `aa54b3d` | [W13](attempts/W13_ratepaper_01.md), [Classification](../Statement/Classification.lean) | None | [V13](attempts/V13_ratecheck_01.md) | [Index](VERIFICATION.md) | Review pending | Pending |
 | [Overview](RESULTS.md) at `64f369b` | [W16](attempts/W16_coord_27.md), [proof table](RESULTS.md#formal-evidence) | None | [V16](attempts/V16_overviewcheck_01.md) | [Index](VERIFICATION.md) | Review pending | Pending |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.
