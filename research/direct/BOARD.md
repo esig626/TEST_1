@@ -67,6 +67,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-15](attempts/D3-15.md) | D3 | impossibility | 2026-12-22, 37968fc | 08a–d sketch | Bounded projected rank audit. Full rank remains. | D1-08 audit |
 | [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | Pending | Review Plan.analytical, including the cost of all primitive operations and the interpretation of the integration slots. | independent of coordinator |
 | [D2-06](attempts/D2-06.md) | D2 | avenues reviewer | 2026-12-22, e9fb58f | Pending | Test a cubic graph reduction identified in D7-01 on the rational finite subclass. Separate conditional hardness from general impossibility. | pending independent audit |
+| [D1-09](attempts/D1-09.md) | D1 | coordinator | 2026-12-22, 4db1424 | Pending | Replace all two-factor cell traversals by coefficient recovery via integer powering. Account for the D1-07 oracle and all hidden work. | pending D3 |
 
 ## Research avenues
 
