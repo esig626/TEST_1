@@ -130,6 +130,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | V12 | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. | Accepted | tapecheck | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) |
 | H2 | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. | Active | coord | [H2_coord_25](attempts/H2_coord_25.md) |
 | L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Active | sources | [L3_sources_01](attempts/L3_sources_01.md) |
+| R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Active | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
 
 ## Research avenues
 
@@ -260,6 +261,7 @@ During research, add each distinct approach as it is identified, including those
 | Fresh referee for finite tapes and all grids | V12 | [V12_tapecheck_01](attempts/V12_tapecheck_01.md) | Accepted | Review tapes.md at e5922e0 against the frozen questions, the verified law assertions and primary sources. |
 | Navigation and reproducibility | H2 | [H2_coord_25](attempts/H2_coord_25.md) | Active | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
 | Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Active | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
+| Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Pending | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
 
 ### Decisions on partial and superseded routes
 
