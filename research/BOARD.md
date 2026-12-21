@@ -70,6 +70,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | I15 | Prove the high-order gap bound under uniform two-coordinate marginals and derive a finite tail bound for the L2-R regime. | Active | mask | [I15_mask_02](attempts/I15_mask_02.md) |
 | V6 | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. | Active | referee | [V6_referee_06](attempts/V6_referee_06.md) |
 | I16 | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. | Active | agree | [I16_agree_05](attempts/I16_agree_05.md) |
+| A10 | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. | Active | online | [A10_online_01](attempts/A10_online_01.md) |
 
 ## Research avenues
 
@@ -140,6 +141,7 @@ During research, add each distinct approach as it is identified, including those
 | Tail of multiple word intersections | I15 | [I15_mask_02](attempts/I15_mask_02.md) | Pending | Prove the high-order gap bound under uniform two-coordinate marginals and derive a finite tail bound for the L2-R regime. |
 | Fresh referee for certificates | V6 | [V6_referee_06](attempts/V6_referee_06.md) | Pending | Review certificates.md at b5db924 against Lean 119f6cb, the frozen problem and primary literature. |
 | Precision failure along both growth paths | I16 | [I16_agree_05](attempts/I16_agree_05.md) | Pending | Extend the exact scalar query lower bound to every n at least two and arbitrary sufficiently large M with shared overlap scale, then both growth paths. |
+| Independent online and quantization review | A10 | [A10_online_01](attempts/A10_online_01.md) | Pending | Reconstruct and challenge T11 one-sample optimizer, T12 discretization, and their links to T9 and T10. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
