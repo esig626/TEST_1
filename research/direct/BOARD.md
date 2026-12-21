@@ -71,6 +71,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D6-02](attempts/D6-02.md) | D6 | coordinator | 2026-12-22, fac19f7 | T3 repeat pending | Detached clean 4db1424, separate project build and replay staged. | fresh referee pending |
 | [D3-17](attempts/D3-17.md) | D3 | impossibility | 2026-12-22, 70e4349 | Pending | Audit the candidate graph gap of the fresh avenues reviewer, including a separate scalar verification and primary sources. | independent of D2-06 |
 | [D3-18](attempts/D3-18.md) | D3 | scope | 2026-12-22, a5ef7e7 | Pending | Review coefficient powering, digit recovery and hidden work of D1-09. | independent of coordinator |
+| [D2-07](attempts/D2-07.md) | D2 | avenues reviewer | 2026-12-22, c1ca790 | Pending | Check weighted L1 compression references and their possible analogue for forward order-two tests. Keep arbitrary changes after optimisation in scope. | pending separate review |
 
 ## Research avenues
 
