@@ -118,6 +118,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T36 | Prove explicit joint polynomial bounds for precision, queries, memory widths and work counters, separating the costs of external one-letter access. | Active | coord | [T36_coord_21](attempts/T36_coord_21.md) |
 | A21 | Challenge the radix schedule and polynomial claims of T35–36 including the distinction between modeled counters, external oracle costs and actual execution. | Active | costview | [A21_costview_01](attempts/A21_costview_01.md) |
 | A22 | Independently revisit the unsuccessful and partial avenues, search for missed methods and identify which requirements remain exposed after the later constructive work. | Active | avenues | [A22_avenues_01](attempts/A22_avenues_01.md) |
+| T37 | Count repeated prefix summands for the actual short-row selection, cap attempts on all paths and connect to the Resource draw schedule. | Active | scans | [T37_scans_01](attempts/T37_scans_01.md) |
 
 ## Research avenues
 
@@ -236,6 +237,7 @@ During research, add each distinct approach as it is identified, including those
 | Polynomial resource envelopes | T36 | [T36_coord_21](attempts/T36_coord_21.md) | Pending | Prove explicit joint polynomial bounds for precision, queries, memory widths and work counters, separating the costs of external one-letter access. |
 | Decoder and polynomial budget review | A21 | [A21_costview_01](attempts/A21_costview_01.md) | Pending | Challenge the radix schedule and polynomial claims of T35–36 including the distinction between modeled counters, external oracle costs and actual execution. |
 | Disposition of the early attempts | A22 | [A22_avenues_01](attempts/A22_avenues_01.md) | Pending | Independently revisit the unsuccessful and partial avenues, search for missed methods and identify which requirements remain exposed after the later constructive work. |
+| Arithmetic on short prefix rows | T37 | [T37_scans_01](attempts/T37_scans_01.md) | Pending | Count repeated prefix summands for the actual short-row selection, cap attempts on all paths and connect to the Resource draw schedule. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
