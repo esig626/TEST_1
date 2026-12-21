@@ -138,6 +138,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | W16 | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. | Active | coord | [W16_coord_27](attempts/W16_coord_27.md) |
 | W13 | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. | Active | ratepaper | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) |
 | W14 | Describe the active estimator, exact schedule, charged path, operand bounds, and arithmetic and storage model with explicit substitutions. | Active | executionpaper | [W14_executionpaper_01](attempts/W14_executionpaper_01.md) |
+| W15 | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. | Active | screenpaper | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) |
 
 ## Research avenues
 
@@ -276,6 +277,7 @@ During research, add each distinct approach as it is identified, including those
 | Integrated result and reading guide | W16 | [W16_coord_27](attempts/W16_coord_27.md) | Pending | Present the verified mathematical answer in one place and trace every statement to its proof and paper. Append new claims only after their first complete replay. |
 | Every limit set and exact finite tests | W13 | [W13_ratepaper_01](attempts/W13_ratepaper_01.md) | Pending | Write the interval classification for every limit on both grids and the all-orders equality tests, including the proof and effective scope. |
 | Arithmetic and one-observation cost | W14 | [W14_executionpaper_01](attempts/W14_executionpaper_01.md) | Pending | Describe the active estimator, exact schedule, charged path, operand bounds, and arithmetic and storage model with explicit substitutions. |
+| Unrestricted screening and simultaneous inference | W15 | [W15_screenpaper_01](attempts/W15_screenpaper_01.md) | Pending | Give the all-cell probability statements for actual completed outputs, scale promise and general pilot, precise finite limitations, asymptotic guarantees and costs. |
 
 ### Decisions on partial and superseded routes
 
