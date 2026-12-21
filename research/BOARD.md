@@ -42,6 +42,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Active | construct | [T8_construct_06](attempts/T8_construct_06.md) |
 | W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Active | coord | [W3_coord_03](attempts/W3_coord_03.md) |
 | V3 | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. | Active | referee | [V3_referee_03](attempts/V3_referee_03.md) |
+| I5 | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. | Active | construct | [I5_construct_07](attempts/I5_construct_07.md) |
 
 ## Research avenues
 
@@ -84,6 +85,7 @@ During research, add each distinct approach as it is identified, including those
 | Relative precision from rounding both ways | T8 | [T8_construct_06](attempts/T8_construct_06.md) | Pending | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². |
 | Identical table manuscript | W3 | [W3_coord_03](attempts/W3_coord_03.md) | Pending | Write and validate a manuscript covering I3-F,R,O,L only. |
 | Referee for matched tables | V3 | [V3_referee_03](attempts/V3_referee_03.md) | Pending | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. |
+| Quadratic obstruction for exact finite traces | I5 | [I5_construct_07](attempts/I5_construct_07.md) | Pending | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
