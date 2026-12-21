@@ -26,6 +26,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T4 | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. | Active | construct | [T4_construct_03](attempts/T4_construct_03.md) |
 | R1 | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. | Active | coord | [R1_coord_02](attempts/R1_coord_02.md) |
 | A3 | Audit T2 sampling, A2-G/R and I3. | Active | cost | [A3_cost_01](attempts/A3_cost_01.md) |
+| W1 | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. | Active | coord | [W1_coord_01](attempts/W1_coord_01.md) |
 
 ## Research avenues
 
@@ -52,6 +53,7 @@ During research, add each distinct approach as it is identified, including those
 | Finite-dimensional Fourier inversion | T4 | [T4_construct_03](attempts/T4_construct_03.md) | Pending | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. |
 | Countably many prescribed rates | R1 | [R1_coord_02](attempts/R1_coord_02.md) | Pending | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. |
 | Algorithmic and adversarial review | A3 | [A3_cost_01](attempts/A3_cost_01.md) | Pending | Audit T2 sampling, A2-G/R and I3. |
+| Verified starting theorem manuscript | W1 | [W1_coord_01](attempts/W1_coord_01.md) | Pending | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
