@@ -1,23 +1,19 @@
-# Research instructions for Codex
+# Codex instructions for direct mixture tensorisation
 
-When asked to begin or continue research, read the [original formulation](README.md), [frozen statement](Statement.lean), [research brief](research/BRIEF.md) and [shared board](research/BOARD.md). Follow the five stages in the brief. Claim work on the board and keep an [attempt record](research/attempts/TEMPLATE.md) for every approach, including failed ones.
+On `research/direct-mixture-tensorisation` there is one open problem. Prove or disprove tight tensorisation of [`Experiment.mixtureConverse`](Statement.lean#L87-L118) itself. Read the [active brief](research/direct/BRIEF.md), [shared board](research/direct/BOARD.md), [attempt template](research/direct/attempts/TEMPLATE.md) and [verification instructions](README.md#verification) before working.
 
-Preserve the files in [FROZEN.sha256](FROZEN.sha256), the checksum list and its integrity check. Put proofs in separate files importing `Statement`. Keep the original definition of $e_n^\star$ and the full optimisation in the mixture converse. Record unproved dependencies explicitly.
-
-Once authorised, start constructive work and the [independent impossibility investigation](research/BRIEF.md#independent-investigation-of-impossibility) in parallel with different agents. Use the same [four tests of tightness](research/BRIEF.md#four-tests-of-tightness) and [cost criteria](research/BRIEF.md#computational-usefulness) in both investigations. Neither team may audit its own claims.
+The earlier programme under `research/strong-converse` is Plan B. Its brief, board, verdicts and theorem checks are historical records. They confer no completion status here. Do not pursue substitute converses, unrelated results or a comparison through the minimax error. A method is in scope only when it acts directly on the frozen mixture problem.
 
 ## When a research run is authorised
 
-1. The coordinator checks the [verification setup](README.md#verification) and the latest board. Keep one shared copy of the board. Each agent submits a claim with its own attempt ID. The coordinator publishes each claim and its record together, one update at a time, before the attempt starts. A local copy on an isolated branch does not reserve work.
-2. Start T1 and I1 independently. Assign F1 to another agent when available. F1 has the [supplied proof](research/reference/mixture_proof.tex) as a starting point. T1 and I1 may explore conditional arguments while F1 is open. List any unproved dependencies explicitly.
-3. Before comparing conclusions, record the permitted inputs, the cost model, the growth law, the sequence of experiments and the exact test being considered. Match the scope of the positive and negative claims. An obstruction for one choice of summaries cannot rule out methods using richer inputs.
-4. Use separate files for each attempt. For every result record the exact theorem type, module, declaration, source revision and replication commands. Send it to an independent auditor. If a required review or check is unavailable, leave it pending and continue independent work.
-5. At each handover record the latest revision, open objections and next action on the board. On resumption, read the board and existing records before repeating any work.
+1. The coordinator checks the branch, frozen files and verification environment. Use the single active board. Publish each assignment and its attempt record together before work begins. Append the history of every attempt, including abandoned calculations and dead ends. Keep the mathematical labels `proved`, `sketch`, `heuristic` and `conjectural` separate from work status.
+2. Assign independent agents to the construction and its negation under the same quantifiers and permitted resources. An independent scope reviewer checks the proposed Lean formulation against the brief before it is used to judge either route. Preserve the original problem and record the agreed statement and revision on the board.
+3. Follow [all five stages](research/direct/BRIEF.md#research-procedure). No self audit. Check every claim independently, including literature and independent code for computational evidence. Only Lean verification, the transitive axiom audit and a successful independent Lean4Lean replay at the intended type qualify a proof or disproof as `proved`.
+4. Write only from verified results or explicitly certified numerical computations. Map every theorem to its Lean declaration. Each preprint needs a fresh context referee and a clean repeat of the checks by the coordinator.
+5. Enforce the [stopping rule](research/direct/BRIEF.md#persistence-and-closure). Do not settle for an easy comparison, a weak estimate, a failed method or an incomplete search. Continue all viable work on the direct problem. Before closure obtain an independent review for missed avenues and record the disposition of every avenue. Only a verified construction or a verified impossibility theorem covering the full target can close the problem.
 
-## When to continue
+## Repository boundaries
 
-Apply the [completion criteria](research/BRIEF.md#persistence-and-completion) throughout an authorised run. Treat a bound that meets only some requirements, a restricted counterexample or a proof of F1 alone as partial progress. Keep pursuing the outstanding requirements without waiting for another prompt. When a method fails, record the reason and pursue a materially different approach. The coordinator must review the [remaining avenues](research/BOARD.md#research-avenues) before reporting completion.
+Keep `main`, `research/strong-converse` and its existing review unchanged. Protect `Statement.lean`, all files listed in `FROZEN.sha256`, the checksum list and integrity checks. Put new formal work in `Statement/Direct/` importing `Statement`. Put new records, logs and manuscripts in `research/direct/`. Preserve the historical evidence. Do not weaken the target, add axioms or assume the desired decomposition through an input.
 
-If work is interrupted, leave the problem open and record exactly where to resume. A time limit, a lack of new ideas or a failed proof search gives no mathematical evidence of impossibility.
-
-Setting up or reviewing the repository does not start a research run.
+Preparing this branch does not start a research run. When the user starts or resumes research, continue from the [handover](research/direct/BOARD.md#handover).

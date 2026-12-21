@@ -1,0 +1,62 @@
+# Shared board for direct mixture tensorisation
+
+[Active brief](BRIEF.md) · [Frozen definition](../../Statement.lean#L87-L118) · [Attempt template](attempts/TEMPLATE.md) · [Verification](../../README.md#verification)
+
+**Open. Programme prepared for inspection.** No research run has started. The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
+
+## Claiming work
+
+Use this board on `research/direct-mixture-tensorisation`. Read the latest revision before claiming. Send the coordinator a work item, agent identity, proposed method and starting revision. The coordinator assigns a unique attempt ID, copies [the template](attempts/TEMPLATE.md) to `attempts/<ID>.md` and publishes the row and file together before the attempt starts. Serialise updates and retain other agents' entries. A private branch alone does not reserve work.
+
+Use one record for each distinct attempt, including audits and failed approaches. Append changes, objections, replies and handovers. Link the original attempt when reopening a question. Label each mathematical claim `proved`, `sketch`, `heuristic` or `conjectural`. Track assignment and review status separately. No agent reviews its own result.
+
+## Work available
+
+| Item | Task | Evidence needed | State |
+| --- | --- | --- | --- |
+| D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Unclaimed |
+| D1 | Construct a direct tensorisation of the full mixture | Derivation from the frozen constraint, tightness and complete cost accounting | Unclaimed |
+| D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Unclaimed |
+| D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | Awaiting claims |
+| D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | Awaiting claims |
+| D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Awaiting verification |
+| D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Awaiting manuscript |
+| D7 | Independently check for missed avenues and review the final scope | Disposition of every route and a verdict against the full brief | Open |
+
+At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the proposition and its negation aligned. Record any provisional assumptions until D0 is complete. Repeat D3 to D7 as new work appears.
+
+## Claims and attempts
+
+| ID and record | Work item | Agent | Date and base revision | Claim IDs and labels | State and next action | Independent reviewer |
+| --- | --- | --- | --- | --- | --- | --- |
+
+## Research avenues
+
+Keep this list open to new methods for the same mixture. Log every distinct route and its first loss. Each surviving route needs an owner and a next step. Do not mark a route settled merely because a related method failed.
+
+| Avenue | Question to settle | Status | Attempts, evidence and next step |
+| --- | --- | --- | --- |
+| Exact | Can the original constraint or its optimised value be expressed exactly through individual observations? | Open | D1 to identify the direct identity and show the dependence on $n$ |
+| Controlled approximation | Can the original optimised value be recovered to any requested relative accuracy at both endpoints? | Open | D1 to track errors through the full constraint and infimum |
+| Impossibility | Can both forms of direct tensorisation be ruled out under the same model? | Open | D2 to state the precise negation and test all permitted inputs |
+
+## Independent checks and manuscript register
+
+Add one row per claim or numerical result. Link referee reports and check logs at the recorded revision. Link all repeat runs and corrections. A manuscript may reference only verified mathematical results or explicitly certified computations.
+
+| Claim and attempt | Auditor and literature | Independent code and evidence | Lean module, declaration and revision | Axiom audit and both replays | Preprint and theorem number | Fresh referee | Coordinator repeat and verdict |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+
+## Closure review
+
+Follow the [persistence rule](BRIEF.md#persistence-and-closure). The coordinator keeps this review open until the record supports every item.
+
+- [ ] A fresh reviewer challenged common assumptions, checked the literature and recorded any overlooked avenues. Every one has been pursued or settled by a general result.
+- [ ] Every attempted route, including dead ends, has a linked record, a precise disposition and independent scrutiny.
+- [ ] An independent reviewer checked the formal claim against the original optimisation, direct derivation, accuracy and cost model. No substitute converse or narrower class was accepted.
+- [ ] A verified construction or a verified impossibility theorem meets the entire brief. Link the exact declaration and evidence.
+- [ ] Every manuscript has a theorem map, fresh referee decision, clean coordinator repeat and no unresolved objections.
+
+## Handover
+
+Prepared from `aa8db68`. The frozen files and Plan B are preserved. No attempt is claimed. On authorisation, check the frozen inputs and verification tools, publish the D0, D1 and D2 assignments and start the independent work. If interrupted, append the revision, owner, unresolved objections, viable routes and next concrete action here. Keep the problem open until the [closure conditions](BRIEF.md#persistence-and-closure) are met.
