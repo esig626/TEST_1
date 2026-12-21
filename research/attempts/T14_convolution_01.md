@@ -88,3 +88,7 @@ All declarations are under `MinimaxTesting.Convolution`. The toolchain and envir
 | Joint | [convolution](../../Statement/ConvolutionResult.lean#L10) | `2908eb5`, compiled |
 
 2026-12-21. All seven modules compiled with status 0 and no diagnostics on the final direct checks. The initial checks needed local repairs to a division-positivity lemma, a dependent conditional rewrite and finite-index equalities. No change to the mathematical claims resulted. Axiom audit, both replays and independent verdict are pending. No claims about executable time complexity enter the joint declaration. The next step is the coordinator's joint verification of `2908eb5` or a subsequent revision containing these sources, alongside [T16](T16_coord_11.md).
+
+## Joint verification on 2026-12-21
+
+**Proved for the mathematical assertions included in [`MinimaxTesting.computation`](../../Statement/Computation.lean#L87) and its [base types](../../Statement/ComputationBase.lean) at `4639118`.** Run `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` with the [pinned tools](../ENVIRONMENT.md). The [full log](../logs/computation-4639118.log) gives the exact revision, frozen hashes, axiom list `[propext, Classical.choice, Quot.sound]`, default kernel acceptance, independent replay of 54,626 declarations and exit 0. This supersedes the pending status for those claims only. Separate time estimates, independent diagnostic examples and conjectures do not acquire proof status. A fresh validation run is queued.

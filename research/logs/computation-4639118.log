@@ -1,0 +1,103 @@
+$ bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+46391183f3f36a29d6eaf2aac7d5a4d5a622d1634e93b7ec46aabc2cf3bf55a0
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5442/5448] Built Statement.PrefixLaw (10s)
+✔ [5444/5448] Built Statement.Convolution (6.4s)
+✔ [5446/5490] Built Statement.ConvolutionPrefix (5.9s)
+✔ [6623/6664] Built Statement.PushforwardGrid (6.9s)
+✔ [6625/6672] Built Statement.PrefixProduct (9.6s)
+✔ [6631/6672] Built Statement.Pushforward (9.2s)
+✔ [6632/6672] Built Statement.GainTest (7.8s)
+✔ [6633/6676] Built Statement.ConvolutionBackward (12s)
+✔ [6641/6676] Built Statement.GainRound (8.3s)
+✔ [6642/6680] Built Statement.ConvolutionTilt (9.8s)
+✔ [6646/6680] Built Statement.OnlineTransfer (8.4s)
+✔ [6647/6680] Built Statement.ConvolutionPair (10s)
+✔ [6650/6688] Built Statement.RandomLookup (9.1s)
+✔ [6652/6688] Built Statement.PairEstimate (9.1s)
+✔ [6654/6688] Built Statement.RandomRational (8.5s)
+✔ [6656/6688] Built Statement.RandomBlocks (9.2s)
+✔ [6658/6688] Built Statement.ConvolutionProposal (11s)
+✔ [6659/6692] Built Statement.ProposalLaw (7.9s)
+✔ [6661/6696] Built Statement.RoundedProposal (7.4s)
+✔ [6664/6696] Built Statement.RandomSampler (9.1s)
+✔ [6666/6700] Built Statement.GainInteger (16s)
+✔ [6667/6700] Built Statement.ConvolutionResult (7.3s)
+✔ [6668/6700] Built Statement.RepeatedSampling (8.1s)
+✔ [6671/6700] Built Statement.ProposalError (10s)
+✔ [6674/6700] Built Statement.RandomTree (9.2s)
+✔ [6675/6700] Built Statement.GainSize (9.2s)
+✔ [6677/6700] Built Statement.GainTransition (13s)
+✔ [6680/6706] Built Statement.SamplingRisk (9.6s)
+✔ [6682/6706] Built Statement.RandomResult (7.1s)
+✔ [6683/6706] Built Statement.GainAverage (13s)
+✔ [6685/6706] Built Statement.GainGuarantees (9.7s)
+✔ [6688/6706] Built Statement.Counts (9.0s)
+✔ [6689/6716] Built Statement.PairSampler (10s)
+✔ [6692/6716] Built Statement.CountsTable (8.0s)
+✔ [6693/6716] Built Statement.Sampling (10s)
+✔ [6694/6716] Built Statement.SamplingScale (9.8s)
+✔ [6696/6716] Built Statement.SamplingBits (7.8s)
+✔ [6700/6716] Built Statement.CountsTerminal (7.4s)
+✔ [6701/6716] Built Statement.CountsPrefix (10s)
+✔ [6702/6716] Built Statement.SamplingBudget (8.8s)
+✔ [6706/6716] Built Statement.CountsPool (8.0s)
+✔ [6707/6732] Built Statement.Arithmetic (8.2s)
+✔ [6710/6732] Built Statement.CountsBits (7.1s)
+✔ [6712/6738] Built Statement.Retention (7.8s)
+✔ [6714/6740] Built Statement.CountsRows (7.7s)
+✔ [6716/6740] Built Statement.AllCells (12s)
+✔ [6717/6740] Built Statement.CapSteps (7.7s)
+✔ [6720/6740] Built Statement.CountsResult (6.4s)
+✔ [6722/6740] Built Statement.CountsRounding (8.9s)
+✔ [6724/6740] Built Statement.AllCellsTests (11s)
+✔ [6725/6740] Built Statement.CapProposal (7.1s)
+✔ [6728/6740] Built Statement.CapRun (7.7s)
+✔ [6730/6740] Built Statement.CapBudget (6.0s)
+✔ [6732/6746] Built Statement.CapRows (5.0s)
+✔ [6734/6754] Built Statement.CapData (6.3s)
+✔ [6736/6754] Built Statement.FiniteBits (7.7s)
+✔ [6739/6768] Built Statement.AllCellsCoupling (8.1s)
+✔ [6741/6768] Built Statement.OutputLaw (6.2s)
+✔ [6742/6768] Built Statement.ComputationBase (11s)
+✔ [6743/6768] Built Statement.TapesRow (10s)
+✔ [6746/6768] Built Statement.AllCellsCouplingTests (6.4s)
+✔ [6749/6768] Built Statement.OutputDraw (6.4s)
+✔ [6751/6768] Built Statement.Tapes (9.6s)
+✔ [6753/6768] Built Statement.OutputRun (7.5s)
+✔ [6755/6768] Built Statement.OutputReport (7.8s)
+✔ [6757/6768] Built Statement.OutputCell (7.8s)
+✔ [6759/6768] Built Statement.BitRealization (7.5s)
+✔ [6761/6768] Built Statement.BitBack (8.7s)
+✔ [6763/6768] Built Statement.BitRun (7.4s)
+✔ [6765/6768] Built Statement.BitCell (7.0s)
+✔ [6767/6768] Built Statement.Computation (7.6s)
+Build completed successfully (6768 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.computation in Statement.Computation depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl Lean.Grind.Ring.OfSemiring.mul_helper: lean4lean took 1037
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.prodMk: lean4lean took 2605
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 2510
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1800
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 2240
+[anonymous]:thmDecl MeasureTheory.hasFDerivAt_convolution_right_with_param: lean4lean took 1647
+[anonymous]:thmDecl VectorFourier.hasFTaylorSeriesUpTo_fourierIntegral: lean4lean took 1422
+[anonymous]:thmDecl ContinuousLinearMap.norm_iteratedFDerivWithin_le_of_bilinear: lean4lean took 1017
+[anonymous]:thmDecl ContinuousMultilinearMap.hasFTaylorSeriesUpTo_iteratedFDeriv: lean4lean took 1483
+[anonymous]:thmDecl hasFTaylorSeriesUpToOn_pi: lean4lean took 1038
+[anonymous]:thmDecl VectorFourier.norm_iteratedFDeriv_fourierPowSMulRight: lean4lean took 1453
+[anonymous]:thmDecl VectorFourier.fourierIntegral_iteratedFDeriv: lean4lean took 1733
+[anonymous]:thmDecl VectorFourier.fourierPowSMulRight_iteratedFDeriv_fourierIntegral: lean4lean took 1140
+checked 54626 declarations
+Replayed MinimaxTesting.computation in both kernels. Audit its mathematical scope separately.
+exit=0

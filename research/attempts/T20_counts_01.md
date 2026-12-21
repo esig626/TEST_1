@@ -102,3 +102,7 @@ bash scripts/verify.sh theorem Statement.CountsRounding MinimaxTesting.Counts.ro
 ```
 
 The coordinator may include both propositions in a larger replay. Log the exact source, axiom list, kernel outputs, exit status and independent review when available. T20-W remains outside these checks. The next integration is T21's use of the integer totals in the adaptive sampler, including the zero-total branches and survival probability across the sequence of words.
+
+## Joint verification on 2026-12-21
+
+**Proved for the mathematical assertions included in [`MinimaxTesting.computation`](../../Statement/Computation.lean#L87) and its [base types](../../Statement/ComputationBase.lean) at `4639118`.** Run `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` with the [pinned tools](../ENVIRONMENT.md). The [full log](../logs/computation-4639118.log) gives the exact revision, frozen hashes, axiom list `[propext, Classical.choice, Quot.sound]`, default kernel acceptance, independent replay of 54,626 declarations and exit 0. This supersedes the pending status for those claims only. Separate time estimates, independent diagnostic examples and conjectures do not acquire proof status. A fresh validation run is queued.

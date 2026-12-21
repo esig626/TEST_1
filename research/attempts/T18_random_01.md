@@ -111,3 +111,7 @@ bash scripts/verify.sh theorem Statement.RandomResult MinimaxTesting.Random.guar
 ```
 
 The coordinator may also include the full proposition in a larger replay. Record the audit, transitive axioms, both kernel messages, log and exit code when available. T18-W remains outside the replay. The next integration step is to instantiate these subprobabilities along the T14 choices, account for the fresh adaptive draws in the optimizer and combine its good-event budget with the tree bound.
+
+## Joint verification on 2026-12-21
+
+**Proved for the mathematical assertions included in [`MinimaxTesting.computation`](../../Statement/Computation.lean#L87) and its [base types](../../Statement/ComputationBase.lean) at `4639118`.** Run `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` with the [pinned tools](../ENVIRONMENT.md). The [full log](../logs/computation-4639118.log) gives the exact revision, frozen hashes, axiom list `[propext, Classical.choice, Quot.sound]`, default kernel acceptance, independent replay of 54,626 declarations and exit 0. This supersedes the pending status for those claims only. Separate time estimates, independent diagnostic examples and conjectures do not acquire proof status. A fresh validation run is queued.

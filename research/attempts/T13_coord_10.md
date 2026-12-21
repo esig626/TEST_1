@@ -31,3 +31,7 @@ This does not prove a risk comparison by itself. Test 1, upper and lower limits 
 ## Verification and outcome
 
 Exact statements under `MinimaxTesting.Prefix` are [mass_bounds, law and law_error](../../Statement/PrefixLaw.lean) at `e9fa8d9` with import-only update `e6d5475`, and [perturb and prefix_error](../../Statement/PrefixProduct.lean) at `807b689`. Compiled on the [pinned toolchain](../ENVIRONMENT.md). [A12](A12_sampling_01.md) independently checked errors including decreasing replies, with exact diagnostic code. Await joint verification of T13–16 via `bash scripts/verify.sh theorem Statement.Sampling MinimaxTesting.sampling`. No axiom or replay verdict yet.
+
+## Joint verification on 2026-12-21
+
+**Proved for the mathematical assertions included in [`MinimaxTesting.computation`](../../Statement/Computation.lean#L87) and its [base types](../../Statement/ComputationBase.lean) at `4639118`.** Run `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` with the [pinned tools](../ENVIRONMENT.md). The [full log](../logs/computation-4639118.log) gives the exact revision, frozen hashes, axiom list `[propext, Classical.choice, Quot.sound]`, default kernel acceptance, independent replay of 54,626 declarations and exit 0. This supersedes the pending status for those claims only. Separate time estimates, independent diagnostic examples and conjectures do not acquire proof status. A fresh validation run is queued.

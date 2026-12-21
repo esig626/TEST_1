@@ -102,3 +102,7 @@ Record independent derivation, transitive axioms, both checker results, log and 
 ## Handover
 
 The coordinator is instantiating [T25-T](../../Statement/Tapes.lean#L59) with the concrete sampler. For each positive row use [T21's tape identity](../../Statement/CapRows.lean) to relate the retained weight to the actual branch count. Handle zero-mass branches explicitly. Then compare the resulting terminal law to [T24](T24_coord_15.md). Keep the construction cost and any implementation of the prefix oracle separate from the abstract tape theorem.
+
+## Joint verification on 2026-12-21
+
+**Proved for the mathematical assertions included in [`MinimaxTesting.computation`](../../Statement/Computation.lean#L87) and its [base types](../../Statement/ComputationBase.lean) at `4639118`.** Run `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` with the [pinned tools](../ENVIRONMENT.md). The [full log](../logs/computation-4639118.log) gives the exact revision, frozen hashes, axiom list `[propext, Classical.choice, Quot.sound]`, default kernel acceptance, independent replay of 54,626 declarations and exit 0. This supersedes the pending status for those claims only. Separate time estimates, independent diagnostic examples and conjectures do not acquire proof status. A fresh validation run is queued.

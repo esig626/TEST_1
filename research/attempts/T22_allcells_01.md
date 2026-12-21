@@ -76,3 +76,7 @@ The coordinator published the claim at `78d3c3b`. The initial compile of the tel
 ## Outcome
 
 The result applies to a supplied joint probability space with the specified failure probabilities. No construction of the coupled adaptive tapes, equivalence to the capped recursion, or executable complexity bound is claimed here. A separate application must establish those inputs. No obstruction to other methods is asserted.
+
+## Joint verification on 2026-12-21
+
+**Proved for the mathematical assertions included in [`MinimaxTesting.computation`](../../Statement/Computation.lean#L87) and its [base types](../../Statement/ComputationBase.lean) at `4639118`.** Run `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` with the [pinned tools](../ENVIRONMENT.md). The [full log](../logs/computation-4639118.log) gives the exact revision, frozen hashes, axiom list `[propext, Classical.choice, Quot.sound]`, default kernel acceptance, independent replay of 54,626 declarations and exit 0. This supersedes the pending status for those claims only. Separate time estimates, independent diagnostic examples and conjectures do not acquire proof status. A fresh validation run is queued.
