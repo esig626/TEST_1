@@ -43,6 +43,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | Pending | Control forward tails at boundary weights with order slack. Seek certified termination for D1-03. | pending separate D3 |
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | Pending | Test D2-02 under convergence of joint data and all one-observation pair moments. Seek continuity or a surviving obstruction. | pending D3 |
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | Pending | Check the exact Lean type and derivation for D4-01 and D1-02 at 82dd235. Challenge hidden computations in the inverse and cost. | independent review of T1 |
+| [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | Pending | Rederive J1–4 from D2-02 and check numerical side conditions by integer arithmetic. | independent of D2 |
 
 ## Research avenues
 
