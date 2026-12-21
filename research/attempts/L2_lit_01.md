@@ -143,3 +143,43 @@ Requested via the coordinator. A fresh auditor should challenge the truncation c
 | Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
 | --- | --- | --- | --- | --- | --- |
 | L2-H/C/S/D | No declarations yet. Mathematical quantifiers above. | Pending | Lean 4.37.0-rc1 per project. No command run. | Pending | Pending |
+
+## Extension to relative approximation
+
+| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
+| --- | --- | --- | --- | --- |
+| L2-R | For every fixed $A>0$ there exists $\epsilon_A>0$ such that for every $n\ge2$ and all sufficiently large $M$, at most $M^A$ adaptive deterministic queries cannot uniformly achieve relative error $\epsilon_A$ for $T$ or separately $E$. Both candidates share a positive overlap scale $b=O(\log M)$ and a risk lower bound with $O(n\log M)$ bits. | sketch | Change the rate of nonblanks and retain two-position marginals | L2-H/C/S with fixed $t$ |
+| L2-B | If indicators of agreement on the active word positions are $t$-wise independent Bernoulli variables of common success probability $p$, with $t\ge4$, agreement count $K$ and mean $\lambda\le1$, then the relative deviation of $\mathbb E(K-1_{K>0})$ from the fully independent value is at most $12/t!$ when the independent value is positive. | sketch | Alternating bounds below | Elementary inclusion-exclusion |
+
+### L2-R. Isolating two informative observations
+
+After L2-D the obstruction to relative precision was that blanks dominated the risk. To change this, keep $q$ as in L2-S but fix an integer $t>\max(40,32A+8)$ independent of $q$. All inequalities of L2-C hold eventually with this choice as well, since they only used $t\ge2$, $t^2/q\to0$ and $t=o(\log q)$. Include in the matched span $H$ every indicator fixing two word positions to given symbols. This costs at most $q^4$ additional dimensions, so $k\le 1+M^A+q^4\le q^{t/4}$ eventually, since $M<(2q)^8$. Use L2-H with the same $\eta$ and $c$ as before. The law $P$ thus matches all two-position marginals of $U$ exactly, including each individual position.
+
+Use the same translated-mask experiment, now with
+$$L=q^2\lfloor\sqrt q\rfloor,\qquad \rho=L/(n+L),\qquad B_l=\binom nl\rho^l(1-\rho)^{n-l}.$$
+The formula of L2-S holds at this $\rho$ by the identical conditional calculation. The blank mass is at least $1/(1+L)$, a shared lower bound on every one-observation overlap. The blank-only event gives $E\ge(1-1/M)(1+L)^{-n}$, so a shared dyadic lower bound uses $O(n\log M)$ bits. Neither scale need depend on which of $U,P$ was chosen.
+
+Normalize $T$ or $E$ by dividing by $B_2/q^2$. The contribution at $l=2$ is exactly $\mathbb E[K-K^a]$ or its maximum-norm counterpart. Both laws have $\mathbb E K=1$. Thus for $E$ this contribution equals $\Pr(K=0)$, and for $T$ it differs from that probability by at most $q^a-1$. The contribution for $U$ tends to $e^{-1}$ and for $P$ differs from it by at least $1/(8t!)$ for large $q$, as in L2-D. Both contributions lie in $[0,1]$.
+
+The other terms are negligible uniformly in $n$. The binomial ratios satisfy
+$$B_1/B_2=2n/((n-1)L)\le4/L,\quad B_0/B_2\le4/L^2,\quad
+B_l/B_2\le 2L^{l-2}/l!\quad(l\ge3).$$
+For either word law the expected number of agreeing pairs of positions among $l$ independent words equals
+$$\mathbb E\binom{K_l}2=\binom q2 q^{2-2l}.$$
+This follows by summing the $l$th powers of the $q^2$ two-position symbol probabilities for each pair of positions. For nonnegative integer $k$, both $k-k^a$ and $k-1_{k>0}$ lie between zero and $\binom k2$. Hence after normalization the entire contribution outside $l=2$ is nonnegative and at most
+$$4q^2(1/L+1/L^2)+\sum_{l=3}^n (L/q^3)^{l-2}/l!=O(q^{-1/2}).$$
+This includes $n=2$ with no upper tail. It is eventually below $1/(16t!)$. Each normalized score is at most two and the normalized difference is at least $1/(16t!)$. Identical answers cannot achieve even the fixed relative accuracy $\epsilon_A=1/(128t!)$, since the sum of the two allowed normalized errors is at most $4\epsilon_A$. This also applies to one-sided relative guarantees of the same size. Constants depend on $A$, and this dependence is essential to the argument.
+
+Thus no fixed polynomial in $n,M,b$ and the bits in the supplied scale can ensure relative error tending to zero on every array in either regime. For such a polynomial, choose $A$ absorbing its degree along the path, where $n=O_\gamma(M)$, then fix $t$ and the pair of arrays cellwise. At each cell one of the two candidates violates the relative tolerance. Taking that candidate in each cell gives one failing array. Likewise a deterministic scheme with polynomial query bound in those arguments and $1/\epsilon$ for all requested relative tolerances would have an exponent independent of fixed $\epsilon$. Choose $A$ strictly larger than that exponent along the path and then set $\epsilon=\epsilon_A$. Any fixed coefficient depending on $\epsilon_A$ is absorbed eventually. The same contradiction holds already at $n=2$. This does not exclude algorithms whose polynomial degree depends on a fixed tolerance.
+
+**Four tests and growth for L2-R.** Both candidates have $E,T=\Theta_t(B_2/q^2)$ by the same estimates and the code probability formula. For the lower bound, the code probability differs from the uniform one by at most $2/t!$ for large $q$ by the alternating remainder and the explicit collision term. Since
+$$B_2=\frac{n-1}{2n}L^2(1+L/n)^{-n},$$
+both risks tend to zero for every positive rate. On exponential paths $\log(1+L/n)\to\infty$ and $\log(L^2/q^2)/n$ stays bounded, so both lower and upper error exponents are infinite. On linear paths $L=\Theta_\gamma(n^{5/16})$, $n\log(1+L/n)\sim L$, and both error exponents vanish. All success exponents vanish. All positive rates are reliable and none are strong-converse rates, including any positive boundary. F1 gives these same conclusions for the full mixture. The query lower bound for any prescribed polynomial degree on these cells uses scale $b=O_\gamma(n)$ in the exponential regime and $b=O_\gamma(\log n)$ in the linear regime. Corresponding risk-scale bit counts are $O_\gamma(n^2)$ and $O_\gamma(n\log n)$. Optimization, arithmetic and memory are still free. L2-R does not force incompatible answers to the finite square-root comparison and it gives no discrepancy for either exponent or rate-set test.
+
+### L2-B. Why a larger collision atom alone does not give a finite comparison obstruction
+
+For $m$ positions and agreement indicators with the claimed $t$-wise independence, $\mathbb E\binom Kj=\binom mj p^j$ for $j\le t$. The alternating truncations of inclusion-exclusion for $K=0$ at orders $t-1$ and $t$ give common upper and lower bounds of width at most $\lambda^t/t!$ for both laws. This follows pointwise from $\sum_{j=0}^u(-1)^j\binom kj=(-1)^u\binom{k-1}u$ when $k>0$. Since both means agree, the same bound applies to the difference in $\mathbb E(K-1_{K>0})$. At $m\ge2$ and $0<\lambda\le1$, the independent value is at least the probability of exactly two agreements, $\binom m2 p^2(1-p)^{m-2}\ge\lambda^2/12$. Indeed $(1-p)^{m-2}\ge(1-1/m)^{m-2}\ge e^{-1}$ and $(m-1)/(2m)\ge1/4$. The stated relative bound follows. When $m<t$ the laws already agree. Any identical extreme tail added to both laws only dilutes this relative effect. A different construction could change the common factorial moments away from the binomial ones. This calculation does not exclude that possibility.
+
+## Outcome
+
+The L2-H/C/S/D and L2-R/B claims are unverified sketches, pending independent review, Lean types, proof, axiom audit and replay. No computational experiment is claimed. The original four tests remain open for deterministic evaluation with an explicit overlap scale. The lower bound is specific to the actual precision of the power or risk estimate. A coarser one-sided certificate can meet the tests without converging in relative error. A distinct next step is to replace the binomial reference agreement counts by a correlated family with a broad distribution of intersection sizes, while retaining a small second-moment discrepancy for every unary test. The first check is whether the hidden-law perturbation can change the ratio of the two expected excess counts by more than two. The whole distinction must survive optimization and the same positive scale. Refer to the [shared board](../BOARD.md) for audits and subsequent attempts.
