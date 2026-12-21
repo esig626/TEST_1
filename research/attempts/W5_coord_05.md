@@ -18,4 +18,4 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-Fresh context referee [V5](V5_referee_05.md) accepted the revised manuscript at `8bd6b0e` after four corrections. Independent clean rerun at `2c59026` pending.
+Fresh context referee [V5](V5_referee_05.md) accepted the revised manuscript at `8bd6b0e` after four corrections. The independent [clean rerun](../logs/clean-precision-2c59026.log) at `2c59026` passed on 2026-12-21 with 28,011 declarations, only the three permitted axioms, both kernels and status 0. W5 validated.

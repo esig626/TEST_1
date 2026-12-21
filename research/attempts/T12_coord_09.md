@@ -33,3 +33,8 @@ For $c x_i\le y_i+\delta$, $c,\delta\ge0$, use the supporting vector for the nor
 ## Verification
 
 [A10](A10_online_01.md) reviewed [DensityBounds](../../Statement/DensityBounds.lean) at `56ff11d`, [DensityGrid](../../Statement/DensityGrid.lean) at `74592b9`, [DensityIntegral](../../Statement/DensityIntegral.lean) at `d4a08cd` and [GridBudget](../../Statement/GridBudget.lean) at `416f96d`. The [combined type](../../Statement/Streaming.lean) at `b7dd371` compiles and is queued for `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming`. Arithmetic and sampler complexity are separate.
+
+
+## Streaming replay update
+
+2026-12-21. **Proved in the exact joint scope.** This supersedes pending status for the corresponding conjuncts in [MinimaxTesting.streaming](../../Statement/Streaming.lean) at `e6d5475`. The [complete log](../logs/streaming-e6d5475.log) records `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming` on the [pinned setup](../ENVIRONMENT.md), propext, Classical.choice and Quot.sound, Lean acceptance, Lean4Lean replay of 53,559 declarations and exit 0. See [W9](W9_optimizer_01.md) for the declaration map. No promotion of informal complexity estimates, executable sampling statements or stronger standalone helper types. The first build failed before audit, as documented in [H1](H1_coord_12.md).

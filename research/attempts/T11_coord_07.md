@@ -32,3 +32,8 @@ For positive integer $Q=1/\eta$ and rational failure budget $0<\xi<1$, use the l
 ## Audit and verification
 
 [A10](A10_online_01.md) assigned. Development compilation on the pinned environment succeeded at `c812568`. The [joint type](../../Statement/OnlineOptimizer.lean#L10-L23) is `MinimaxTesting.MW.online`, with dependencies [OnlineStep](../../Statement/OnlineStep.lean) and [OnlineTail](../../Statement/OnlineTail.lean). Pending `bash scripts/verify.sh theorem Statement.OnlineOptimizer MinimaxTesting.MW.online` or an exact joint replay including this type. The implementation costs require separate formalization.
+
+
+## Streaming replay update
+
+2026-12-21. **Proved in the exact joint scope.** This supersedes pending status for the corresponding conjuncts in [MinimaxTesting.streaming](../../Statement/Streaming.lean) at `e6d5475`. The [complete log](../logs/streaming-e6d5475.log) records `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming` on the [pinned setup](../ENVIRONMENT.md), propext, Classical.choice and Quot.sound, Lean acceptance, Lean4Lean replay of 53,559 declarations and exit 0. See [W9](W9_optimizer_01.md) for the declaration map. No promotion of informal complexity estimates, executable sampling statements or stronger standalone helper types. The first build failed before audit, as documented in [H1](H1_coord_12.md).

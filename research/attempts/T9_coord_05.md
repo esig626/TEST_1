@@ -35,3 +35,8 @@ The formalized identities concern a prospective proposal of density $H/A$ when $
 ## Verification and audit
 
 [A7](A7_scope_01.md) reconstructed the bounds and checked the revised interpretation. Both modules passed direct compilation in the [pinned environment](../ENVIRONMENT.md). The exact [joint declaration](../../Statement/ProposalPrecision.lean#L41) is `MinimaxTesting.Experiment.proposal`. Run `bash scripts/verify.sh theorem Statement.ProposalPrecision MinimaxTesting.Experiment.proposal`. Axiom audit and independent replay pending. No numerical evidence is used.
+
+
+## Streaming replay update
+
+2026-12-21. **Proved in the exact joint scope.** This supersedes pending status for the corresponding conjuncts in [MinimaxTesting.streaming](../../Statement/Streaming.lean) at `e6d5475`. The [complete log](../logs/streaming-e6d5475.log) records `bash scripts/verify.sh theorem Statement.Streaming MinimaxTesting.streaming` on the [pinned setup](../ENVIRONMENT.md), propext, Classical.choice and Quot.sound, Lean acceptance, Lean4Lean replay of 53,559 declarations and exit 0. See [W9](W9_optimizer_01.md) for the declaration map. No promotion of informal complexity estimates, executable sampling statements or stronger standalone helper types. The first build failed before audit, as documented in [H1](H1_coord_12.md).
