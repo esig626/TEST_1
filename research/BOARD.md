@@ -89,6 +89,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T19 | Give polynomial integer choices of the grid, prefix precision, rational gain resolution and optimizer horizon for a stated positive scale. Combine T13–17 and one-letter overlap. | Active | coord | [T19_coord_13](attempts/T19_coord_13.md) |
 | A13 | Check the conjunction at 4553e73, final sampling bound at bcc3188, T17 gains and T18 exact bits. Independently reproduce proofs and diagnostic examples and identify remaining cost gaps. | Active | arithmetic | [A13_arithmetic_01](attempts/A13_arithmetic_01.md) |
 | T20 | Show that the corrected dyadic replies and rational grid give a common integer denominator and finite numerator bounds for every choice in the two-coordinate sampler. | Active | counts | [T20_counts_01](attempts/T20_counts_01.md) |
+| T21 | Compose bounded rejection primitives with the actual tilted proposal and the optimizer, explicitly controlling the probability of rejected draws and bad outputs. | Active | coord | [T21_coord_14](attempts/T21_coord_14.md) |
 
 ## Research avenues
 
@@ -178,6 +179,7 @@ During research, add each distinct approach as it is identified, including those
 | Explicit sampling budgets | T19 | [T19_coord_13](attempts/T19_coord_13.md) | Pending | Give polynomial integer choices of the grid, prefix precision, rational gain resolution and optimizer horizon for a stated positive scale. Combine T13–17 and one-letter overlap. |
 | Independent estimator and arithmetic audit | A13 | [A13_arithmetic_01](attempts/A13_arithmetic_01.md) | Pending | Check the conjunction at 4553e73, final sampling bound at bcc3188, T17 gains and T18 exact bits. Independently reproduce proofs and diagnostic examples and identify remaining cost gaps. |
 | Integer weights for tilted sampling | T20 | [T20_counts_01](attempts/T20_counts_01.md) | Pending | Show that the corrected dyadic replies and rational grid give a common integer denominator and finite numerator bounds for every choice in the two-coordinate sampler. |
+| Finite random-bit probability of error | T21 | [T21_coord_14](attempts/T21_coord_14.md) | Pending | Compose bounded rejection primitives with the actual tilted proposal and the optimizer, explicitly controlling the probability of rejected draws and bad outputs. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
