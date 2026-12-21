@@ -211,3 +211,54 @@ The separate [truncation lemma](../../Statement/PositiveCorrectionBasis.lean#L12
 | --- | --- | --- | --- | --- | --- |
 | I8-P | [positive_correction](../../Statement/PositiveCorrection.lean#L64-L70) | `b5540f9` | PositiveCorrection | Correction.positive_correction | Pending |
 | I8 truncation | [truncate](../../Statement/PositiveCorrectionBasis.lean#L129-L133) | `74000b5` | PositiveCorrectionBasis | Correction.truncate | Pending |
+
+## Final follow-ups at `d62627a`
+
+**A7-I8V, sketch.** The [selection and variance correction module](../../Statement/PositiveCorrectionVariance.lean) now addresses the averaging step for **finite** random families. For fixed $T$ and $H$ take the image of $h\mapsto 1_T\sqrt U\,h$ in ordinary Euclidean space. Its dimension $d$ is at most $k=\dim H$. The vector with entries $(D_i-U)/\sqrt U$ represents the discrepancy on this image. The expected squared length of its projection is at most $d\delta$ by summing the second-moment hypothesis over an orthonormal basis divided coordinatewise by $\sqrt U$. Therefore one index with positive weight has squared projection length at most $k\delta$, simultaneously controlling all $h\in H$ by Cauchy–Schwarz. Rank zero after restriction is harmless. Normalization of $U,D_i$ is unnecessary for this selection alone.
+
+For the correction theorem, $U,D_i$ must be probabilities and $U$ strictly positive. The hypothesis is a second moment about $U$ for **every** test, without a separate unbiasedness assumption. It would be insufficient to bound only variance about the family's own mean. Truncation and selection bound the squared discrepancy by $k^2(\delta/\eta)(U|h|)^2$, yielding $c=k\sqrt{\delta/\eta}$ and then the TV estimate $(\eta+2c)/(1+c)$. At $\delta=0$, applying the premise to point indicators forces every positive-weight candidate to equal $U$. As before, the selected candidate can depend on $H$. This is the finite-family L2-H implication with a stronger denominator. Establishing the premise for random permutations remains separate.
+
+**A7-I9, sketch.** [Agreement](../../Statement/Agreement.lean) uses [Matches](../../Statement/Agreement.lean#L21-L29) through the stated index inclusive. The zeroth moment is total mass one. The first set of weights $p$ may be signed. For $1\le t\le q$ with support in $\{0,\ldots,t-1,q\}$, the $t$th binomial moment forces the total weight at $q$ to equal $q^{-t}$. For an independent derivation interpolate the zero indicator on $0,\ldots,t-1$ by $L(k)=\prod_{i=1}^{t-1}(1-k/i)$. Its expansion in the binomial basis has coefficients $(-1)^j$ for $0\le j<t$ by evaluation on these $t$ points. For $k>0$ it equals $(-1)^{t-1}\binom{k-1}{t-1}$. This yields exactly the correction sign in `mass_formula`, including $t=1$ and $t=q$.
+
+For any nonnegative integer $k$, put $R(0)=0$ and $R(k)=\binom{k-1}{t-1}$ otherwise. Then
+$$\binom kt-\binom{k}{t+1}\le R(k)\le\binom kt.$$
+Indeed for $k>0$ the difference $\binom kt-R(k)=\binom{k-1}t$ is bounded by $\binom{k}{t+1}$. The second weights $u$ are nonnegative with one additional moment, and their count $J$ may exceed $q$. Writing $a_j=\binom qj/q^j$ as before, the signed gap $(-1)^t(u[J=0]-p[K=0])$ lies between $a_t-a_{t+1}-(t/q)a_t$ and $a_t-(t/q)a_t$. For $t\ge2$ and $q\ge4t^2$, $a_{t+1}\le a_t/3$, $t/q\le1/4$, and $3/4\le t!a_t\le1$ by the product bound $(1-t/q)^t\ge1-t^2/q$. The lower constant is therefore at least $(3/4)(1-1/3-1/4)=5/16>1/4$. No word law is asserted to exist by these two declarations. The moment equations are standard, see [Prékopa, Vizvári, Regős and Gao, equation (1)](https://rutcor.rutgers.edu/~prekopa/04.pdf#page=4). The support-specific correction also agrees with the MDS enumerator checked above.
+
+**Boundary diagnostic.** Solving the triangular moment systems directly for $q=4t^2$, with a reference atom at $q+1$, tests the absence of a support assumption on $J$. Output gives $t,q$, the collision mass and the signed gap multiplied by $t!$. Python 3.14.10, exit 0.
+
+```sh
+python3 - <<'PY'
+from fractions import Fraction as F
+from math import factorial, comb
+def solve(q,t,m):
+    a=[F(comb(q,j),q**j) for j in range(t+1)]
+    w={m:a[t]/comb(m,t)}
+    for j in reversed(range(t)):
+        w[j]=a[j]-sum(p*comb(h,j) for h,p in w.items())
+    assert min(w.values())>=0
+    assert all(sum(p*comb(h,j) for h,p in w.items())==a[j] for j in range(t+1))
+    return w
+for t in (2,3,4):
+    q=4*t*t
+    p=solve(q,t,q)
+    u=solve(q,t+1,q+1)
+    z=(-1)**t*factorial(t)*(u[0]-p[0])
+    assert F(1,4)<=z<=1
+    print(t,q,p[q],z)
+PY
+```
+
+```text
+2 16 1/256 105/136
+3 36 1/46656 6545/7992
+4 64 1/16777216 357399/425984
+```
+
+| Claim | Exact type | Revision | X | Y | Log and status at audit |
+| --- | --- | --- | --- | --- | --- |
+| I8 selection | [select_member](../../Statement/PositiveCorrectionVariance.lean#L65-L72) | `d62627a` | PositiveCorrectionVariance | Correction.select_member | Pending |
+| I8-H | [variance_correction](../../Statement/PositiveCorrectionVariance.lean#L116-L126) | `d62627a` | PositiveCorrectionVariance | Correction.variance_correction | Pending |
+| I9 collision and zero masses | [mass_formula](../../Statement/Agreement.lean#L88-L93) | `d62627a` | Agreement | Agreement.mass_formula | Pending |
+| I9 gap | [count_separation](../../Statement/Agreement.lean#L189-L194) | `d62627a` | Agreement | Agreement.count_separation | Pending |
+
+I found no unresolved mathematical objection to these types. [T9](T9_coord_05.md) at `cbfd7de` now explicitly separates the original T2 constants and the compatible variant. Further work on the word laws, permutation discrepancies, translated-mask reduction and algorithmic conclusion requires its own audit and verification. The four-test computational question remains open.
