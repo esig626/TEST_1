@@ -1,0 +1,41 @@
+$ bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+01d1a31912cdc900ff6f8273a8f94041d87ea8f5db9fff3035515855ced43e8c
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [5440/5456] Replayed Statement.PowerScalar
+warning: Statement/PowerScalar.lean: imports `Mathlib.Analysis.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+[Excerpt. The full unmodified output is in clean-synthesis-01d1a31.log.gz. SHA-256 after decompression follows.]
+0a892e581fca7412eda289d4d84e1cb0be30fb2b0c6056325412cb046d206bc3
+[End of excerpt notice. Audit and replay messages follow.]
+Build completed successfully (6570 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.FourierTests.synthesis in Statement.Synthesis depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_1: lean4lean took 1578
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_2: lean4lean took 1472
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.prodMk: lean4lean took 1169
+[anonymous]:thmDecl _private.Mathlib.Analysis.Calculus.ContDiff.FaaDiBruno.0.faaDiBruno_aux1: lean4lean took 1042
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 3318
+[anonymous]:thmDecl analyticOn_taylorComp: lean4lean took 1131
+[anonymous]:thmDecl fderiv_iteratedFDeriv: lean4lean took 1046
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1609
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 1960
+[anonymous]:thmDecl MeasureTheory.hasFDerivAt_convolution_right_with_param: lean4lean took 1460
+[anonymous]:thmDecl VectorFourier.hasFTaylorSeriesUpTo_fourierIntegral: lean4lean took 1723
+[anonymous]:thmDecl iteratedFDerivWithin_succ_apply_right: lean4lean took 1176
+[anonymous]:thmDecl ContinuousLinearMap.norm_iteratedFDerivWithin_le_of_bilinear: lean4lean took 1360
+[anonymous]:thmDecl ContinuousMultilinearMap.hasFTaylorSeriesUpTo_iteratedFDeriv: lean4lean took 1614
+[anonymous]:thmDecl VectorFourier.norm_iteratedFDeriv_fourierPowSMulRight: lean4lean took 1853
+[anonymous]:thmDecl VectorFourier.fourierIntegral_iteratedFDeriv: lean4lean took 1996
+[anonymous]:thmDecl VectorFourier.fourierPowSMulRight_iteratedFDeriv_fourierIntegral: lean4lean took 1343
+checked 53521 declarations
+Replayed MinimaxTesting.FourierTests.synthesis in both kernels. Audit its mathematical scope separately.
+exit=0

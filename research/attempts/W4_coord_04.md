@@ -18,4 +18,4 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-The [fresh review](V4_referee_04.md) accepted `c0917dd` after clarifying intermediate limits for growing label counts, the scope of integration, the majorant and qualified names. Independent clean rerun at `01d1a31` pending. The initial replay at that revision had only an unrelated untracked precision source and an audit note. No frozen or supporting Lean module had uncommitted changes.
+The [fresh review](V4_referee_04.md) accepted `c0917dd` after clarifying intermediate limits for growing label counts, the scope of integration, the majorant and qualified names. The independent [clean repeat](../logs/clean-synthesis-01d1a31.log) at `01d1a31` passed on 2026-12-21 with the three permitted axioms, both kernel replays, 53,521 declarations and status 0. The [complete output](../logs/clean-synthesis-01d1a31.log.gz) was compressed losslessly and compared byte for byte. W4 validated. The initial replay at that revision had only an unrelated untracked precision source and an audit note. No frozen or supporting Lean module had uncommitted changes.
