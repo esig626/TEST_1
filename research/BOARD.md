@@ -58,7 +58,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T10 | Prove a finite regret inequality and an explicit optimization guarantee for normalized scores with nonnegative supporting vectors. Track gradient precision and work. | Active | coord | [T10_coord_06](attempts/T10_coord_06.md) |
 | V5 | Fresh review of precision.md at cce7e0a against 2c59026 and primary literature. | Accepted | referee | [V5_referee_05](attempts/V5_referee_05.md) |
 | I10 | Bound the second moment of linear queries on permuted polynomial words via centered coordinate projections and subset probabilities. | Active | agree | [I10_agree_02](attempts/I10_agree_02.md) |
-| A8 | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. | Active | methods | [A8_methods_01](attempts/A8_methods_01.md) |
+| A8 | Audit I9 field realization and T10 multiplicative weights, followed by I10 variance and T10 supporting vectors. | Review recorded | methods | [A8_methods_01](attempts/A8_methods_01.md) |
 | I11 | Prove the finite transitive mask part of L2-S for the unrestricted risk and optimized score, including uniform optimality. | Active | mask | [I11_mask_01](attempts/I11_mask_01.md) |
 | T11 | Bound the error probability for one proposal vector per iteration by pathwise regret and elementary finite martingale moments. | Active | coord | [T11_coord_07](attempts/T11_coord_07.md) |
 | I12 | Seek incompatible coarse finite answers under deterministic exact unary queries with a shared positive scale by altering low-order agreement moments. | Active | coord | [I12_coord_08](attempts/I12_coord_08.md) |
@@ -163,6 +163,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I4 at `f9dc391` | proved | [A5](attempts/A5_oracle_01.md) | No objection in stated model | See A5 | [Both kernels](logs/precision-2c59026.log) | Finite additive tolerances only |
 | I5–7 through `1d50900` | sketch | [A6](attempts/A6_exact_01.md) | Clarifications accepted | See A6 | Pending | Exact adaptive queries |
 | L2, R2, T9, I8 | sketch | [A7](attempts/A7_scope_01.md) | Scope reviewed | See audit | Pending | Open |
+| I9, T10 | sketch | [A8](attempts/A8_methods_01.md) | No open objection to the stated scope | Exact rational checks | Pending | I10 and T11 require separate audits |
 
 ## Handover
 
@@ -175,13 +176,13 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat pending. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
 | C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Replaying `MinimaxTesting.Experiment.certified` at `18ee791` |
-| I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Replay with R2 using `MinimaxTesting.rateAndOracle` at `4a2bb88`. |
+| I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | A6 accepted. Replay with R2 using `MinimaxTesting.rateAndOracle` at `f2b5fa1` using source `4a2bb88`. |
 | L2, I8, I9 | [L2](attempts/L2_lit_01.md) at `9ce2a7c` | Coarse guarantees survive the proposed deterministic lower bound | Positive correction and agreement counts compiled. I10 variance and I11 mask realization underway. |
-| T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay, bridge to sampler and cost |
+| T9 | [Pair proposal](attempts/T9_coord_05.md) at `c4a92e0` | Output accuracy conditional on error hypotheses | Replay with T10 at `f47941a`. T11 addresses online samples. |
 
 ### Active verification queue
 
-On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. T9 and later targets require separate scheduling.
+On the Pi check the tail and first ten lines of each log before rerunning. The local queue serializes exports to stay under the memory limit. From the branch root, inspect `.lake/certified.log`, `.lake/clean-gap.log`, `.lake/rate-oracle.log`, `.lake/clean-synthesis.log`, `.lake/clean-precision.log`, and `.lake/clean-certified.log`. Clean reruns use the detached `.lake/validation` worktree at the named revisions. The [environment](ENVIRONMENT.md) gives tool versions. Only archive logs with explicit final status and attach the exact revision. A missing log can indicate that an earlier large export is still running. Check processes first. The `.lake/proposal-optimizer.log` job starts after the clean synthesis export. I8–10 and I13 await a combined target. T11 and I11 require separate scheduling.
 
 ## Manuscripts and final review
 

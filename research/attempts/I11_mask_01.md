@@ -1,6 +1,6 @@
-# Attempt record
+# I11. Cyclic mask experiments
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Brief](../BRIEF.md) · [L2-S](L2_lit_01.md)
 
 ## Assignment
 
@@ -9,57 +9,63 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Attempt ID and board item | I11_mask_01 / I11 |
 | Agent and date claimed | mask, 2026-12-21 |
 | Starting revision | 8bd6b0e067f70f989566395cc39405d635bfaa1cd1c1f66e59b27be72fb838a2 |
+| Claim published | d39a2f0 |
 | Exact question and method | Prove the finite transitive mask part of L2-S for the unrestricted risk and optimized score, including uniform optimality. |
-| Dependencies and their verification status | L2-S sketch, F1 and X1 verified, I8-I10 independent prerequisites for later lower bound |
+| Dependencies and their verification status | L2-S sketch, F1 and X1 verified. I8–I10 are independent prerequisites for a later lower bound. |
 
 ## Claims
 
+The order parameter p is zero for the maximum and any real p ≥ 1 for the power norm. In the former case the target is the original minimax risk. In the latter it is the power converse at the mean of the one-observation laws. The point p = M + 2 is included. Every new claim remains a sketch pending independent audit and replay.
+
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
+| I11-U | For every finite measurable alphabet with measurable singletons, legal n and M and experiment admitting a permutation of the alphabet implementing each cyclic shift of labels, both targets are one minus the sum over samples of the norm of the vector of sample masses divided by M. | sketch | [score_eq](../../Statement/MaskSymmetry.lean), with flat_min minimizing over the full simplex | F1 dual, finite Minkowski, meanLaw |
+| I11-Q | For any finite word set W with measurable singletons, M ≥ 2, q ≥ 1, n ≥ 1, q-element masks and rate ρ in [0,1], the construction gives a legal experiment for every probability P on W. Every real scalar integral against the mean law, with integrand depending on the observation and its local likelihood vector, is affine in P. Every pairwise overlap is at least 1 − ρ. | sketch | [row_query and row_overlap](../../Statement/MaskExperiment.lean) | Singletons of meanLaw, AC and RN |
+| I11-T | For the same experiments, the conclusion of I11-U holds without further assumptions on the masks. | sketch | [row_score](../../Statement/MaskExperiment.lean) | I11-U |
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+For any sample, average the vectors with entries equal to the product mass under i times the weight at i + a over all shifts a. This gives the mass vector divided by M, since the sum of weights is one. The triangle inequality bounds its norm by the average of the norms. Each summand has the original objective after relabeling and permuting the sample coordinatewise. The singleton product expression follows by integrating the frozen product densities over singletons. In particular the argument never divides by a sample mass. F1 identifies the minimum in the maximum case.
+
+Under label i, the blank has probability 1 − ρ. The probability of observing word x and shift u is ρ P(x)/q if i − u belongs to the mask of x, and zero otherwise. For fixed x there are q acceptable shifts for each label and q acceptable labels for each shift. Hence the mean mass is ρ P(x)/M. At positive mass the vector of likelihoods is the mask indicator times M/q, or the all-ones vector on the blank. The summands at zero mass vanish for any finite real query value. The constant blank contribution to the query can be folded into every coefficient since P has total mass one. Translating the observed shift along with the label preserves the mass.
 
 ## Attempt history
 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
 | --- | --- | --- | --- | --- |
+| 2026-12-21, after d39a2f0 | Direct comparison of singleton masses and cyclic averaging | MaskSymmetry compiles locally | Requires finite alphabet and the stated symmetry | Uniform optimum for all allowed orders, including p = 1 |
+| 2026-12-21, after ad85003 | Construct the legal experiment and verify its symmetry, queries and overlap floor | MaskExperiment compiles locally | Intersection formula remains | No support or nonzero-rate hypothesis on P and ρ |
 
 ## Tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+This is a finite witness for the access question in L2. It retains the full simplex in each of the two targets. It makes no change to the weights, orders or directions in the separate frozen mixture converse.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| Test | Full mixture compared with risk | Exact score compared with mixture and risk | Remaining question |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| Finite | F1 gives the square-root comparison | X1 gives the same comparison for p = M + 2 | No incompatibility of these intervals follows from I11 |
+| Error exponent | F1 preserves both lower and upper limits on the linear and exponential grids | X1 likewise, including zero errors | No exponent obstruction |
+| Success exponent | Linear limits vanish, exponential equality can fail by I3 | X1 preserves both lower and upper limits on both grids | No exponent obstruction |
+| Both endpoint sets | F1 preserves the sets including boundaries on both grids | X1 likewise | No rate-set obstruction |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+Direct enumeration on an alphabet of size d requires d^n samples and O(n M d^n) arithmetic operations, counting roots or real powers as unit operations. This is an identity supporting analysis of witnesses. It fails the computational target. At M = ceil(exp(n γ)) or ceil(n γ), the multiplicative factor n M is respectively O(n exp(n γ)) or O(n²), and d can depend on M. No numerical approximation or computational lower bound is asserted here.
 
 ## Impossibility and recovery
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
+L2-D and L2-R ask for particular approximation guarantees in a scalar one-observation oracle model. They also need indistinguishable inputs and a quantitative gap. This attempt addresses the embedding only.
 
 ## Independent audit
 
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
+Pending independent review of the developments and of their interface with L2.
 
 ## Formal verification
 
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
+Versions are those in [the environment](../ENVIRONMENT.md), including Lean 4.37.0-rc1. Development checks use the local one-thread wrapper. An official check for each row uses `bash scripts/verify.sh theorem Statement.<module> MinimaxTesting.Mask.<declaration>` on the corresponding revision.
 
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
+| Claim | Exact type and source | Revision | Development command and result | Axioms and both kernels | Reviewer |
 | --- | --- | --- | --- | --- | --- |
+| I11-U | [MaskSymmetry.score_eq](../../Statement/MaskSymmetry.lean) in namespace MinimaxTesting.Mask | ad85003 | `bash .lake/obj MaskSymmetry`, exit 0 | pending | pending |
+| I11-Q | [MaskExperiment.row_query](../../Statement/MaskExperiment.lean) in namespace MinimaxTesting.Mask | pending commit | `bash .lake/obj MaskExperiment`, exit 0 | pending | pending |
+| I11-Q | [MaskExperiment.row_overlap](../../Statement/MaskExperiment.lean) in namespace MinimaxTesting.Mask | pending commit | `bash .lake/obj MaskExperiment`, exit 0 | pending | pending |
+| I11-T | [MaskExperiment.row_score](../../Statement/MaskExperiment.lean) in namespace MinimaxTesting.Mask | pending commit | `bash .lake/obj MaskExperiment`, exit 0 | pending | pending |
 
 ## Outcome
 
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Open. Next compute the optimized score through intersections.

@@ -60,7 +60,7 @@ All agreement moments through $t$ can coincide while the no-agreement probabilit
 
 ## Independent audit
 
-[A7-I9](A7_scope_01.md) reconstructs I9-F and I9-G by interpolation and the signed residual, including signed weights and an unrestricted reference count. See A7 for boundary diagnostics and source comparisons. Independent review of the word construction and kernel verification are tracked separately. No numerical evidence is needed by these proofs.
+[A7-I9](A7_scope_01.md) reconstructs I9-F and I9-G by interpolation and the signed residual, including signed weights and an unrestricted reference count. See A7 for boundary diagnostics and source comparisons. [A8-W](A8_methods_01.md) reports no objection to the word construction at `902ac74`, including the projection argument and size conditions. Kernel verification is tracked separately. No numerical evidence is needed by these proofs.
 
 ## Formal verification
 
@@ -75,7 +75,7 @@ bash .lake/obj AgreementWords
 | --- | --- | --- | --- | --- | --- |
 | I9-F | [mass_formula](../../Statement/Agreement.lean#L88-L93) | `d62627a`, `Statement.Agreement`, `MinimaxTesting.Agreement.mass_formula` | `bash scripts/verify.sh theorem Statement.Agreement MinimaxTesting.Agreement.mass_formula` | Pending | A7 |
 | I9-G | [count_separation](../../Statement/Agreement.lean#L189-L194) | `d62627a`, `Statement.Agreement`, `MinimaxTesting.Agreement.count_separation` | `bash scripts/verify.sh theorem Statement.Agreement MinimaxTesting.Agreement.count_separation` | Pending | A7 |
-| I9-W | [polynomial_separation](../../Statement/AgreementWords.lean#L210-L221) | `902ac74`, `Statement.AgreementWords`, `MinimaxTesting.Agreement.polynomial_separation` | `bash scripts/verify.sh theorem Statement.AgreementWords MinimaxTesting.Agreement.polynomial_separation` | Pending | Pending |
+| I9-W | [polynomial_separation](../../Statement/AgreementWords.lean#L210-L221) | `902ac74`, `Statement.AgreementWords`, `MinimaxTesting.Agreement.polynomial_separation` | `bash scripts/verify.sh theorem Statement.AgreementWords MinimaxTesting.Agreement.polynomial_separation` | Pending | A8 |
 
 ## Outcome
 
