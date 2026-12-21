@@ -18,4 +18,4 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-Request fresh independent review. Coordinator repeating both supplied verification commands in a clean worktree at `9b2858b`. Verdict pending.
+The [referee](V2_referee_02.md) accepted the clarifications at `64169cb`. Coordinator repeating both supplied verification commands in a clean worktree at `9b2858b`. Verdict pending.
