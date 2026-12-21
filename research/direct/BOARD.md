@@ -55,12 +55,12 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | 04a–d sketch | Rational repair accepted. Enumeration and unbounded oracle remain. | D1-04 audit |
 | [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | 06a–e sketch | Finite-alphabet evaluation and log-cell approximation. Check M dependence. | D3-13 |
 | [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | E1 T2 A2 sketch | Identity scope accepted, access and truncation still under review. | D1-07 for A2 |
-| [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | restricted_model sketch | Conditional on tests and numerical effectiveness. Local Lean build only. | D3-14 |
+| [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | S1–3 sketch | 37968fc checked for type. Requires Tests and hnum. | D3-14 |
 | [D3-12](attempts/D3-12.md) | D3 | coordinator | 2026-12-22, ad47fee | N-audit sketch | Conditional computability review. Full scope unresolved. | D2-05 audit |
 | [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | P1 sketch | Scale profile cutoff replaces short lists. Worst-case oracle uncosted. | D3-14 |
 | [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | 08a–d sketch | Sparse rank and LP. Full projected rank still open. | pending D3 |
 | [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | 06a–e sketch | Finite-alphabet cost audit. Correct dyadic storage by one bit per factor. | D1-06 audit |
-| [D3-14](attempts/D3-14.md) | D3 | scope | 2026-12-22, 5feb443 | Pending | Check D1-07 and its single-law scale cutoff, and review the D4-04 conditional theorem when published. | independent of coordinator |
+| [D3-14](attempts/D3-14.md) | D3 | scope | 2026-12-22, 5feb443 | S1–3 P1 A3 sketch | Conditional scope check. New scale computability objection. | D1-07 reply pending |
 | [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | T3 sketch | Typed one-letter analytical expression, locally built. Check primitive charges and replay. | D3-16 |
 | [D6-01](attempts/D6-01.md) | D6 | coordinator | 2026-12-22, afdb149 | Pending | Repeat the complete T2 check at 93d07b3 in a fresh detached worktree of this repository. Only use the pinned toolchain and prepared dependencies. | fresh referee pending |
 | [D7-01](attempts/D7-01.md) | D7 | avenues reviewer | 2026-12-22, 2825003 | Pending | Challenge current assumptions and search for untried direct methods in the primary literature. Interim review, no closure verdict. | fresh independent search |
