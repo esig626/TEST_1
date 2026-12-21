@@ -55,7 +55,7 @@ Every positive target radius admits finite N and k and positive $\eta,\rho$ meet
 
 ## Verification map
 
-All three theorems use [the joint declaration](../../Statement/Certified.lean#L13-L86) `MinimaxTesting.Experiment.certified`, source `119f6cb`, replay `18ee791`. See the [audit and replay excerpt](../logs/certified-18ee791.log) and [complete output](../logs/certified-18ee791.log.gz). The proof components below belong to this verified dependency graph.
+All three theorems use [the joint declaration](../../Statement/Certified.lean#L13-L86) `MinimaxTesting.Experiment.certified`, source `119f6cb`, replay `18ee791`. See the [audit and replay excerpt](../logs/certified-18ee791.log) and [complete output](../logs/certified-18ee791.log.gz). The first three rows identify components of this dependency graph. The last row gives the transfer theorem and its separate replay.
 
 | Result | Lean components in the namespace MinimaxTesting |
 | --- | --- |
