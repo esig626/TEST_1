@@ -1,6 +1,6 @@
-# Attempt record
+# N1 coordinator record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Verification environment](../ENVIRONMENT.md)
 
 ## Assignment
 
@@ -14,52 +14,29 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Claims
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
-
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**N1-F, sketch.** For all real risks r and bounds b meeting the test 1 comparison, the feasible interval is exactly b≤r≤1−(1−b)² with b≥0. For any ε∈[0,1] the implications below follow. **N1-L, sketch.** Eventual comparison preserves convergence to each endpoint in both directions.
 
 ## Attempt history
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+2026-12-21, `c815492`. Inverted both sides and retained weak inequalities at the endpoints. Removed a redundant simplification rejected by the compiler. The algebra alone cannot decide the interior of the uncertainty interval.
 
-## Tightness and cost
+## Argument, tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+Let r be the frozen risk, b a lower bound with 1−√(1−r)≤b≤r. Squaring 1−b≤√(1−r) gives the upper endpoint, and conversely. Given only those inequalities both endpoints are allowed. For any permitted n,M the tests are
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+| Target | Sufficient | Necessary | Width in b |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+| r≤ε | b≤1−√(1−ε) | b≤ε | √(1−ε)−(1−ε) |
+| r≥1−ε | b≥1−ε | b≥1−√ε | √ε−ε |
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+Evaluate each column at fixed M, M=⌈exp(nγ)⌉ or M=⌈nγ⌉, restricting to n≥1 and M≥2. Each sufficient set is contained in the qualifying set, which is contained in the corresponding necessary set. For any such set A the first qualifying size is min A if nonempty, infinity otherwise. The first permanent guarantee is the first admissible index strictly above all failing admissible indices, with infinity for unbounded failures and the first admissible index if none fail. Thus the first and permanent sizes are bounded below by those from the necessary sets and above by those from the sufficient sets. No finite bound on separation in n follows from an interval in b for arbitrary arrays. Exact tests from a verified converging approximation scheme remain open.
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+The scalar operations are constant in n,M, assuming the bound and exact comparisons at the threshold. Arbitrarily close threshold decisions can require unbounded precision. The work of producing the input is tracked under T1–T3. For limits squeeze r between b and 2b at zero and use the square-root comparison at one. Exponents and the full mixture comparison are tracked under X1.
 
-## Impossibility and recovery
+## Independent audit and formal verification
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
+[A1](A1_audit_01.md) checked the scalar scope. [Statement.Transfer](../../Statement/Transfer.lean) at `c815492` contains the exact types `MinimaxTesting.Transfer.interval_iff`, `finite` and `limits`. Direct compilation succeeded. The last two feed X1. For each name use `bash scripts/verify.sh theorem Statement.Transfer MinimaxTesting.Transfer.NAME`. Standalone checks pending.
 
-## Independent audit
+## Remaining work
 
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Formalize the sample-set operations and quantify sharper power comparisons. Recheck the scalar declarations and each downstream application.

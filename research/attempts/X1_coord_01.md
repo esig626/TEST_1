@@ -1,6 +1,6 @@
-# Attempt record
+# X1 coordinator record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Verification environment](../ENVIRONMENT.md)
 
 ## Assignment
 
@@ -14,52 +14,22 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Claims
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
-
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+**X1-C, sketch.** At every frozen experiment, a dominating probability exists. For the mixture B and integrated power converse T of order M+2, both satisfy test 1, the stated threshold tests, test 2 and test 4. T also satisfies test 3. This holds for arbitrary eventual sequences, in particular both growth laws at every γ>0. The proof does not assert test 3 for B.
 
 ## Attempt history
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+2026-12-21, `3544ab0`. Extended nonnegative reals preserve exact zeros. An intermediate build coincided with Lake replacing a direct development olean. After rebuilding the dependency the file compiled. The replay target bundles the general existence and row implications with both sequence tests.
 
-## Tightness and cost
+## Argument, tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+See [source](../../Statement/Exponents.lean) for the exact statement. Each row contains a lawful experiment, a dominating probability, its risk r, B and T. One can use the uniform mixture of individual laws on the observation space. The row relation permits changing every input with n. Arbitrary finite prefixes can be omitted. For each such row both scores lie in [1−√(1−r),r], 1−T≤2(1−r), and 1−√(1−B)≤T≤1−(1−B)². The finite threshold tests are in [N1](N1_coord_01.md).
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+For either error score the risk is sandwiched between the score and twice it. For T the same comparison in reverse holds for success. For 0≤x≤y≤2x≤2 with y≤1 the positive probability exponents differ by at most log(2)/n. A zero occurs simultaneously, giving infinity for both exponents. Adding a vanishing nonnegative sequence preserves both the extended liminf and limsup. Squeeze gives equivalence at either endpoint without assuming a limiting exponent. This applies without a rate condition, and so includes all boundaries under either law. These implications consume only a constant number of scalar operations per row beyond evaluation of B or T. The integrated expression is an intermediate mathematical benchmark. T1, T2 and T3 address the separate single-letter and computational requirements.
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+## Independent audit and formal verification
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+`Statement.Exponents`, `MinimaxTesting.Transfer.comparison`, `3544ab0`. Direct compilation succeeded. `bash scripts/verify.sh theorem Statement.Exponents MinimaxTesting.Transfer.comparison` queued. [A2](A2_refcheck_01.md) owns source and mathematical review. F1 proof and integrated power result are used internally, with no proof assumptions for either.
 
-## Impossibility and recovery
+## Remaining work
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Transfer the result to a verified efficient tensorization and settle the full mixture success gap independently.

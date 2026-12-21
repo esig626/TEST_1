@@ -1,6 +1,6 @@
-# Attempt record
+# L1 coordinator record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
+[Board](../BOARD.md) · [Verification environment](../ENVIRONMENT.md)
 
 ## Assignment
 
@@ -14,52 +14,27 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Claims
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
-
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
+* **L1-R, sketch.** Given any table u(n,M) in [0,1], there is one family of experiments on ℕ chosen before γ such that for every γ>0 and a∈ℝ its minimax risk at M=⌈nγ⌉ tends to a iff u on those cells tends to a. The same family works simultaneously for both laws.
+* **L1-G, sketch.** The grid test below characterizes rate sets from a table. Sets need not be intervals. The use of the integrated power score as a one-observation criterion still depends on the transform work.
 
 ## Attempt history
 
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
+2026-12-21, branch claim followed by `c815492`. First used the common atom lower bound, then proved attainment via support on the legal product rectangle. An attempted simplification after expanding the measure lost the probability instance needed for the product identity. Applying the identity before expanding the measure fixed it. For eventual path equality, pointwise cancellation fails at small invalid M. Cancelling only on the eventually valid tail fixes this without restricting γ.
 
-## Tightness and cost
+## Argument, tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+At fixed n≥1, M≥2, uniform guessing gives an upper bound 1−1/M. Any law-independent sample atom of mass t forces risk at least t(1−1/M), since some label receives weight at most 1/M there. Give the single observation a blank with probability t^(1/n), and the true index otherwise. Decode an available label and randomize uniformly on the all-blank sample. This attains t(1−1/M) and realizes every admissible finite cell risk. The proof uses the frozen decision rules, including normalization off support. Taking t=u(n,M) changes the table by at most 1/M. Cells with invalid indices have arbitrary dummy values for the sequence, as each path is eventually valid.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
-| --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
+Fix an arbitrary array before varying γ. Put I(n,M)=((M−1)/n,M/n] intersected with positive rates. These are exactly the cells for M=⌈nγ⌉. For any a, take the intersection over integers k≥1 of the union over N≥1 of the intersection over n≥N of the union of cells with |u(n,M)−a|≤1/k. This set describes convergence to a with boundaries included exactly as written. Use a=0 and a=1 separately. The integrated comparison in [X1](X1_coord_01.md) permits the same test at the two endpoints using its error bound. The score still needs efficient evaluation. A path fails to converge if its lower and upper accumulation values differ. When a set is an initial or final interval its endpoint is its supremum or infimum respectively, with membership checked by the same test. The empty and full sets have no interior transition.
 
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
+For example choose u as a right-continuous step function evaluated at M/n. The argument approaches γ from above or equals γ. Finitely many arbitrarily placed jumps and intermediate plateaux are possible. To prescribe any value exactly at a jump a>0, overwrite entries with |M/n−a|≤1/√n. This width eventually exceeds the ceiling error on the path at a, and every other fixed rate is eventually outside that window. Alternating zeros and ones in that window alone forces nonconvergence there. The two regimes can be prescribed independently this way by splitting cells at M=n², eventually below exponential growth and above linear growth. This also excludes any universal threshold. This construction witnesses the scope of the unrestricted question and imposes no structure on the general positive claims.
 
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
+The realization is an existence result. The cell calculation uses one scalar table lookup and comparisons after M is known. No general method to compute u from the laws is implicit here. See T1, T2 and T3 for separate analytical size and work estimates. No exponent equality follows from the additive 1/M error alone. See X1 for both exponent comparisons.
 
-## Impossibility and recovery
+## Independent audit and formal verification
 
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
+[A1](A1_audit_01.md) inspected the scope at `c815492`. The [Lean module](../../Statement/Realization.lean) is `Statement.Realization`, namespace `MinimaxTesting.Realization`. The exact types are in the source at that revision. The target `realize_rates` depends on `realize_paths`, `exact_range`, `ceiling`, `reveal_risk` and `common`. Direct Lean compilation succeeded. The requested script is `bash scripts/verify.sh theorem Statement.Realization MinimaxTesting.Realization.realize_rates`. Replay log pending. The grid descriptions and boundary examples below need their own formalizations.
 
-## Independent audit
+## Remaining work
 
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+Check the entire replay, formalize the grid consequences and use a verified one-observation expression in the rate test. Review the exponential success gap separately.
