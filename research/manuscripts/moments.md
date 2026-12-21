@@ -26,7 +26,7 @@ $$1-\sqrt{1-r}\le T\le r,\qquad
 1-r\le1-T\le2(1-r),\qquad
 1-\sqrt{1-B}\le T\le1-(1-B)^2.$$
 
-For either choice $C=B$ or $C=T$, the following finite tests hold.
+For each $\varepsilon\in[0,1]$ and either choice $C=B$ or $C=T$, the following finite tests hold.
 
 | Target | Sufficient | Necessary |
 | --- | --- | --- |
@@ -42,7 +42,7 @@ Convergence of $r$ to zero is equivalent to convergence of $B$ to zero and to co
 
 ### Proof
 
-For the derivation let $a_i(x^n)=\prod_{s=1}^n f_i(x_s)$. We first identify the expression subtracted from one with the infimum of the integrals of $\|(w_i a_i)_i\|_p$ under $\mu^{\otimes n}$. At fixed $l,w$ the random variable
+For the derivation let $a_i(x^n)=\prod_{s=1}^n f_i(x_s)$. We first identify the expression subtracted from one with the infimum of the integrals of $\|(w_i a_i)_i\|_p$ under $\mu^{\otimes n}$. Take $X_s$ independent with common law $\mu$. At fixed $l,w$ the random variable
 $$Z=\sum_i\left(w_i\prod_s v_i(X_s)\right)^p$$
 lies in $[0,1]$. Expansion and independence give $\mathbb E Z^j=H_j(l,w)$. On $0\le z\le1$ the polynomial iterates increase to $z^{1/p}$. Indeed if $0\le x\le y=z^{1/p}$, the power difference $y^p-x^p$ lies between zero and $p(y-x)$. This keeps the iterates in the interval, and their limit solves the fixed point equation. Dominated convergence now gives the inner limit. Scaling by $l^n$ restores the norm of the weighted products of the capped densities. As the cap increases these products converge to $w_i a_i$. The sum of the weighted uncapped products is an integrable majorant. This proves the identification for each fixed $w$, before taking the infimum.
 
@@ -52,7 +52,7 @@ Set $S=1-r$. For every $w$, the integral of the maximum is at least $S$. At the 
 $$S\le1-T\le\min\{S^{1-1/p},M^{1/p}S\}.$$
 Since $p=M+2$, we have $1-1/p\ge1/2$ and $M^{1/p}\le2$. Combining the resulting bounds with $1-\sqrt{1-r}\le B\le r$ proves the finite comparisons. Inverting the square-root bound gives the two sufficient and two necessary implications.
 
-Both error scores are between $r/2$ and $r$. The success comparison has the same factor of two. At positive probabilities the normalized logarithms differ by at most $\log(2)/n$. At zero, both corresponding probabilities vanish. Adding a vanishing nonnegative sequence leaves the lower and upper limits of an extended nonnegative sequence unchanged. The endpoint equivalences follow by squeezing, using the square-root inequality for convergence to one.
+Both error scores are between $r/2$ and $r$. For the pair $1-r,1-T$ the success comparison has the same factor of two. At positive probabilities the normalized logarithms differ by at most $\log(2)/n$. At zero, both corresponding probabilities vanish. Adding a vanishing nonnegative sequence leaves the lower and upper limits of an extended nonnegative sequence unchanged. The endpoint equivalences follow by squeezing, using the square-root inequality for convergence to one.
 
 ## Theorem 2. Joint realization along the two growth grids
 
