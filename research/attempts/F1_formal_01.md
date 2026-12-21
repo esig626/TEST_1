@@ -84,4 +84,4 @@ All types below use the implicit parameters of the linked declarations. All qual
 
 ## Outcome
 
-**F1 proved.** At `a0bfb55` the complete proof sources matched `39492f2`. The audit reported only propext, Classical.choice and Quot.sound. Lean accepted and Lean4Lean checked 34,981 declarations. [Full output](../logs/f1-a0bfb55.log). A separate clean worktree repeat for manuscript validation is queued at `9b2858b`. F1 alone leaves tensorization, cost, asymptotic and sample-size questions open.
+**F1 proved.** At `a0bfb55` the complete proof sources matched `39492f2`. The audit reported only propext, Classical.choice and Quot.sound. Lean accepted and Lean4Lean checked 34,981 declarations. [Full output](../logs/f1-a0bfb55.log). The [clean repeat](../logs/clean-f1-9b2858b.log) passed at `9b2858b`. F1 alone leaves tensorization, cost, asymptotic and sample-size questions open.

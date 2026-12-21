@@ -18,4 +18,4 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-The fresh manuscript referee and clean checkout repeat remain pending. Validate against the source at `9b2858b`. See [the board](../BOARD.md). No wider resolution follows from this manuscript alone.
+The [fresh referee](V1_referee_01.md) checked the proof, scope and primary sources. Revision `1ea29c1` clarifies identification of a label even for coincident laws and avoids implying primal attainment. The referee accepted the correction. A [clean worktree repeat](../logs/clean-f1-9b2858b.log) at `9b2858b` passed the exact-type check and both kernels, exit 0, with the same three axioms and 34,981 declarations. The slow-declaration message is timing information. There is no unresolved objection. This validates the starting theorem manuscript only.
