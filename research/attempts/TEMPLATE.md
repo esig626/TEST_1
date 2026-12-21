@@ -53,7 +53,10 @@ Record the auditor, independent derivation, attempted disproof, primary referenc
 
 ## Formal verification
 
-Record the precise Lean statement and declaration, revision, build and axiom checks, independent kernel implementation, versions, commands, logs and results. For a disproof, identify the exact assertion refuted.
+Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
+
+| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
+| --- | --- | --- | --- | --- | --- |
 
 ## Outcome
 

@@ -1,0 +1,27 @@
+% \begin{IEEEproof}
+% Expressing the minimum probability of correct identification in \cref{eq:optimal-global-error} as the minimum of its weighted average over all probability vectors $(w_c)_{c\in C_M}$, Sion's minimax theorem~\cite{sion1958general} permits interchanging the minimum and supremum, since the probability simplex is compact and convex, the set of attainable vectors of correct identification probabilities is convex and the objective is continuous and bilinear. The resulting supremum is attained by selecting an index maximising $w_cr_c^{(n)}(x^n)$ pointwise, establishing \cref{eq:dual_minimax_mixture}.
+
+% Fix $\varepsilon\in(e_n^\star,1]$ and an admissible decision kernel satisfying $\alpha_{c,n}(K_{\widehat c\mid X^n})\leq\varepsilon$ for every $c\in C_M$. Applying H\"older's inequality to the probabilities of correct and incorrect identification, respectively, yields, for every $\lambda>1$,
+% \begin{align*}
+% 1-\varepsilon&\leq\left(\mathbb E_{Q_n}[K_{\widehat c\mid X^n}(c\mid X^n)]\right)^{\frac{\lambda-1}{\lambda}}\exp\left(\frac{\lambda-1}{\lambda}D_\lambda(R_c^{\otimes n}\|Q_n)\right),\\
+% 1-\mathbb E_{Q_n}[K_{\widehat c\mid X^n}(c\mid X^n)]&\leq\varepsilon^{\frac{\lambda-1}{\lambda}}\exp\left(\frac{\lambda-1}{\lambda}D_\lambda(Q_n\|R_c^{\otimes n})\right),
+% \end{align*}
+% whenever the respective divergences are finite. Rearranging, optimising over $\lambda>1$ separately for each $c$ and summing over $C_M$ establishes \cref{eq:renyi_mixture_converse}, since $\sum_{c\in C_M}\mathbb E_{Q_n}[K_{\widehat c\mid X^n}(c\mid X^n)]=1$ for every $Q_n$.
+
+% Let $(w_c^\star)_{c\in C_M}$ attain the minimum in \cref{eq:dual_minimax_mixture} and consider $Q_n^\star=\sum_{c\in C_M}w_c^\star R_c^{\otimes n}$, with density $q_n^\star=\sum_{c\in C_M}w_c^\star r_c^{(n)}$ with respect to $\mu^{\otimes n}$. For every $\varepsilon$ satisfying the constraint in \cref{eq:renyi_mixture_converse}, retaining the forward contribution at a common order $\lambda>1$ and applying H\"older's inequality to the weights yields
+% \begin{align*}
+% (1-\varepsilon)^\lambda&\leq\left\{\sum_{c\in C_M}\exp\left(-D_\lambda(R_c^{\otimes n}\|Q_n^\star)\right)\right\}^{1-\lambda}\\
+% &\leq\sum_{\substack{c\in C_M\\w_c^\star>0}}(w_c^\star)^\lambda\exp\left((\lambda-1)D_\lambda(R_c^{\otimes n}\|Q_n^\star)\right)\\
+% &=\int_{\mathcal X^n}\frac{\sum_{c\in C_M}[w_c^\star r_c^{(n)}(x^n)]^\lambda}{[q_n^\star(x^n)]^{\lambda-1}}\,d\mu^{\otimes n}(x^n)\\
+% &\leq\mathbb E_{Q_n^\star}\left[\left(\frac{\max_{c\in C_M}\{w_c^\star r_c^{(n)}(X^n)\}}{q_n^\star(X^n)}\right)^{\lambda-1}\right].
+% \end{align*}
+% The ratio inside the expectation belongs to $[0,1]$ almost surely and, by \cref{eq:dual_minimax_mixture}, has expectation $1-e_n^\star$. Consequently, by Jensen's inequality for $0<\lambda-1\leq1$ and the inequality $x^{\lambda-1}\leq x$ for $x\in[0,1]$ and $\lambda-1\geq1$, we obtain
+% \begin{equation*}
+% (1-\varepsilon)^\lambda\leq(1-e_n^\star)^{\min\{\lambda-1,1\}}.
+% \end{equation*}
+% Rearranging and optimising over $\lambda>1$ yields
+% \begin{equation*}
+% \varepsilon\geq\sup_{\lambda>1}\left\{1-(1-e_n^\star)^{\frac{\min\{\lambda-1,1\}}{\lambda}}\right\}=1-\sqrt{1-e_n^\star}\geq\frac{e_n^\star}{2},
+% \end{equation*}
+% which establishes the claimed accuracy guarantee upon taking the infimum over admissible $\varepsilon$.
+% \end{IEEEproof}

@@ -1,6 +1,10 @@
 # The Rényi mixture converse for minimax hypothesis testing
 
-**Open task in Lean 4** · Prove [`MinimaxTesting.MixtureTheorem`](Statement.lean#L122-L129) as stated. The supplied manuscript contains a mathematical proof. This repository freezes the proposition for formal verification.
+[Research brief](research/BRIEF.md) · [Shared board](research/BOARD.md) · [Agent instructions](AGENTS.md) · [Verification](#verification)
+
+The research asks when the optimal error tends to zero or one under exponential and linear growth of the number of hypotheses. It also asks how tightly the mixture bound can be tensorised and what follows for finite sample complexity.
+
+**Formal starting point.** Prove [`MinimaxTesting.MixtureTheorem`](Statement.lean#L122-L129) as stated. The [original informal proof](research/reference/mixture_proof.tex) is supplied as a reference for F1. It retains the original LaTeX comments and references to the error definition and parts 1 to 3 below. Treat it as a `sketch` until verified.
 
 ## The problem in plain language
 
@@ -32,7 +36,7 @@ $$\text{mixture bound}\ \geq\ 1-\sqrt{1-e_n^\star}\ \geq\ \frac{e_n^\star}{2}.$$
 
 * The dual formula follows from Sion's minimax theorem applied to the simplex and the attainable vectors of correct identification probabilities. For fixed weights, a measurable rule can select the first maximiser in a fixed ordering.
 * [Polyanskiy and Verdú, equations (34) and (35)](https://arxiv.org/pdf/1309.0141) compare each decision with a binary test against a common auxiliary law and sum the resulting inequalities. [Bruno, Vandenbroucque and Esposito, Theorem 1](https://arxiv.org/pdf/2601.09550) give the two binary Rényi bounds under mutual absolute continuity. Here each finite direction can be handled separately by Hölder's inequality.
-* The manuscript proves the accuracy claim using a minimising vector from part 1. With its mixture, Hölder's inequality and a bound on the largest normalised weighted likelihood give $(1-\varepsilon)^\lambda\leq(1-e_n^\star)^{\min\{\lambda-1,1\}}$ for every admissible $\varepsilon$ and every $\lambda>1$. Optimising yields part 3. The Lean proof remains open.
+* The supplied proof argues for the accuracy claim using a minimising vector from part 1. With its mixture, Hölder's inequality and a bound on the largest normalised weighted likelihood give $(1-\varepsilon)^\lambda\leq(1-e_n^\star)^{\min\{\lambda-1,1\}}$ for every admissible $\varepsilon$ and every $\lambda>1$. Optimising yields part 3. The Lean proof remains open.
 
 ## Frozen statement
 
@@ -40,13 +44,28 @@ $$\text{mixture bound}\ \geq\ 1-\sqrt{1-e_n^\star}\ \geq\ \frac{e_n^\star}{2}.$$
 
 The original commit containing [FROZEN.sha256](FROZEN.sha256) fixes the statement, Lean version, Lake configuration and exact dependencies. Later proofs must import `Statement` and prove `MinimaxTesting.MixtureTheorem` at arbitrary universe level in a separate file. Any change to a frozen file defines a different problem. The original commit remains the reference.
 
-To check the frozen files and build the statement with Lean 4 and Mathlib, run
+## Verification
+
+Use Bash, Git and the Lean toolchain pinned in [lean-toolchain](lean-toolchain). From the repository root run
 
 ```sh
-shasum -a 256 -c FROZEN.sha256
-lake exe cache get Mathlib.Analysis.SpecialFunctions.Log.ENNRealLogExp Mathlib.MeasureTheory.Constructions.Pi Mathlib.MeasureTheory.Measure.Decomposition.RadonNikodym Mathlib.MeasureTheory.Measure.ProbabilityMeasure
-lake build
-lake env leanchecker Statement
+bash scripts/verify.sh statement
 ```
 
-These checks verify the definitions and the type of the proposition. A successful build alone does not prove it.
+On first use, Lake needs access to the pinned dependencies and the Mathlib cache, or a prepared local copy. This check verifies the frozen files, builds `Statement`, audits the axioms of the proposition and replays its definition and dependencies in Lean and Lean4Lean. **It cannot prove F1.** The [GitHub workflow](.github/workflows/frozen.yml) checks file integrity only.
+
+### Checking a proof
+
+Put a proof in a separate module importing `Statement`. The frozen Lake configuration already supports files under `Statement/`. The default build target covers only the root module. Use the relevant command below with the actual module and declaration names. The names here are examples for future work.
+
+```sh
+# For a theorem in Statement/Results.lean
+bash scripts/verify.sh theorem Statement.Results MinimaxTesting.result
+
+# For a complete proof in Statement/Mixture.lean
+bash scripts/verify.sh f1 Statement.Mixture MinimaxTesting.mixtureProof
+```
+
+The [script](scripts/verify.sh) builds the named module explicitly. The [audit](scripts/Audit.lean) checks that the declaration originates there and is a theorem. It rejects proof placeholders and any axiom outside `propext`, `Classical.choice` and `Quot.sound` anywhere in the dependencies. Mode `f1` also checks that the type is exactly `MinimaxTesting.MixtureTheorem.{u}` for an arbitrary universe, without extra premises. For other claims the independent auditor compares the theorem type with the mathematical claim.
+
+Both kernels check the same exported declaration and its dependencies. Each run covers only that declaration and what it uses. Check every theorem cited in a manuscript. For a final verdict, rerun on a clean checkout of the recorded revision. Save the command, output and exit status in the [attempt record](research/attempts/TEMPLATE.md). A missing tool, incomplete replay or failed check leaves the claim unverified.

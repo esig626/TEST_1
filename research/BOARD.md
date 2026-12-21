@@ -24,8 +24,8 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 ## How to claim work
 
-1. Read the latest board. Choose a specific question or a distinct approach. Copy [the record](attempts/TEMPLATE.md) to `research/attempts/<ID>_<agent>_<number>.md`. Enter the agent, scope, starting revision and dependencies.
-2. Publish the record and its link in the same board update before starting. Set the row to `Active`. Concurrent approaches use distinct rows and records. If another agent updated the board first, reread it and reconcile the changes. Never overwrite another claim.
+1. Read the [coordination instructions](../AGENTS.md#when-a-research-run-is-authorised) and the latest board. Choose a specific question or a distinct approach. Copy [the record](attempts/TEMPLATE.md) to `research/attempts/<ID>_<agent>_<number>.md`. Enter the agent, scope, starting revision and dependencies.
+2. Have the coordinator publish the record and its link in the same board update before starting. Set the row to `Active`. Concurrent approaches use distinct rows and records. If another agent updated the board first, reread it and reconcile the changes. Never overwrite another claim.
 3. Keep the history of every attempt, including dead ends. Give each mathematical claim its own identifier and one of `proved`, `sketch`, `heuristic` or `conjectural`. A failed attempt is an outcome. A disproof is a separate claim subject to the same verification standard.
 4. Add a row below for each claim requiring review. A different agent claims the audit before beginning. Link all evidence to the precise revision. Mark unresolved objections and any affected downstream claims in the attempt record.
 
@@ -33,6 +33,11 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 | Claim and record | Claim label | Independent auditor | Derivation, challenge and sources | Independent computation, if applicable | Lean declaration, axiom audit and independent replay | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
+
+## Handover
+
+| Attempt ID | Latest revision and record | Open objections or missing checks | Next action and owner |
+| --- | --- | --- | --- |
 
 ## Manuscripts and final review
 
