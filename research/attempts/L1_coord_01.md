@@ -14,7 +14,7 @@
 
 ## Claims
 
-* **L1-R, sketch.** Given any table u(n,M) in [0,1], there is one family of experiments on ℕ chosen before γ such that for every γ>0 and a∈ℝ its minimax risk at M=⌈nγ⌉ tends to a iff u on those cells tends to a. The same family works simultaneously for both laws.
+* **L1-R, proved.** Given any table u(n,M) in [0,1], there is one family of experiments on ℕ chosen before γ such that for every γ>0 and a∈ℝ its minimax risk at M=⌈nγ⌉ tends to a iff u on those cells tends to a. The same family works simultaneously for both laws.
 * **L1-G, sketch.** The grid test below characterizes rate sets from a table. Sets need not be intervals. The use of the integrated power score as a one-observation criterion still depends on the transform work.
 
 ## Attempt history
@@ -33,8 +33,8 @@ The realization is an existence result. The cell calculation uses one scalar tab
 
 ## Independent audit and formal verification
 
-[A1](A1_audit_01.md) inspected the scope at `c815492`. The [Lean module](../../Statement/Realization.lean) is `Statement.Realization`, namespace `MinimaxTesting.Realization`. The exact types are in the source at that revision. The target `realize_rates` depends on `realize_paths`, `exact_range`, `ceiling`, `reveal_risk` and `common`. Direct Lean compilation succeeded. The requested script is `bash scripts/verify.sh theorem Statement.Realization MinimaxTesting.Realization.realize_rates`. Replay log pending. The grid descriptions and boundary examples below need their own formalizations.
+[A1](A1_audit_01.md) inspected the scope at `c815492`. The [Lean module](../../Statement/Realization.lean) is `Statement.Realization`, namespace `MinimaxTesting.Realization`. The exact types are in the source at that revision. The target `realize_rates` depends on `realize_paths`, `exact_range`, `ceiling`, `reveal_risk` and `common`. Direct Lean compilation succeeded. The requested script is `bash scripts/verify.sh theorem Statement.Realization MinimaxTesting.Realization.realize_rates`. Both kernels accepted 27,196 declarations with only propext, Classical.choice and Quot.sound. [Log with exit 0](../logs/rates-c815492.log). The grid descriptions and boundary examples below need their own formalizations.
 
 ## Remaining work
 
-Check the entire replay, formalize the grid consequences and use a verified one-observation expression in the rate test. Review the exponential success gap separately.
+Formalize the grid consequences and use a verified one-observation expression in the rate test. Review the exponential success gap separately.

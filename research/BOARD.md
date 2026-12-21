@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**Research active, question open.** Working branch `research/strong-converse`, frozen base `0110369`. No manuscript authorised by the evidence to date.
+**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. No manuscript authorised by the evidence to date.
 
 ## Work available
 
@@ -65,10 +65,11 @@ For each construction and claimed obstruction, complete the corresponding sectio
 
 | Claim and record | Claim label | Independent auditor | Derivation, challenge and sources | Independent computation, if applicable | Lean declaration, axiom audit and independent replay | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
-| T1-A–F at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
-| I1.1–4 at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
-| I2.1–3 at `6f558f6` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
-| E1/L1 realization and N1 transfer at `c815492` | sketch | [audit](attempts/A1_audit_01.md) | In review | Pending | Pending | Open |
+| T1-A–F at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | Reviewed | See audit | Pending | Open |
+| I1.1–4 at `6918624` | sketch | [audit](attempts/A1_audit_01.md) | Reviewed | See audit | Pending | Open |
+| I2.1–3 at `6f558f6` | sketch | [audit](attempts/A1_audit_01.md) | Reviewed | See audit | Pending | Open |
+| E1-R, L1-R at `c815492` | proved | [audit](attempts/A1_audit_01.md) | Scope checked | Analytic | [Both kernels](logs/rates-c815492.log) | Only the simultaneous path realization theorem |
+| N1 transfer at `c815492` | sketch | [audit](attempts/A1_audit_01.md) | Scope checked | Analytic | Pending | Open |
 | F1 at `39492f2` | sketch | [refcheck](attempts/A2_refcheck_01.md) | In review | Analytic | Exact type check in progress | Open |
 | Power at `5ee0705` and X1 | sketch | [refcheck](attempts/A2_refcheck_01.md) | In review | Analytic | Pending | Open |
 
