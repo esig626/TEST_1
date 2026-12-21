@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction and the mixed-moment comparisons passed both kernels. Computational and asymptotic questions remain open.
+**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1, joint realization, the scalar success obstruction, the mixed-moment comparisons and the Fourier theorem passed both kernels. The Fourier theorem covers all four mathematical tests, both grids and the sample sets. Evaluation cost and validation remain open.
 
 ## Work available
 
@@ -23,17 +23,17 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | X1 | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. | Proved | coord | [X1_coord_01](attempts/X1_coord_01.md) |
 | A2 | Check F1, T1 finite comparison and X1. | Review recorded | refcheck | [A2_refcheck_01](attempts/A2_refcheck_01.md) |
 | I3 | For every n and M show 1/k ≤ 1−B ≤ √(2/M) versus minimax success between 1/M and 2/M with k=ceil√M using a common atom and binary tests. Investigate equality. | Proved | formal | [I3_formal_02](attempts/I3_formal_02.md) |
-| T4 | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. | Active | construct | [T4_construct_03](attempts/T4_construct_03.md) |
-| R1 | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. | Active | coord | [R1_coord_02](attempts/R1_coord_02.md) |
+| T4 | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. | Proved, cost separate | construct | [T4_construct_03](attempts/T4_construct_03.md) |
+| R1 | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. | Proved, cost separate | coord | [R1_coord_02](attempts/R1_coord_02.md) |
 | A3 | Audit T2 sampling, A2-G/R and I3. | Review recorded | cost | [A3_cost_01](attempts/A3_cost_01.md) |
 | W1 | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. | Validated | coord | [W1_coord_01](attempts/W1_coord_01.md) |
-| X2 | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. | Active | coord | [X2_coord_02](attempts/X2_coord_02.md) |
+| X2 | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. | Proved, cost separate | coord | [X2_coord_02](attempts/X2_coord_02.md) |
 | V1 | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. | Accepted | referee | [V1_referee_01](attempts/V1_referee_01.md) |
 | A4 | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. | Review recorded | fourier_audit | [A4_fourier_01](attempts/A4_fourier_01.md) |
 | I4 | Finite-query obstruction and recovery with joint normalized likelihood access. | Active | precision | [I4_precision_01](attempts/I4_precision_01.md) |
 | W2 | Write and independently validate the verified moment and simultaneous grid results only. | Active | coord | [W2_coord_02](attempts/W2_coord_02.md) |
-| P1 | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. | Active | coord | [P1_coord_01](attempts/P1_coord_01.md) |
-| T5 | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. | Active | construct | [T5_construct_04](attempts/T5_construct_04.md) |
+| P1 | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. | Proved, cost separate | coord | [P1_coord_01](attempts/P1_coord_01.md) |
+| T5 | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. | Proved, cost separate | construct | [T5_construct_04](attempts/T5_construct_04.md) |
 | V2 | Review the two verified results in moments.md at 9c33f75. | Accepted | referee | [V2_referee_02](attempts/V2_referee_02.md) |
 | C1 | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. | Active | cert | [C1_cert_01](attempts/C1_cert_01.md) |
 | T6 | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. | Active | coord | [T6_coord_03](attempts/T6_coord_03.md) |
@@ -72,17 +72,17 @@ During research, add each distinct approach as it is identified, including those
 | Extended logarithmic rates | X1 | [X1_coord_01](attempts/X1_coord_01.md) | Proved | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. |
 | Independent formal scope and literature review | A2 | [A2_refcheck_01](attempts/A2_refcheck_01.md) | Reviewed | Check F1, T1 finite comparison and X1. |
 | Grouped partial reveals | I3 | [I3_formal_02](attempts/I3_formal_02.md) | Proved | For every n and M show 1/k ≤ 1−B ≤ √(2/M) versus minimax success between 1/M and 2/M with k=ceil√M using a common atom and binary tests. Investigate equality. |
-| Finite-dimensional Fourier inversion | T4 | [T4_construct_03](attempts/T4_construct_03.md) | Replay in progress | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. |
-| Countably many prescribed rates | R1 | [R1_coord_02](attempts/R1_coord_02.md) | Replay in progress | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. |
+| Finite-dimensional Fourier inversion | T4 | [T4_construct_03](attempts/T4_construct_03.md) | Synthesis proved, cost separate | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. |
+| Countably many prescribed rates | R1 | [R1_coord_02](attempts/R1_coord_02.md) | Synthesis proved, cost separate | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. |
 | Algorithmic and adversarial review | A3 | [A3_cost_01](attempts/A3_cost_01.md) | Reviewed | Audit T2 sampling, A2-G/R and I3. |
 | Verified starting theorem manuscript | W1 | [W1_coord_01](attempts/W1_coord_01.md) | Validated | Write the verified F1 proof with exact declaration and source map. Arrange fresh refereeing and clean validation. |
-| Fourier criterion and sample sets | X2 | [X2_coord_02](attempts/X2_coord_02.md) | Replay in progress | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. |
+| Fourier criterion and sample sets | X2 | [X2_coord_02](attempts/X2_coord_02.md) | Synthesis proved, cost separate | Formalize the law-based Fourier score on both growth grids, all four tests and inclusion of sample-size sets. |
 | Fresh manuscript review | V1 | [V1_referee_01](attempts/V1_referee_01.md) | Accepted | Independently referee mixture.md at e18b6d5 against mathematical requirements, Lean scope and primary sources. |
 | Independent Fourier proof and cost audit | A4 | [A4_fourier_01](attempts/A4_fourier_01.md) | Includes T5 and P1 | Independently reconstruct Fourier identity, costs, X2 tests and I3-O/L at e176667. |
 | Absolute precision lower bound | I4 | [I4_precision_01](attempts/I4_precision_01.md) | Compiled | Finite-query obstruction and recovery with joint normalized likelihood access. |
 | Single-observation moment manuscript | W2 | [W2_coord_02](attempts/W2_coord_02.md) | Pending repeats | Write and independently validate the verified moment and simultaneous grid results only. |
-| Accuracy for approximate scores | P1 | [P1_coord_01](attempts/P1_coord_01.md) | Replay in progress | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
-| Explicit radial cutoff | T5 | [T5_construct_04](attempts/T5_construct_04.md) | Replay in progress | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. |
+| Accuracy for approximate scores | P1 | [P1_coord_01](attempts/P1_coord_01.md) | Synthesis proved, cost separate | Quantify certified numerical error sufficient for all four tests at finite n,M, with a scale-free stopping rule in terms of a lower endpoint. |
+| Explicit radial cutoff | T5 | [T5_construct_04](attempts/T5_construct_04.md) | Synthesis proved, cost separate | Substitute an elementary smooth transition for the abstract bump in T4, prove exact equality for every input. |
 | Fresh referee for moment theorem | V2 | [V2_referee_02](attempts/V2_referee_02.md) | Accepted | Review the two verified results in moments.md at 9c33f75. |
 | Single-observation zero and scale tests | C1 | [C1_cert_01](attempts/C1_cert_01.md) | Compiled, A5 reviewed | Use pairwise overlaps to certify zero risk or a positive scale for numerical precision. |
 | Finite moment certificate | T6 | [T6_coord_03](attempts/T6_coord_03.md) | Compiled, A5 reviewed | Obtain a priori uniform error and exact call count for truncating the single-observation moment formula. Specify grid and precision losses. |
@@ -127,7 +127,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | F1 at `39492f2` | proved | [refcheck](attempts/A2_refcheck_01.md) | No unresolved objection | Analytic | [F1 replay](logs/f1-a0bfb55.log) | Exact frozen type accepted |
 | X1 with T3 score at `9d3fb37` | proved | [refcheck](attempts/A2_refcheck_01.md) | No unresolved objection to inequalities | Analytic | [Both kernels](logs/comparison-9b2858b.log) | Infinite analytic size |
 | T2 at `790ef46`, A2-G/R and I3 | sketch | [cost_review](attempts/A3_cost_01.md) | Independent derivation complete | See A3 | Pending | Open |
-| T4, T5, P1, X2 and I3-O/L through `a9c60fd` | sketch | [fourier_audit](attempts/A4_fourier_01.md) | Scope checked | See A4 | Synthesis queued | Open |
+| T4-A/B/D, T5 identity, P1, X2 and R1 through `a9c60fd` | proved | [fourier_audit](attempts/A4_fourier_01.md) | Scope checked | See A4 | [Both kernels](logs/synthesis-01d1a31.log) | No cost theorem |
 | I3 at `8e22b0a` | proved | [A3](attempts/A3_cost_01.md), [A4](attempts/A4_fourier_01.md) | No open objection | Analytic | [Both kernels](logs/gap-722fa9d.log) | Scalar information only |
 | I4, C1, T6, T7 and T8 | sketch | [oracle](attempts/A5_oracle_01.md) | Scope checked | Exact rational diagnostics | Pending | Open |
 
@@ -136,10 +136,10 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | Attempt ID | Latest revision and record | Open objections or missing checks | Next action and owner |
 | --- | --- | --- | --- |
 | F1, W1 | [F1](attempts/F1_formal_01.md) at `39492f2` | Referee accepted `1ea29c1` | [V1](attempts/V1_referee_01.md) complete and clean repeat passed |
-| E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 part of synthesis | Check joint replay at `01d1a31` |
+| E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 extending to prescribed thresholds |
 | T3 and X1 | [X1](attempts/X1_coord_01.md) at `9d3fb37` | Unbounded moment expansion | Clean repeat at `9b2858b`, then address T4 |
 | I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, repeat at `722fa9d` queued |
-| T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | A4 reviewed. Check `MinimaxTesting.FourierTests.synthesis` at `01d1a31` |
+| T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. Write W4 and validate. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 in replay at `2c59026`. See I5–7 for exact scalar access. |
 | C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Run `MinimaxTesting.Experiment.certified` after comparison export |
 | I5–7 | [Algebra](attempts/I5_construct_07.md), [realization](attempts/I6_binary_01.md), [adaptive queries](attempts/I7_coord_04.md) | Exact scalar cost model narrower than parameterized transforms | Prove separation and recovery. Arrange A6. |

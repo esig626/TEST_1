@@ -14,7 +14,7 @@
 
 ## Claims and comparisons
 
-**R1-P, sketch.** For each injectively indexed sequence of pairs (regime, positive rate) and any table u(i,n)∈[0,1], one fixed array of frozen experiments achieves risk u(i,n)(1−1/M) eventually on each indexed path i. The onset can depend on i. Thus every indexed path can independently prescribe any real limit in [0,1] or an oscillating sequence. This rules out any general interval requirement and includes the possibility of prescribing opposite endpoints on two disjoint dense countable sets. The latter consequences have no separate formal statements. No extension to arbitrary uncountable prescriptions is asserted.
+**R1-P, proved.** For each injectively indexed sequence of pairs (regime, positive rate) and any table u(i,n)∈[0,1], one fixed array of frozen experiments achieves risk u(i,n)(1−1/M) eventually on each indexed path i. The onset can depend on i. Thus every indexed path can independently prescribe any real limit in [0,1] or an oscillating sequence. This rules out any general interval requirement and includes the possibility of prescribing opposite endpoints on two disjoint dense countable sets. The latter consequences have no separate formal statements. No extension to arbitrary uncountable prescriptions is asserted.
 
 ## History and cost
 
@@ -22,4 +22,4 @@
 
 ## Audit and verification
 
-[A3](A3_cost_01.md) and [A4](A4_fourier_01.md) checked the order of quantifiers. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The official replay is in progress. No numerical experiment is evidence for these statements.
+[A3](A3_cost_01.md) and [A4](A4_fourier_01.md) checked the order of quantifiers. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The [joint synthesis replay](../logs/synthesis-01d1a31.log) at `01d1a31` passed the permitted axiom audit (propext, Classical.choice, Quot.sound) and both kernels, exit 0. Lean4Lean checked 53,521 declarations. The only unrelated files at launch were an audit note and a separate untracked precision experiment. The cited modules were committed and unchanged. The numerical algorithms are outside this target. No numerical experiment is evidence for these statements.

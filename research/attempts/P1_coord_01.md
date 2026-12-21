@@ -14,9 +14,9 @@
 
 ## Claims and comparisons
 
-**P1-M, sketch.** At a lawful X2 cell, if y≤t and t−y≤r/(4M), then 1−√(1−r)≤y≤r and 1−y≤3(1−r). The score margin absorbs this loss because 1/M≤1−r≤√(1−r). Thus both extended exponent pairs and the two endpoint tests are preserved under both laws from any eventually valid such sequence.
+**P1-M, proved.** At a lawful X2 cell, if y≤t and t−y≤r/(4M), then 1−√(1−r)≤y≤r and 1−y≤3(1−r). The score margin absorbs this loss because 1/M≤1−r≤√(1−r). Thus both extended exponent pairs and the two endpoint tests are preserved under both laws from any eventually valid such sequence.
 
-**P1-S, sketch.** If |z−t|≤δ and 8Mδ≤max(0,z−δ), the lower endpoint y=max(0,z−δ) meets the hypotheses above. It also works at exactly zero if the enclosure is exact. This sufficient rule does not give the X2 sharpened thresholds for y. It gives the N1 tests by direct comparison.
+**P1-S, proved.** If |z−t|≤δ and 8Mδ≤max(0,z−δ), the lower endpoint y=max(0,z−δ) meets the hypotheses above. It also works at exactly zero if the enclosure is exact. This sufficient rule does not give the X2 sharpened thresholds for y. It gives the N1 tests by direct comparison.
 
 ## History and cost
 
@@ -24,4 +24,4 @@
 
 ## Audit and verification
 
-[A4](A4_fourier_01.md) reviewed the exact condition, its scope and limitations. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The official replay is in progress. No numerical experiment is evidence for these statements.
+[A4](A4_fourier_01.md) reviewed the exact condition, its scope and limitations. The combined target is [Statement.Synthesis](../../Statement/Synthesis.lean) at `a9c60fd`. Run `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The compiler accepted the source. The [joint synthesis replay](../logs/synthesis-01d1a31.log) at `01d1a31` passed the permitted axiom audit (propext, Classical.choice, Quot.sound) and both kernels, exit 0. Lean4Lean checked 53,521 declarations. The only unrelated files at launch were an audit note and a separate untracked precision experiment. The cited modules were committed and unchanged. The numerical algorithms are outside this target. No numerical experiment is evidence for these statements.

@@ -17,7 +17,7 @@ Use every frozen experiment, with arbitrary sampling space and individual laws, 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
 | T5-A | For every $M$, $r\in\mathbb R$ and $y\in\mathbb R^M$, the cutoff has the explicit formula below, is smooth as a function of $y$ and has compact support. The expression uses $O(M)$ terms. | sketch | [Explicit definition and lemmas](../../Statement/PowerExplicit.lean#L22-L50). The linear operation count is an informal reading of the formula. | Mathlib smooth transition and the Euclidean norm identity |
-| T5-B | For every frozen experiment and probability $\mu$, the explicit score agrees with the T4 score at every weight and the explicit converse agrees with the T4 converse and integrated power converse. The risk comparison requires $\mu$ to dominate every sampling law. | sketch | [Explicit score and equalities](../../Statement/PowerExplicit.lean#L105-L135) | T5-A and T4 |
+| T5-B | For every frozen experiment and probability $\mu$, the explicit score agrees with the T4 score at every weight and the explicit converse agrees with the T4 converse and integrated power converse. The risk comparison requires $\mu$ to dominate every sampling law. | proved | [Explicit score and equalities](../../Statement/PowerExplicit.lean#L105-L135) | T5-A and T4 |
 | T5-C | The four tests and numerical estimates for the value carry over without changes from T4 and X2. | sketch | T5-B substitutes an equal value independently at each $(n,M)$. | T4, X2 and the access assumptions in T4-C |
 
 ## Attempt history
@@ -25,7 +25,7 @@ Use every frozen experiment, with arbitrary sampling space and individual laws, 
 | Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
 | --- | --- | --- | --- | --- |
 | 2026-12-21, `41fe37c` | Review A4's objection to counting operations in the original chosen bump. | The smoothness, support and plateau used in T4 suffice for the equality argument. | Mathlib's choice of a bump base does not supply its elementary operation count. | Use a specified cutoff for the evaluation formula. The previous value comparisons remain applicable by equality. |
-| 2026-12-21, `8bcca7c` | Prove the explicit transition formula, smoothness, compactness and equality after the scalar supremum. | Local Lean compiler exited 0. | Independent review and replay pending. | No changes to T4, the frozen definitions or the optimized value. |
+| 2026-12-21, `8bcca7c` | Prove the explicit transition formula, smoothness, compactness and equality after the scalar supremum. | Local Lean compiler exited 0. | See outcome for subsequent checks. | No changes to T4, the frozen definitions or the optimized value. |
 
 ### T5-A. Exact kernel and size
 
@@ -106,4 +106,4 @@ bash scripts/verify.sh theorem Statement.PowerExplicit MinimaxTesting.Power.expl
 
 ## Outcome
 
-Open for independent review and replay. The new module supplies a specified kernel with a linear elementary formula and proves equality to the previous optimized score. The numerical access and computational resource questions remain as in T4.
+The [joint synthesis replay](../logs/synthesis-01d1a31.log) at `01d1a31` passed the permitted axiom audit (propext, Classical.choice, Quot.sound) and both kernels, exit 0. Lean4Lean checked 53,521 declarations. The only unrelated files at launch were an audit note and a separate untracked precision experiment. The cited modules were committed and unchanged. The numerical algorithms are outside this target. [A4](A4_fourier_01.md) reviewed the identity and separate cost estimates. Replicate using `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The [joint target](../../Statement/Synthesis.lean) verifies the elementary cutoff identity, its use in the transformed converse and the finite and limiting comparisons. Computational counts and T4-C remain sketches. The dependency tables above preserve the initial checks.

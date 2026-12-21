@@ -16,10 +16,10 @@ Use the entire arbitrary array of frozen experiments indexed by $n,M$. Keep the 
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| T4-A | Under an arbitrary probability measure on any measurable space, the expectation of a compactly supported smooth function on $\mathbb R^M$ applied to a sum of $n$ independent copies of a measurable vector equals the frequency integral below. | sketch | [PowerFourier](../../Statement/PowerFourier.lean) | Schwartz inversion, product integration, Fubini |
-| T4-B | For every frozen experiment, probability $\mu$ and weight vector $w$, the Fourier formula equals the integrated power norm at $p=M+2$, evaluated with the frozen derivatives. For every dominating $\mu$ the optimized expression satisfies the displayed finite comparisons with $E$ and $B$. | sketch | [PowerFourierTransform](../../Statement/PowerFourierTransform.lean) | T4-A, T1-B and T3-C |
+| T4-A | Under an arbitrary probability measure on any measurable space, the expectation of a compactly supported smooth function on $\mathbb R^M$ applied to a sum of $n$ independent copies of a measurable vector equals the frequency integral below. | proved | [PowerFourier](../../Statement/PowerFourier.lean) | Schwartz inversion, product integration, Fubini |
+| T4-B | For every frozen experiment, probability $\mu$ and weight vector $w$, the Fourier formula equals the integrated power norm at $p=M+2$, evaluated with the frozen derivatives. For every dominating $\mu$ the optimized expression satisfies the displayed finite comparisons with $E$ and $B$. | proved | [PowerFourierTransform](../../Statement/PowerFourierTransform.lean) | T4-A, T1-B and T3-C |
 | T4-C | At $\tau=2^{-a}$ for integer $a\ge2$, the frequency grid algorithm below returns an absolute $\tau$ approximation for all frozen experiments given the specified one-observation oracle. | sketch | Direct discretization and cost estimates below | T4-B, unverified numerical inequalities and arithmetic bounds |
-| T4-D | Both exponent pairs and both endpoint-rate sets for the transformed quantity agree with those for $E$ along both growth laws, including exact zeros and oscillating sequences. | sketch | T4-B and [T1-B](T1_construct_01.md#t1-b-norm-interpolation-and-the-four-tests) | T4-B and transfer argument |
+| T4-D | Both exponent pairs and both endpoint-rate sets for the transformed quantity agree with those for $E$ along both growth laws, including exact zeros and oscillating sequences. | proved | T4-B and [T1-B](T1_construct_01.md#t1-b-norm-interpolation-and-the-four-tests) | T4-B and transfer argument |
 
 ## Attempt history
 
@@ -116,7 +116,7 @@ To preserve the tests, for an absolute approximation $t$ use $T^-=\max(0,t-\tau)
 
 | Test | Full mixture compared with $E$ | Proposed bound compared with the mixture and $E$ | Evidence or unresolved gap |
 | --- | --- | --- | --- |
-| Finite sample accuracy | $1-\sqrt S\le B\le E$ by F1 | T4-B including slack and direct comparison with $B$ | Local compiler exit 0. Independent review and replay pending. |
+| Finite sample accuracy | $1-\sqrt S\le B\le E$ by F1 | T4-B including slack and direct comparison with $B$ | Local compiler exit 0. See outcome for subsequent checks. |
 | Error exponent | Both lower and upper limits match $E$ for exponential and linear growth. | Both limits match $B,E$ in both regimes including exact zero errors. | $E/2\le T\le E$ and T4-D |
 | Success exponent | Exponential can lose a factor two as in T1-C. Linear both limits vanish. | Both limits equal the true ones for exponential and linear growth. | $S\le1-T\le 2S$ and T4-D |
 | Both endpoint-rate sets | Same as $E$ on both paths, including boundaries. | Same as $E$ and $B$ on both paths, including boundaries. | Pointwise comparison, T4-D. The set classification is separate in E1 and L1. |
@@ -170,4 +170,4 @@ bash scripts/verify.sh theorem Statement.PowerFourierTransform MinimaxTesting.Ex
 
 ## Outcome
 
-Open. Check the exact declarations, audit the finite-dimensional formula and assess the dense frequency rule independently. Compare the cost of accessing this law transform with the histogram and pairwise alternatives in T1 and T2. A polynomial deterministic evaluation or an obstruction in the same model remains unresolved.
+The [joint synthesis replay](../logs/synthesis-01d1a31.log) at `01d1a31` passed the permitted axiom audit (propext, Classical.choice, Quot.sound) and both kernels, exit 0. Lean4Lean checked 53,521 declarations. The only unrelated files at launch were an audit note and a separate untracked precision experiment. The cited modules were committed and unchanged. The numerical algorithms are outside this target. [A4](A4_fourier_01.md) reviewed the identity and separate cost estimates. Replicate using `bash scripts/verify.sh theorem Statement.Synthesis MinimaxTesting.FourierTests.synthesis`. The [joint target](../../Statement/Synthesis.lean) verifies the elementary cutoff identity, its use in the transformed converse and the finite and limiting comparisons. Computational counts and T4-C remain sketches. The dependency tables above preserve the initial checks.
