@@ -40,7 +40,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T7 | Quantify the approximation loss of the finite grid obtained by flooring N times each weight and normalizing, with explicit cardinality. | Active | construct | [T7_construct_05](attempts/T7_construct_05.md) |
 | A5 | Independently review precision obstruction I4 at f9dc391, overlap certificate C1, truncation T6 and grids T7 and T8 at their recorded revisions. | Review recorded | oracle | [A5_oracle_01](attempts/A5_oracle_01.md) |
 | T8 | Prove simultaneous relative comparisons for risk and success from the normalized grid, retaining the guarantee for N ≥ 4M². | Active | construct | [T8_construct_06](attempts/T8_construct_06.md) |
-| W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Active | coord | [W3_coord_03](attempts/W3_coord_03.md) |
+| W3 | Write and validate a manuscript covering I3-F,R,O,L only. | Validated | coord | [W3_coord_03](attempts/W3_coord_03.md) |
 | V3 | Review I3-F,R,O,L in mixture-gap.md d3c1dae against frozen formulation, Lean 722fa9d and primary sources. | Accepted | referee | [V3_referee_03](attempts/V3_referee_03.md) |
 | I5 | For every k, c>0, construct binary reliability levels and weights whose quadratic risk is smaller than c times a risk matching any k linear queries. | Active | construct | [I5_construct_07](attempts/I5_construct_07.md) |
 | I6 | Prove the frozen risk equals Reliability.cost for n=M=2 and finite reliability levels. Show normalized one-observation scalar queries are linear in the hidden weights. | Active | binary | [I6_binary_01](attempts/I6_binary_01.md) |
@@ -174,7 +174,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | F1, W1 | [F1](attempts/F1_formal_01.md) at `39492f2` | Referee accepted `1ea29c1` | [V1](attempts/V1_referee_01.md) complete and clean repeat passed |
 | E1/L1 and R1 | [realization](attempts/E1_coord_01.md) at `c815492`, [countable assignment](attempts/R1_coord_02.md) at `dbf0692` | R1 proved by joint replay | R2 extending to prescribed thresholds |
 | T3 and X1 | [X1](attempts/X1_coord_01.md) at `9d3fb37` | Unbounded moment expansion | W2 validated at `64169cb`, T4 verified by synthesis |
-| I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, repeat at `722fa9d` queued |
+| I3 | [Gap](attempts/I3_formal_02.md) at `8e22b0a` | Scalar obstruction cannot exclude richer methods | V3 accepted W3, clean repeat at `722fa9d` passed |
 | T4 and X2 | [Fourier](attempts/T4_construct_03.md) at `e176667` | Numerical integration and formal cost | Synthesis passed at `01d1a31`. V4 accepted `c0917dd`, clean repeat pending. |
 | T2 and I4 | [pair sampling](attempts/T2_coord_01.md) and [precision](attempts/I4_precision_01.md) | No verified polynomial cost proof | I4 proved at `2c59026`. See I5–7 for exact scalar access. |
 | C1, T6, T7, T8 | [A5](attempts/A5_oracle_01.md) and [combined type](../Statement/Certified.lean) at `119f6cb` | Finite estimates require an integral oracle plus exact zero detection, superpolynomial cost | Replaying `MinimaxTesting.Experiment.certified` at `18ee791` |
@@ -192,7 +192,7 @@ On the Pi check the tail and first ten lines of each log before rerunning. The l
 | --- | --- | --- | --- | --- | --- | --- |
 | [Mixture](manuscripts/mixture.md) revised after `e18b6d5` | [F1](attempts/F1_formal_01.md), validation source `9b2858b` | None | [referee](attempts/V1_referee_01.md) | [Clean repeat](logs/clean-f1-9b2858b.log) | Both abstract issues resolved at `1ea29c1` | Validated |
 | [Moments](manuscripts/moments.md) revised at `64169cb` | [X1](attempts/X1_coord_01.md), [E1](attempts/E1_coord_01.md) | None | [referee](attempts/V2_referee_02.md) | [Realization accepted](logs/clean-rates-9b2858b.log), [comparison accepted](logs/clean-comparison-9b2858b.log) | V2 accepted corrections | Validated |
-| [Equal mixture tables](manuscripts/mixture-gap.md) revised at `7621da7` | [I3](attempts/I3_formal_02.md) | None | [referee](attempts/V3_referee_03.md) | Clean repeat queued | V3 accepted corrections | Pending |
+| [Equal mixture tables](manuscripts/mixture-gap.md) revised at `7621da7` | [I3](attempts/I3_formal_02.md) | None | [referee](attempts/V3_referee_03.md) | [Clean repeat](logs/clean-gap-722fa9d.log) | V3 accepted corrections | Validated |
 | [Fourier bounds](manuscripts/fourier.md) revised at `c0917dd` | [X2](attempts/X2_coord_02.md), [P1](attempts/P1_coord_01.md), [R1](attempts/R1_coord_02.md) | None | [V4](attempts/V4_referee_04.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 | [Finite precision](manuscripts/precision.md) revised at `8bd6b0e` | [I4](attempts/I4_precision_01.md) | None | [V5](attempts/V5_referee_05.md) | Clean repeat queued | Corrections accepted | Pending repeat |
 

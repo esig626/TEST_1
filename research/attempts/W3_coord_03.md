@@ -18,4 +18,4 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 
 ## Validation
 
-The [fresh referee](V3_referee_03.md) flagged an ambiguous abstract and asked for an explicit rule on impossible samples. The revision at `7621da7` specifies nonnegativity and completes the description of the decoder. Both corrections were accepted. Clean repeat pending at `722fa9d`.
+The [fresh referee](V3_referee_03.md) flagged an ambiguous abstract and asked for an explicit rule on impossible samples. The revision at `7621da7` specifies nonnegativity and completes the description of the decoder. Both corrections were accepted. On 2026-12-21 the coordinator repeated `bash scripts/verify.sh theorem Statement.GapRecovery MinimaxTesting.Gap.recovery` from a clean detached checkout of `722fa9d` with the [pinned toolchain](../ENVIRONMENT.md). The [repeat](../logs/clean-gap-722fa9d.log) passed all frozen checks, the standard three-axiom audit, the Lean kernel and the independent replay of 34,401 declarations. Exit 0. Validated within the scalar-information scope.
