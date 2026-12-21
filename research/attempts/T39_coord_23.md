@@ -33,3 +33,7 @@ For the substitutions and analytical size see T36 and [W4](../manuscripts/fourie
 | T39-D | [`Work.Path.delivered`](../../Statement/PathDelivery.lean) with `Constraint` and `Delivered` | Compiled |
 
 [A24](A24_chargeaudit_01.md) independently checks the program and costs. The joint target [PathClaims in Resolution](../../Statement/Resolution.lean) at `97fd3c2` includes T39-D and its dependencies. Run `bash scripts/verify.sh theorem Statement.Resolution MinimaxTesting.resolution` using the [pinned environment](../ENVIRONMENT.md). Await both replays before using this result.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `PathClaims` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

@@ -33,3 +33,7 @@ For $H=N(2n+2)$ the tape has $HBR$ fair bits. In addition to $2M(M-1)(d+1)^2$ se
 | T33-L,R,P | [`MinimaxTesting.Work.deliver`](../../Statement/WorkDeliver.lean#L18) including the counted run and all reward functions | [`Work.ProgramClaims`](../../Statement/Execution.lean) | Local compilation passed. Replay queued. |
 
 Use `bash scripts/verify.sh theorem Statement.Execution MinimaxTesting.execution` in the [pinned environment](../ENVIRONMENT.md). The cost of evaluating a one-observation integral remains external.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Work.ProgramClaims` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

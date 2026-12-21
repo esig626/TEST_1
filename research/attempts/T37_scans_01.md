@@ -93,3 +93,7 @@ Every declaration below is in `MinimaxTesting.Work.Short`. The development comma
 | Joint | [Short.guarantees](../../Statement/Short.lean#L29) | exit 0 |
 
 The standalone replay target is `bash scripts/verify.sh theorem Statement.Short MinimaxTesting.Work.Short.guarantees`. A joint target can instead import `Statement.Short` and include its `Guarantees`. Independent audit, axiom list, both replay logs and clean repeat remain pending. Audit should challenge agreement on early flags, the two distinct total evaluations, multiple visits to one prefix and the distinction between measured sampler work and full machine cost.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Work.Short.Guarantees` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

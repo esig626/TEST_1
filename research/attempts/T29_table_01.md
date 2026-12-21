@@ -71,3 +71,7 @@ Final local diagnostics were empty. Transitive axiom result, independent derivat
 ## Outcome
 
 The counted forward schedule compiles at `ce64478`. Continue with [T32](T32_table_02.md) for indexed access in the backward sampler, shared powers and terminal and pooled totals. A complete bit-cost result for the full optimizer and an independent review of all remaining requirements stay open.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Table.Assembly` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

@@ -37,3 +37,7 @@ The four tests, original mixture gap and finite confidence qualifications are th
 | T36-C | [`Resource.Input.payment : Payment`](../../Statement/ResourcePay.lean) at `41e65db` | [A21](A21_costview_01.md), compiled |
 
 Both are conjuncts of [`MinimaxTesting.execution`](../../Statement/Execution.lean) at `33ce96d`. Run `bash scripts/verify.sh theorem Statement.Execution MinimaxTesting.execution` with the [pinned tools](../ENVIRONMENT.md). Axiom and independent replay pending.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Resource.Input.Measured and Resource.Input.Payment` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

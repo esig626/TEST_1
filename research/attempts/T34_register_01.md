@@ -120,3 +120,7 @@ bash scripts/verify.sh theorem Statement.Registers MinimaxTesting.Work.Register.
 ## Outcome
 
 The register and counted advance are ready for the [T33](T33_coord_20.md) joint computation. These remain sketches until verification and validation. The next tasks are a combined replay and separate accounting for preparing the inputs, decoding, sampling and final normalization. No compiler-level performance guarantee or unrestricted impossibility conclusion follows.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Work.Register.Guarantees` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

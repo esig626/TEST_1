@@ -70,3 +70,7 @@ Joint verification command `bash scripts/verify.sh theorem Statement.RadixCost M
 ## Outcome
 
 The two modules compile locally. Include `Radix.guarantees` in the joint resource target with [T33](T33_coord_20.md) and [T34](T34_register_01.md). Independent review and full verification remain open. The formal arithmetic counts do not establish a machine-level time bound for the sampler.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Work.Radix.Guarantees` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

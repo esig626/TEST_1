@@ -36,3 +36,7 @@ Use [T39](T39_coord_23.md) for the per-tape charges, plus at most $M(M-1)$ dyadi
 | T40-G | [`Joint.joint_grid : Joint.JointGrid`](../../Statement/JointGrid.lean) | Compiled |
 
 [A24](A24_chargeaudit_01.md) checks the revised events. Run `bash scripts/verify.sh theorem Statement.Resolution MinimaxTesting.resolution` at `97fd3c2` in the [pinned environment](../ENVIRONMENT.md). [Resolution](../../Statement/Resolution.lean) includes every prior [Execution](../../Statement/Execution.lean) conjunct unchanged. The original Execution waiter was withdrawn before it acquired the build lock. No partial check counts as certification. Both replays pending.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Joint.Access, DecisionClaims and Joint.JointGrid` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

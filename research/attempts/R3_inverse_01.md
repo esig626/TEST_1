@@ -65,3 +65,7 @@ bash scripts/verify.sh theorem Statement.GridInverse MinimaxTesting.Realization.
 ## Outcome
 
 R3-I compiled. The independent review, transitive axiom audit, kernel replays and log remain pending. The next step is [R4](R4_coord_26.md), to describe which rate sets arise by countable operations on the prescribed cells and to prove necessity as well as sufficiency. No general impossibility claim is made here.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Regions` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.

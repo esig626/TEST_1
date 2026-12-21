@@ -29,3 +29,7 @@ Outside any oracle implementation, the pilot uses $M(M-1)$ comparisons and at mo
 | [`Pilot.screened_grids`](../../Statement/PilotLimits.lean) | `abf7ed4` | `bash scripts/verify.sh theorem Statement.PilotLimits MinimaxTesting.Pilot.screened_grids` | [A18](A18_order_01.md) |
 
 Local Lean build passed with [pinned tools](../ENVIRONMENT.md). A joint target is planned to avoid duplicating the large export. Independent audit, transitive axiom checks and two-kernel replay remain pending. No impossibility conclusion.
+
+## Classification replay on 2026-12-21
+
+**Proved within the scope of `Pilot.ScreenClaims and Pilot.GridClaims` in [MinimaxTesting.classification](../../Statement/Classification.lean) at `c81c698`.** Its [Resolution](../../Statement/Resolution.lean) and [Execution](../../Statement/Execution.lean) components retain the full hypotheses. In the [pinned environment](../ENVIRONMENT.md) run `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification`. The [log](../logs/classification-c81c698.log) records the frozen checks, permitted axioms `[propext, Classical.choice, Quot.sound]`, Lean acceptance and independent replay of 55,477 declarations with exit 0. This supersedes earlier pending entries for the exported propositions. Diagnostic examples, separate sketches and machine performance estimates are excluded. See the [verification index](../VERIFICATION.md) for validation status.
