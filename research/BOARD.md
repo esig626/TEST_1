@@ -85,6 +85,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A12 | Audit the finite probability oracle, repeat perturbation, pushforward and convolution T13–15, then T16 assembly. | Active | sampling | [A12_sampling_01](attempts/A12_sampling_01.md) |
 | I18 | Independently seek an incompatibility for coarse square-root comparison or success exponents with a shared positive scale. Review high-degree or geometrically correlated laws. | Active | correlated | [I18_correlated_01](attempts/I18_correlated_01.md) |
 | T17 | Derive polynomially sized rational gains for the sequential optimizer using powered comparisons to avoid root evaluation. Formalize the comparison and accuracy guarantees. | Active | gain | [T17_gain_01](attempts/T17_gain_01.md) |
+| T18 | Prove a bounded-cost uniform integer sampler with a failure flag and an inverse cumulative lookup with a logarithmic comparison budget for arbitrary finite rational masses. | Active | random | [T18_random_01](attempts/T18_random_01.md) |
 
 ## Research avenues
 
@@ -170,6 +171,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent sampling review | A12 | [A12_sampling_01](attempts/A12_sampling_01.md) | Pending | Audit the finite probability oracle, repeat perturbation, pushforward and convolution T13–15, then T16 assembly. |
 | Overlooked coarse lower bounds | I18 | [I18_correlated_01](attempts/I18_correlated_01.md) | Pending | Independently seek an incompatibility for coarse square-root comparison or success exponents with a shared positive scale. Review high-degree or geometrically correlated laws. |
 | Rational optimization steps | T17 | [T17_gain_01](attempts/T17_gain_01.md) | Pending | Derive polynomially sized rational gains for the sequential optimizer using powered comparisons to avoid root evaluation. Formalize the comparison and accuracy guarantees. |
+| Exact sampling and random bits | T18 | [T18_random_01](attempts/T18_random_01.md) | Pending | Prove a bounded-cost uniform integer sampler with a failure flag and an inverse cumulative lookup with a logarithmic comparison budget for arbitrary finite rational masses. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
