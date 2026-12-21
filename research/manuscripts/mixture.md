@@ -2,7 +2,7 @@
 
 ## Abstract
 
-For a finite collection of probability laws, a single randomized decision must identify the true law from independent observations. We prove an attained dual representation for the minimum worst-case error and compare it with a converse based on a common mixture of the product laws. Each label may optimize the order and direction of its Rényi divergence separately. The converse is at least one minus the square root of the optimal probability of correct identification. A proof using the randomized posterior rule needs only order two for this last inequality.
+For a finite collection of probability laws, a single randomized decision must identify the true label from independent observations. We prove an attained dual representation for the infimum of the worst-case error and compare it with a converse based on a common mixture of the product laws. Each label may optimize the order and direction of its Rényi divergence separately. The converse is at least one minus the square root of the optimal probability of correct identification. A proof using the randomized posterior rule needs only order two for this last inequality.
 
 ## Setting
 
