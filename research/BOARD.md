@@ -63,6 +63,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T11 | Bound the error probability for one proposal vector per iteration by pathwise regret and elementary finite martingale moments. | Active | coord | [T11_coord_07](attempts/T11_coord_07.md) |
 | I12 | Seek incompatible coarse finite answers under deterministic exact unary queries with a shared positive scale by altering low-order agreement moments. | Active | coord | [I12_coord_08](attempts/I12_coord_08.md) |
 | I13 | Quantify indistinguishability under deterministic adaptive scalar probes on words, with optional exact two-position marginal matching. | Active | agree | [I13_agree_03](attempts/I13_agree_03.md) |
+| A9 | Reconstruct and challenge I10 projection, permutation, variance and correction, then I11 and I13 as available. | Active | discrepancy | [A9_discrepancy_01](attempts/A9_discrepancy_01.md) |
 
 ## Research avenues
 
@@ -126,6 +127,7 @@ During research, add each distinct approach as it is identified, including those
 | Online optimization from fresh samples | T11 | [T11_coord_07](attempts/T11_coord_07.md) | Pending | Bound the error probability for one proposal vector per iteration by pathwise regret and elementary finite martingale moments. |
 | Correlated intersections and two-sided hidden word laws | I12 | [I12_coord_08](attempts/I12_coord_08.md) | Pending | Seek incompatible coarse finite answers under deterministic exact unary queries with a shared positive scale by altering low-order agreement moments. |
 | Adaptive probes and agreement | I13 | [I13_agree_03](attempts/I13_agree_03.md) | Pending | Quantify indistinguishability under deterministic adaptive scalar probes on words, with optional exact two-position marginal matching. |
+| Independent review of word and mask constructions | A9 | [A9_discrepancy_01](attempts/A9_discrepancy_01.md) | Pending | Reconstruct and challenge I10 projection, permutation, variance and correction, then I11 and I13 as available. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
