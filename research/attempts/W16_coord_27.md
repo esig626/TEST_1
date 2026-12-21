@@ -17,3 +17,9 @@ The [overview](../RESULTS.md) is a synthesis of existing results. Its [proof tab
 **Proved in the cited scopes.** W1, W3, W4 and W7 supply the four comparisons, two growth laws, boundary and failure-of-convergence results and the finite implications. W2, W5 and W6 provide the linked alternatives, precision limitation and recovery. No general claim about arbitrary access to real numbers or cost of computing integrals is intended.
 
 The first draft at this stage omits any conclusions from the pending classification. Extend it only after the full verification target passes. Fresh review follows completion of the draft.
+
+## Expanded overview
+
+**Proved within the mapped scopes.** The first draft at `a667a40` preceded the joint verification. The [accepted joint declaration](../../Statement/Classification.lean) at `c81c698` now supports the two-grid inverse classification, order tests, arithmetic and sampling claims. Its [log](../logs/classification-c81c698.log) gives the printed revision and 55,477 checked declarations. The [evidence table](../RESULTS.md#formal-evidence) identifies every target. Only the proved access models are used. Machine performance and unproved sketches are excluded.
+
+Independent review uses [A25](A25_gridcheck_01.md) and [A27](A27_coverage_01.md) in addition to the underlying reviews for each existing manuscript. The clean repeat for Classification is in progress. A fresh overview referee is required.
