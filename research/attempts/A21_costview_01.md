@@ -115,12 +115,12 @@ For the last two columns hold the initial $b,K$ fixed with $K>0$, allow addition
 | Block bits $B$ | $z^8\log z$ | $n^6 E^3$ | $n^8\log n$ |
 | Tape bits | $z^{20}\log^2 z$ | $n^8 E^{14}$ | $n^{20}\log^2 n$ |
 | Table slots | $z^{19}$ | $n^{11}E^8$ | $n^{19}$ |
-| Units | $z^{33}$ | $n^{11}E^{17}$ | $n^{33}$ |
+| Units | $z^{33}$ | $n E^{22}$ | $n^{33}$ |
 | Operand bits $P$ | $z^{22}\log z$ | $n E^{22}$ | $n^{22}\log n$ |
-| Work function | $z^{77}\log^2 z$ | $n^{13}E^{61}$ | $n^{77}\log^2 n$ |
+| Work function | $z^{77}\log^2 z$ | $n^3 E^{66}$ | $n^{77}\log^2 n$ |
 | Store function | $z^{41}\log z$ | $n E^{33}$ | $n^{41}\log n$ |
 
-On the exponential path $a$ has order $n^3$, $R$ has order $n$, $U$ and $V$ have orders $n^8E^6$ and $n^{10}E^6$. The repeated scan of $V$ dominates the setup term $n^{19}E^{14}$ eventually. The $N$ term dominates the slots in `store`. On the linear path $U,V$ have orders $n^{14},n^{16}$, so setup dominates the units and slots dominate the memory factor. The pilot dominates both other schedules on admissible cells by coordinatewise monotonicity. For arbitrary extra precision or confidence use the general bound. A positive-scale input $b$ has no uniform bound in $n,M$ over all experiments.
+On the exponential path $a$ has order $n^3$, $R$ has order $n$, $U$ and $V$ have orders $n^8E^6$ and $n^{10}E^6$. **Correction after [A27](A27_coverage_01.md), sketch.** The first estimate missed the final $+P$ in [units](../../Statement/ResourceSchedule.lean). With $N$ of order $E^{11}$ and $L$ of order $n$, the accumulator term in $P$ has order $nE^{22}$. This dominates the repeated scan of $V$ of order $n^{11}E^{17}$. In turn the scan dominates the setup term $n^{19}E^{14}$ eventually. The $N$ term dominates the slots in `store`. On the linear path $U,V$ have orders $n^{14},n^{16}$, so setup dominates the units and slots dominate the memory factor. The pilot dominates both other schedules on admissible cells by coordinatewise monotonicity. For arbitrary extra precision or confidence use the general bound. A positive-scale input $b$ has no uniform bound in $n,M$ over all experiments.
 
 ### A21-G. Accuracy and cost exclusions
 

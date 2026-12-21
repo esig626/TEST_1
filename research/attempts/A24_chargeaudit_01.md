@@ -173,10 +173,10 @@ Let $Z=n+M+s_0+L+(Q-440M^3)+2$ for the free schedule. For the fixed schedule rep
 | CDF calls | $\le 2qU+Nn(M-2)\ell(d+2)$ | $O_\gamma(n^2E^{12})$ | $O_\gamma(n^{16})$ |
 | Prefix precision | $s$ bits | $O_\gamma(nE)$ | $O_\gamma(n^3)$ |
 | Tape bits | $HBR$ | $O_\gamma(n^8 E^{14})$ | $O_\gamma(n^{20}\log^2 n)$ |
-| Work estimate | $O(\mathrm{units}\,P^2)$ | $O_\gamma(n^{13} E^{61})$ | $O_\gamma(n^{77}\log^2 n)$ |
+| Work estimate | $O(\mathrm{units}\,P^2)$ | $O_\gamma(n^3 E^{66})$ | $O_\gamma(n^{77}\log^2 n)$ |
 | Memory estimate | $O((\mathrm{slots}+n(h+2)+M+U+V+N+1)P+HBR)$ | $O_\gamma(n E^{33})$ | $O_\gamma(n^{41}\log n)$ |
 
-For example $d=O(Z^7)$, $N=O(Z^{11})$, $V=O(Z^{16})$, $P=O(Z^{22}\log Z)$ and setup is $O(Z^{33})$. On the exponential path $d=O_\gamma(n^4E^3)$ and the repeated $V$ scans give $O_\gamma(n^{11}E^{17})$ units. Setup has order at most $n^{19}E^{14}$ there. On the linear path the $nVU$ term per pair dominates. This confirms the orders of the free schedule in A21 and also bounds the fixed schedule for fixed $b_0$. A varying promise floor must be charged separately. These are per-cell costs. They do not require an enumerable table of all CDF answers, an explicit tree of every branch, a traversal of all tapes, or realization of the whole infinite coupling in finite time.
+For example $d=O(Z^7)$, $N=O(Z^{11})$, $V=O(Z^{16})$, $P=O(Z^{22}\log Z)$ and setup is $O(Z^{33})$. On the exponential path $d=O_\gamma(n^4E^3)$ and the repeated $V$ scans give $O_\gamma(n^{11}E^{17})$ units. Setup has order at most $n^{19}E^{14}$ there. On the linear path the $nVU$ term per pair dominates. **Correction after [A27](A27_coverage_01.md), sketch.** The first estimate omitted the $+P$ in [units](../../Statement/ResourceSchedule.lean). For the exponential grid, the accumulator width is of order $n E^{22}$ from $L$ and $N^2$. This term dominates the scans in the reserved budget. The revised work estimate includes it and agrees with the revised A21 table. These are upper orders also for fixed $b_0$. A varying promise floor must be charged separately. These are per-cell costs. They do not require an enumerable table of all CDF answers, an explicit tree of every branch, a traversal of all tapes, or realization of the whole infinite coupling in finite time.
 
 ## Primary comparisons
 
