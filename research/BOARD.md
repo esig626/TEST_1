@@ -49,6 +49,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A6 | Independently audit I5–7 exact scalar access and T6 bit cost estimates. | Active | exact | [A6_exact_01](attempts/A6_exact_01.md) |
 | R2 | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. | Active | boundary | [R2_boundary_01](attempts/R2_boundary_01.md) |
 | T9 | Formalize a bounded integrand for the T2 importance proposal, unconditional normalization and uniform output error sufficient for all four tests. | Active | coord | [T9_coord_05](attempts/T9_coord_05.md) |
+| W4 | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. | Active | coord | [W4_coord_04](attempts/W4_coord_04.md) |
 
 ## Research avenues
 
@@ -98,6 +99,7 @@ During research, add each distinct approach as it is identified, including those
 | Audit exact scalar oracle obstruction | A6 | [A6_exact_01](attempts/A6_exact_01.md) | Pending | Independently audit I5–7 exact scalar access and T6 bit cost estimates. |
 | Continuum of rates with prescribed boundaries | R2 | [R2_boundary_01](attempts/R2_boundary_01.md) | Pending | Realize separated or coincident thresholds for both growth laws simultaneously, with arbitrary endpoint sequences. |
 | Normalize the power deficit using pairwise overlap | T9 | [T9_coord_05](attempts/T9_coord_05.md) | Pending | Formalize a bounded integrand for the T2 importance proposal, unconditional normalization and uniform output error sufficient for all four tests. |
+| Fourier theorem and sample-size manuscript | W4 | [W4_coord_04](attempts/W4_coord_04.md) | Pending | Write and validate the single-draw Fourier criterion and its finite and asymptotic implications. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
