@@ -2,7 +2,7 @@
 
 [Research brief](BRIEF.md) · [Frozen proposition](../Statement.lean#L120-L129) · [Attempt record](attempts/TEMPLATE.md)
 
-**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. No manuscript authorised by the evidence to date.
+**Research active, question open.** [Pi setup and reproduction](ENVIRONMENT.md). [Statement replay](logs/statement-ede2b48.log). Working branch `research/strong-converse`, frozen base `0110369`. F1 and the joint path realization have passed both kernels. Computational and asymptotic questions remain open.
 
 ## Work available
 
@@ -10,7 +10,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 
 | ID | Question or deliverable | State | Agent | Attempt records |
 | --- | --- | --- | --- | --- |
-| F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Active | formal | [F1_formal_01](attempts/F1_formal_01.md) |
+| F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Proved | formal | [F1_formal_01](attempts/F1_formal_01.md) |
 | T1 | Construct a tensorisation of the full mixture. Apply the [four tests](BRIEF.md#four-tests-of-tightness) and report [analytical size and evaluation cost](BRIEF.md#computational-usefulness) under both growth laws. | Active | construct | [T1_construct_01](attempts/T1_construct_01.md) |
 | I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Active | obstruction | [I1_obstruction_01](attempts/I1_obstruction_01.md) |
 | I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Active | obstruction | [I2_obstruction_02](attempts/I2_obstruction_02.md) |
@@ -18,10 +18,10 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Active | coord | [L1_coord_01](attempts/L1_coord_01.md) |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Active | coord | [N1_coord_01](attempts/N1_coord_01.md) |
 | T2 | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. | Active | coord | [T2_coord_01](attempts/T2_coord_01.md) |
-| A1 | Review T1, I1, I2, realization and finite transfer at their recorded revisions. | Active | audit | [A1_audit_01](attempts/A1_audit_01.md) |
+| A1 | Review T1, I1, I2, realization and finite transfer at their recorded revisions. | Review recorded | audit | [A1_audit_01](attempts/A1_audit_01.md) |
 | T3 | Build and cost the exact power norm transform from individual moments. | Active | construct | [T3_construct_02](attempts/T3_construct_02.md) |
 | X1 | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. | Active | coord | [X1_coord_01](attempts/X1_coord_01.md) |
-| A2 | Check F1, T1 finite comparison and X1. | Active | refcheck | [A2_refcheck_01](attempts/A2_refcheck_01.md) |
+| A2 | Check F1, T1 finite comparison and X1. | Review recorded | refcheck | [A2_refcheck_01](attempts/A2_refcheck_01.md) |
 | I3 | For every n and M show 1/k ≤ 1−B ≤ √(2/M) versus minimax success between 1/M and 2/M with k=ceil√M using a common atom and binary tests. Investigate equality. | Active | formal | [I3_formal_02](attempts/I3_formal_02.md) |
 | T4 | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. | Active | construct | [T4_construct_03](attempts/T4_construct_03.md) |
 | R1 | Prove in Lean that arbitrary limiting behaviour can be prescribed along countably many distinct rates in both regimes simultaneously. Relate finite and permanent sample tests to admissible sets. | Active | coord | [R1_coord_02](attempts/R1_coord_02.md) |
@@ -33,7 +33,7 @@ During research, add each distinct approach as it is identified, including those
 
 | Approach and work item | Requirement addressed | Agent and attempt | Evidence or first obstruction | Next action or reason resolved |
 | --- | --- | --- | --- | --- |
-| Decision rules, minimax, Hölder and order two | F1 | [F1_formal_01](attempts/F1_formal_01.md) | Pending | Prove the full frozen proposition in all universes using rule analysis, finite dimensional minimax, measurable selection, directional Hölder and order two accuracy. |
+| Decision rules, minimax, Hölder and order two | F1 | [F1_formal_01](attempts/F1_formal_01.md) | [Both kernels](logs/f1-a0bfb55.log) | Repeat at the manuscript revision. |
 | Power means and characteristic functions | T1 | [T1_construct_01](attempts/T1_construct_01.md) | Pending | Assess all tests and costs of single-observation transforms. |
 | Success exponent and oracle obstructions | I1 | [I1_obstruction_01](attempts/I1_obstruction_01.md) | Pending | Challenge all tests under both laws and specify access and recovery. |
 | Finite inversion and limits | N1 | [N1_coord_01](attempts/N1_coord_01.md) | Pending | Formalise sharp finite implications of the two-sided guarantee and limit equivalences for arbitrary arrays. Investigate sample sets. |
@@ -78,8 +78,9 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | I2.1–3 at `6f558f6` | sketch | [audit](attempts/A1_audit_01.md) | Reviewed | See audit | Pending | Open |
 | E1-R, L1-R at `c815492` | proved | [audit](attempts/A1_audit_01.md) | Scope checked | Analytic | [Both kernels](logs/rates-c815492.log) | Only the simultaneous path realization theorem |
 | N1 transfer at `c815492` | sketch | [audit](attempts/A1_audit_01.md) | Scope checked | Analytic | Pending | Open |
-| F1 at `39492f2` | sketch | [refcheck](attempts/A2_refcheck_01.md) | In review | Analytic | Exact type check in progress | Open |
-| Power at `5ee0705` and X1 | sketch | [refcheck](attempts/A2_refcheck_01.md) | In review | Analytic | Pending | Open |
+| F1 at `39492f2` | proved | [refcheck](attempts/A2_refcheck_01.md) | No unresolved objection | Analytic | [F1 replay](logs/f1-a0bfb55.log) | Exact frozen type accepted |
+| Power at `5ee0705`, T3 and X1 at `9d3fb37` | sketch | [refcheck](attempts/A2_refcheck_01.md) | No unresolved objection to inequalities | Analytic | Replay in progress | Cost open |
+| T2 at `790ef46`, A2-G/R and I3 | sketch | [cost_review](attempts/A3_cost_01.md) | Review in progress | Pending | Pending | Open |
 
 ## Handover
 

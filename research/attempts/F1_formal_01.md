@@ -16,15 +16,15 @@ The frozen finite-sample theorem for arbitrary universes. See the [shared board]
 
 | Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
 | --- | --- | --- | --- | --- |
-| F1-R | For every frozen experiment and rule the per-label error is one minus the diagonal success, the global and minimax risks lie in [0,1], and the last accuracy inequality holds. | sketch | `Statement.FormalRules` | Statement |
-| F1-S | For every experiment there are common weights bounding the weighted success of every rule above by 1 minus the minimax risk. | sketch | `Statement.FormalMinimax`, separating the open lower orthant from the attainable error vectors | F1-R and Mathlib geometric Hahn–Banach |
-| F1-D | For every experiment and every dominating probability measure the entire first conjunct of `MixtureTheorem` holds. | sketch | `Statement.FormalDual`, identify the product density on measurable rectangles and split maximizer ties uniformly | F1-S and finite product Fubini |
-| F1-H | For each order greater than one, arbitrary two probability measures and a decision with true error bounded by ε in (0,1], its full contribution is at most its selection probability under the auxiliary law. | sketch | `Statement.FormalHolder`, apply extended Hölder to the selection and its complement with each absolute continuity checked separately | F1-R and Mathlib Hölder |
-| F1-C | The full frozen mixture converse is at most the minimax risk for all frozen experiments. | sketch | `Statement.FormalConverse`, sum the per-decision bounds after taking each order supremum, then take the weight supremum | F1-H |
-| F1-A | For every frozen experiment the full mixture converse is at least one minus the square root of the minimax success. | sketch | Order two at least favourable weights, using a posterior decision rule to control the weighted second moments | F1-S and F1-C |
-| F1 | `MinimaxTesting.MixtureTheorem.{u}` for every universe u | sketch | Assemble the preceding claims | F1-D, F1-C, F1-A and F1-R |
+| F1-R | For every frozen experiment and rule the per-label error is one minus the diagonal success, the global and minimax risks lie in [0,1], and the last accuracy inequality holds. | proved | `Statement.FormalRules` | Statement |
+| F1-S | For every experiment there are common weights bounding the weighted success of every rule above by 1 minus the minimax risk. | proved | `Statement.FormalMinimax`, separating the open lower orthant from the attainable error vectors | F1-R and Mathlib geometric Hahn–Banach |
+| F1-D | For every experiment and every dominating probability measure the entire first conjunct of `MixtureTheorem` holds. | proved | `Statement.FormalDual`, identify the product density on measurable rectangles and split maximizer ties uniformly | F1-S and finite product Fubini |
+| F1-H | For each order greater than one, arbitrary two probability measures and a decision with true error bounded by ε in (0,1], its full contribution is at most its selection probability under the auxiliary law. | proved | `Statement.FormalHolder`, apply extended Hölder to the selection and its complement with each absolute continuity checked separately | F1-R and Mathlib Hölder |
+| F1-C | The full frozen mixture converse is at most the minimax risk for all frozen experiments. | proved | `Statement.FormalConverse`, sum the per-decision bounds after taking each order supremum, then take the weight supremum | F1-H |
+| F1-A | For every frozen experiment the full mixture converse is at least one minus the square root of the minimax success. | proved | Order two at least favourable weights, using a posterior decision rule to control the weighted second moments | F1-S and F1-C |
+| F1 | `MinimaxTesting.MixtureTheorem.{u}` for every universe u | proved | Assemble the preceding claims | F1-D, F1-C, F1-A and F1-R |
 
-Labels remain provisional until both replays, the audit and independent review are complete.
+The complete theorem passed the exact-type check, axiom audit and both kernel replays. Component rows refer to its transitive proof, without separate standalone replays.
 
 ## Attempt history
 
@@ -61,7 +61,7 @@ F1 proposes no negative result and excludes no algorithms.
 
 ## Independent audit
 
-The independent auditor should check the finite-dimensional separation, arbitrary-space product density, zero weights, normalization off the full-measure set, infinite moments, and the positive tolerance restriction when the infimum is zero. Literature comparison and verdict pending. There is no numerical evidence to replicate.
+[A2](A2_refcheck_01.md) independently reconstructed the proof, challenged the separation, absolute continuity and endpoint cases, checked the Lean scope and compared primary sources. No unresolved mathematical objection. There is no numerical evidence to replicate.
 
 ## Formal verification
 
@@ -71,17 +71,17 @@ All types below use the implicit parameters of the linked declarations. All qual
 
 | Claim ID | Exact Lean type after section parameters | Revision, module and declaration | Command | Log and exit status | Independent reviewer |
 | --- | --- | --- | --- | --- | --- |
-| F1-R | `(∑ d ∈ (Finset.univ : Finset (Fin M)).erase c, E.alpha K d c) = 1 - E.alpha K c c` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L97) `Experiment.error_eq_sub` | F1 dependency | Pending | Pending |
-| F1-R | `E.globalError K ∈ Set.Icc (0 : ℝ) 1` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L110) `Experiment.globalError_mem` | F1 dependency | Pending | Pending |
-| F1-R | `E.minimaxRisk ∈ Set.Icc (0 : ℝ) 1` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L122) `Experiment.minimaxRisk_mem` | F1 dependency | Pending | Pending |
-| F1-R | `1 - Real.sqrt (1 - E.minimaxRisk) ≥ E.minimaxRisk / 2` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L131) `Experiment.sqrt_accuracy` | F1 dependency | Pending | Pending |
-| F1-S | `∃ w : Weights M, ∀ K, E.weightedSuccess w K ≤ 1 - E.minimaxRisk` | 7dd9e57 [FormalMinimax](../../Statement/FormalMinimax.lean#L101) `Experiment.least_favourable` | F1 dependency | Pending | Pending |
-| F1-D | `∀ μ : ProbabilityMeasure X, (∀ c, (E.R c : Measure X) ≪ (μ : Measure X)) → ∃ w : Weights M, (∀ v : Weights M, E.weightedIntegral μ w ≤ E.weightedIntegral μ v) ∧ E.minimaxRisk = 1 - E.weightedIntegral μ w` | 7dd9e57 [FormalDual](../../Statement/FormalDual.lean#L136) `Experiment.dual` | F1 dependency | Pending | Pending |
-| F1-H | `ε ∈ Set.Ioc (0 : ℝ) 1 → 1 - (∫ x, K.weight c x ∂P) ≤ ε → ∀ a : Set.Ioi (1 : ℝ), contribution ε P Q a ≤ ↑(∫ x, K.weight c x ∂Q)` | 31d42c3 [FormalHolder](../../Statement/FormalHolder.lean#L98) `DecisionRule.contribution_le`, for probability measures P and Q | F1 dependency | Pending | Pending |
-| F1-C | `E.minimaxRisk ≥ E.mixtureConverse` | 31d42c3 [FormalConverse](../../Statement/FormalConverse.lean#L41) `Experiment.converse` | F1 dependency | Pending | Pending |
-| F1-A | `E.mixtureConverse ≥ 1 - Real.sqrt (1 - E.minimaxRisk)` | 39492f2 [FormalAccuracy](../../Statement/FormalAccuracy.lean#L95) `Experiment.accuracy` with [FormalPosterior](../../Statement/FormalPosterior.lean#L29) | F1 dependency | Pending | Pending |
-| F1 | `MinimaxTesting.MixtureTheorem.{u}` | 39492f2 [Statement.Formal](../../Statement/Formal.lean#L13) `MinimaxTesting.mixtureProof` | `bash scripts/verify.sh f1 Statement.Formal MinimaxTesting.mixtureProof` | Pending | Pending |
+| F1-R | `(∑ d ∈ (Finset.univ : Finset (Fin M)).erase c, E.alpha K d c) = 1 - E.alpha K c c` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L97) `Experiment.error_eq_sub` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-R | `E.globalError K ∈ Set.Icc (0 : ℝ) 1` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L110) `Experiment.globalError_mem` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-R | `E.minimaxRisk ∈ Set.Icc (0 : ℝ) 1` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L122) `Experiment.minimaxRisk_mem` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-R | `1 - Real.sqrt (1 - E.minimaxRisk) ≥ E.minimaxRisk / 2` | 7dd9e57 [FormalRules](../../Statement/FormalRules.lean#L131) `Experiment.sqrt_accuracy` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-S | `∃ w : Weights M, ∀ K, E.weightedSuccess w K ≤ 1 - E.minimaxRisk` | 7dd9e57 [FormalMinimax](../../Statement/FormalMinimax.lean#L101) `Experiment.least_favourable` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-D | `∀ μ : ProbabilityMeasure X, (∀ c, (E.R c : Measure X) ≪ (μ : Measure X)) → ∃ w : Weights M, (∀ v : Weights M, E.weightedIntegral μ w ≤ E.weightedIntegral μ v) ∧ E.minimaxRisk = 1 - E.weightedIntegral μ w` | 7dd9e57 [FormalDual](../../Statement/FormalDual.lean#L136) `Experiment.dual` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-H | `ε ∈ Set.Ioc (0 : ℝ) 1 → 1 - (∫ x, K.weight c x ∂P) ≤ ε → ∀ a : Set.Ioi (1 : ℝ), contribution ε P Q a ≤ ↑(∫ x, K.weight c x ∂Q)` | 31d42c3 [FormalHolder](../../Statement/FormalHolder.lean#L98) `DecisionRule.contribution_le`, for probability measures P and Q | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-C | `E.minimaxRisk ≥ E.mixtureConverse` | 31d42c3 [FormalConverse](../../Statement/FormalConverse.lean#L41) `Experiment.converse` | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1-A | `E.mixtureConverse ≥ 1 - Real.sqrt (1 - E.minimaxRisk)` | 39492f2 [FormalAccuracy](../../Statement/FormalAccuracy.lean#L95) `Experiment.accuracy` with [FormalPosterior](../../Statement/FormalPosterior.lean#L29) | F1 dependency | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
+| F1 | `MinimaxTesting.MixtureTheorem.{u}` | 39492f2 [Statement.Formal](../../Statement/Formal.lean#L13) `MinimaxTesting.mixtureProof` | `bash scripts/verify.sh f1 Statement.Formal MinimaxTesting.mixtureProof` | [F1 log](../logs/f1-a0bfb55.log), exit 0 | [A2](A2_refcheck_01.md) |
 
 ## Outcome
 
-Lean elaborated the entire frozen proposition in a separate module at arbitrary universe level. The coordinator owns the exact-type and transitive axiom audit, both kernel replays and the fresh-checkout rerun. Review and these checks remain pending. This result alone leaves all tensorization, cost, asymptotic and sample-size requirements open.
+**F1 proved.** At `a0bfb55` the complete proof sources matched `39492f2`. The audit reported only propext, Classical.choice and Quot.sound. Lean accepted and Lean4Lean checked 34,981 declarations. [Full output](../logs/f1-a0bfb55.log). A separate clean worktree repeat for manuscript validation is queued at `9b2858b`. F1 alone leaves tensorization, cost, asymptotic and sample-size questions open.
