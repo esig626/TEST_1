@@ -23,6 +23,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | X1 | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. | Active | coord | [X1_coord_01](attempts/X1_coord_01.md) |
 | A2 | Check F1, T1 finite comparison and X1. | Active | refcheck | [A2_refcheck_01](attempts/A2_refcheck_01.md) |
 | I3 | For every n and M show 1/k ≤ 1−B ≤ √(2/M) versus minimax success between 1/M and 2/M with k=ceil√M using a common atom and binary tests. Investigate equality. | Active | formal | [I3_formal_02](attempts/I3_formal_02.md) |
+| T4 | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. | Active | construct | [T4_construct_03](attempts/T4_construct_03.md) |
 
 ## Research avenues
 
@@ -46,6 +47,7 @@ During research, add each distinct approach as it is identified, including those
 | Extended logarithmic rates | X1 | [X1_coord_01](attempts/X1_coord_01.md) | Pending | Transfer lower and upper limits under pointwise multiplicative constants including zero probabilities. Connect the finite and asymptotic tests directly to the frozen risk. |
 | Independent formal scope and literature review | A2 | [A2_refcheck_01](attempts/A2_refcheck_01.md) | Pending | Check F1, T1 finite comparison and X1. |
 | Grouped partial reveals | I3 | [I3_formal_02](attempts/I3_formal_02.md) | Pending | For every n and M show 1/k ≤ 1−B ≤ √(2/M) versus minimax success between 1/M and 2/M with k=ceil√M using a common atom and binary tests. Investigate equality. |
+| Finite-dimensional Fourier inversion | T4 | [T4_construct_03](attempts/T4_construct_03.md) | Pending | Obtain a bounded analytical formula for integrated power via single-draw characteristic functions. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
