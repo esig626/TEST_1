@@ -64,6 +64,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | Pending | Prove an analytical expression count for T2 with a concrete single-letter input interface. Keep implementation obligations separate. | pending D3 |
 | [D6-01](attempts/D6-01.md) | D6 | coordinator | 2026-12-22, afdb149 | Pending | Repeat the complete T2 check at 93d07b3 in a fresh detached worktree of this repository. Only use the pinned toolchain and prepared dependencies. | fresh referee pending |
 | [D7-01](attempts/D7-01.md) | D7 | avenues reviewer | 2026-12-22, 2825003 | Pending | Challenge current assumptions and search for untried direct methods in the primary literature. Interim review, no closure verdict. | fresh independent search |
+| [D3-15](attempts/D3-15.md) | D3 | impossibility | 2026-12-22, 37968fc | Pending | Check D1-08 projected rank argument, shared weight LP, sparse reverse and full cost at fixed local rank. | independent of construction |
 
 ## Research avenues
 
