@@ -13,7 +13,7 @@ When research begins, assign T1 and I1 to different agents at the outset. Run bo
 | F1 | Verify the attained dual minimum, full mixture converse and both accuracy inequalities in `MinimaxTesting.MixtureTheorem`. | Active | formal | [F1_formal_01](attempts/F1_formal_01.md) |
 | T1 | Construct a tensorisation of the full mixture. Apply the [four tests](BRIEF.md#four-tests-of-tightness) and report [analytical size and evaluation cost](BRIEF.md#computational-usefulness) under both growth laws. | Active | construct | [T1_construct_01](attempts/T1_construct_01.md) |
 | I1 | Independently investigate [impossibility](BRIEF.md#independent-investigation-of-impossibility) for each test and for all four jointly. Separate information loss from computational lower bounds. | Active | obstruction | [I1_obstruction_01](attempts/I1_obstruction_01.md) |
-| I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Unclaimed | | |
+| I2 | For each established obstruction, identify the missing information. Prove what every successful method needs and investigate whether supplying that information suffices. | Active | obstruction | [I2_obstruction_02](attempts/I2_obstruction_02.md) |
 | E1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil\exp(n\gamma)\rceil$. Analyse any remaining rates. | Active | coord | [E1_coord_01](attempts/E1_coord_01.md) |
 | L1 | Establish necessary and sufficient conditions separately for $e_n^\star\to0$ and $e_n^\star\to1$ when $M_n=\lceil n\gamma\rceil$. Analyse any remaining rates. | Active | coord | [L1_coord_01](attempts/L1_coord_01.md) |
 | N1 | Derive finite necessary and sufficient sample size conditions for both error targets, first for $n,M$ and then for each growth law. | Active | coord | [N1_coord_01](attempts/N1_coord_01.md) |
@@ -32,6 +32,7 @@ During research, add each distinct approach as it is identified, including those
 | Realizability and exponential grids | E1 | [E1_coord_01](attempts/E1_coord_01.md) | Pending | Determine rate sets via the grid of ceiling cells and realize unrestricted risks. |
 | Linear grids and uniform success floor | L1 | [L1_coord_01](attempts/L1_coord_01.md) | Pending | Determine rate sets for the linear grid and the subexponential squeeze. |
 | Adaptive integration and sampling | T2 | [T2_coord_01](attempts/T2_coord_01.md) | Pending | Investigate polynomial relative evaluation via pairwise importance sampling with discretized log ratios and stochastic optimization. |
+| Clipped Chernoff tilt | I2 | [I2_obstruction_02](attempts/I2_obstruction_02.md) | Pending | Recover linear error exponents and compare exponential rates. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
