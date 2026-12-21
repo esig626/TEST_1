@@ -95,6 +95,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | A15 | Challenge T20–22 exact draws, integer costs and simultaneous confidence conclusions. Check the joint computation scope against the frozen tests. | Active | coupling | [A15_coupling_01](attempts/A15_coupling_01.md) |
 | T23 | Construct a joint probability space for finite output laws at all pairs n,M, suitable for simultaneous confidence with arbitrary dependence. | Active | allcells | [T23_allcells_02](attempts/T23_allcells_02.md) |
 | T24 | Construct explicit finite laws for the capped estimator including a failure atom. Connect each complete terminal law to a joint confidence theorem. | Active | coord | [T24_coord_15](attempts/T24_coord_15.md) |
+| T25 | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. | Active | tapes | [T25_tapes_01](attempts/T25_tapes_01.md) |
 
 ## Research avenues
 
@@ -190,6 +191,7 @@ During research, add each distinct approach as it is identified, including those
 | Independent review of finite bits and simultaneous validity | A15 | [A15_coupling_01](attempts/A15_coupling_01.md) | Pending | Challenge T20–22 exact draws, integer costs and simultaneous confidence conclusions. Check the joint computation scope against the frozen tests. |
 | Coupling finite laws | T23 | [T23_allcells_02](attempts/T23_allcells_02.md) | Pending | Construct a joint probability space for finite output laws at all pairs n,M, suitable for simultaneous confidence with arbitrary dependence. |
 | Output laws of bounded computations | T24 | [T24_coord_15](attempts/T24_coord_15.md) | Pending | Construct explicit finite laws for the capped estimator including a failure atom. Connect each complete terminal law to a joint confidence theorem. |
+| Operational meaning of adaptive finite random tapes | T25 | [T25_tapes_01](attempts/T25_tapes_01.md) | Pending | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. |
 
 Before proposing completion, have an independent reviewer check for missed approaches and compare the evidence with the [completion criteria](BRIEF.md#persistence-and-completion). Record the review below. Any outstanding requirement stays open unless a verified theorem settles it or proves it impossible.
 
