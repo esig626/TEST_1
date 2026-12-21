@@ -77,3 +77,7 @@ The [source map](../manuscripts/execution.md#formal-record) gives the exact comp
 ## Outcome
 
 [W14](../manuscripts/execution.md) is drafted from the verified active-cell results. Remaining checks are fresh manuscript review and the coordinator's independent clean repeat at `c81c698`. See the [verification index](../VERIFICATION.md), [board](../BOARD.md#manuscripts-and-final-review) and [W15](W15_screenpaper_01.md) for subsequent status and extent of the joint conclusions.
+
+## Final validation
+
+**Validated 2026-12-21.** The [independent referee](V14_execverify_01.md) accepted the manuscript at `607bd36`. The coordinator reran `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification` at detached clean revision `c81c698` in the [pinned environment](../ENVIRONMENT.md). Both frozen checks passed. The transitive audit reported `[propext, Classical.choice, Quot.sound]`. Lean accepted and Lean4Lean replayed 55,477 declarations with exit 0. See the [clean log](../logs/clean-classification-c81c698.log). The [verification index](../VERIFICATION.md) records the repeats for the other cited targets. No open referee objections remain in the stated scope.

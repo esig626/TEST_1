@@ -78,3 +78,7 @@ In the [pinned environment](../ENVIRONMENT.md) use Lean 4.37.0-rc1, bundled Lean
 ## Outcome
 
 Draft complete. The [board](../BOARD.md#manuscripts-and-final-review) tracks the remaining independent manuscript review and coordinator repetition of `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification` at `c81c698`. Exact numerical equality and convergence have no finite decision procedure supplied by this draft. No new universal obstruction or final research verdict is claimed.
+
+## Final validation
+
+**Validated 2026-12-21.** The [independent referee](V13_ratecheck_01.md) accepted the manuscript at `aa54b3d`. The coordinator reran `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification` at detached clean revision `c81c698` in the [pinned environment](../ENVIRONMENT.md). Both frozen checks passed. The transitive audit reported `[propext, Classical.choice, Quot.sound]`. Lean accepted and Lean4Lean replayed 55,477 declarations with exit 0. See the [clean log](../logs/clean-classification-c81c698.log). The [verification index](../VERIFICATION.md) records the repeats for the other cited targets. No open referee objections remain in the stated scope.

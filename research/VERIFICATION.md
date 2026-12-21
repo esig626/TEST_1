@@ -18,7 +18,7 @@ Each row identifies the exact command arguments and revisions for a single verif
 | W9 | `theorem Statement.Streaming MinimaxTesting.streaming` | [e6d5475](logs/streaming-e6d5475.log) | [e6d5475](logs/clean-streaming-e6d5475.log) | 53,559 |
 | W10 | `theorem Statement.CostObstruction MinimaxTesting.costObstruction` | [e6d5475](logs/cost-obstruction-e6d5475.log) | [e6d5475](logs/clean-cost-obstruction-e6d5475.log) | 45,393 |
 | W11–12 | `theorem Statement.Computation MinimaxTesting.computation` | [4639118](logs/computation-4639118.log) | [4639118](logs/clean-computation-4639118.log) | 54,626 |
-| R3–4, T27–40 | `theorem Statement.Classification MinimaxTesting.classification` | [c81c698](logs/classification-c81c698.log) | Pending at `c81c698` | 55,477 |
+| W13–15, R3–4, T27–40 | `theorem Statement.Classification MinimaxTesting.classification` | [c81c698](logs/classification-c81c698.log) | [c81c698](logs/clean-classification-c81c698.log) | 55,477 |
 
 ## Reproduction and interpretation
 
@@ -34,4 +34,4 @@ Run `python3 research/check-evidence.py` with the local Git history to check the
 
 Early runs took place in the working checkout while other work was active. The independent repeats use detached clean checkouts. When the two revision labels differ, the local Lean sources reachable from the target through its imports were compared between the revisions. The historical [interrupted Streaming build](logs/streaming-89c35fb-exit137.log) did not reach an audit and is excluded. See [H1](attempts/H1_coord_12.md) for the recovery.
 
-Each manuscript gives the mapping from its results to declarations. Mathematical scope is reviewed separately. In particular, the existence of a finite tape in Computation and the counters for a concrete execution in Resolution are different statements. External costs of evaluating integrals are not measured by either kernel.
+Each manuscript gives the mapping from its results to declarations. The [W16 overview](RESULTS.md#formal-evidence) uses the same checked targets. Mathematical scope is reviewed separately. In particular, the existence of a finite tape in Computation and the counters for a concrete execution in Resolution are different statements. External costs of evaluating integrals are not measured by either kernel.

@@ -88,3 +88,7 @@ These are the archived checks in the [pinned environment](../ENVIRONMENT.md), Le
 ## Outcome
 
 Drafted [screening.md](../manuscripts/screening.md) from the verified results. The [board](../BOARD.md#research-avenues) tracks the scope of the related [W13](W13_ratepaper_01.md) and [W14](W14_executionpaper_01.md) manuscripts. The fresh manuscript referee and the coordinator's independent repeat of Classification at `c81c698` remain separate validation steps. No Lean jobs were run for this writing assignment.
+
+## Final validation
+
+**Validated 2026-12-21.** The [independent referee](V15_screenverify_01.md) accepted the manuscript at `3080879`. The coordinator reran `bash scripts/verify.sh theorem Statement.Classification MinimaxTesting.classification` at detached clean revision `c81c698` in the [pinned environment](../ENVIRONMENT.md). Both frozen checks passed. The transitive audit reported `[propext, Classical.choice, Quot.sound]`. Lean accepted and Lean4Lean replayed 55,477 declarations with exit 0. See the [clean log](../logs/clean-classification-c81c698.log). The [verification index](../VERIFICATION.md) records the repeats for the other cited targets. No open referee objections remain in the stated scope.
