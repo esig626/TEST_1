@@ -131,6 +131,7 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | H2 | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. | Active | coord | [H2_coord_25](attempts/H2_coord_25.md) |
 | L3 | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. | Active | sources | [L3_sources_01](attempts/L3_sources_01.md) |
 | R3 | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. | Active | inverse | [R3_inverse_01](attempts/R3_inverse_01.md) |
+| R4 | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. | Active | coord | [R4_coord_26](attempts/R4_coord_26.md) |
 
 ## Research avenues
 
@@ -262,6 +263,7 @@ During research, add each distinct approach as it is identified, including those
 | Navigation and reproducibility | H2 | [H2_coord_25](attempts/H2_coord_25.md) | Active | Map each requirement and attempted route to evidence or unresolved scope, verify local references and record all first and repeat commands. |
 | Curated primary references | L3 | [L3_sources_01](attempts/L3_sources_01.md) | Active | Collect and independently verify the key primary results behind the main comparison and computational methods. Identify any missed exact prior result. |
 | Simultaneous inverse for arbitrary grid assignments | R3 | [R3_inverse_01](attempts/R3_inverse_01.md) | Pending | Show any two arrays of bounded scalar values on the integer grids prescribe all real path limits simultaneously using one array of admissible experiments, with the exact finite factor eventually. |
+| Explicit countable set operations on grid intervals | R4 | [R4_coord_26](attempts/R4_coord_26.md) | Pending | Give a constructive classification of possible limit sets as countable operations on half-open grid intervals, including the joint inverse for both entire continua of rates. |
 
 ### Decisions on partial and superseded routes
 
