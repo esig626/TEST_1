@@ -39,6 +39,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | Pending | Audit D1-01 and D2-01 independently. Check the supplied diagnostics and primary references independently of the coordinator. | independent of D1 and D2 |
 | [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | Pending | Test convexity and duality for the order optimisation after D1-01. Control the cost of the fully optimised constraint. | pending independent audit |
 | [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | Pending | Investigate reverse-branch discontinuities and whether they survive common optimisation and arbitrary support and moment queries. | pending D3 |
+| [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | Pending | Verify D1-02 in Lean. Start with a sufficient statistic and an exact transform, then give explicit inversion and accounting. | scope and later fresh auditor |
 
 ## Research avenues
 
