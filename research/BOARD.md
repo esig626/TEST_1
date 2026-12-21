@@ -98,8 +98,8 @@ T1 and I1 started in parallel in separate contexts. I2 examines what information
 | T25 | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. | Active | tapes | [T25_tapes_01](attempts/T25_tapes_01.md) |
 | W9 | Write a manuscript from the verified Streaming theorem including exact hypotheses, proof maps and the mathematical distinction between conditional concentration and unconditional estimation. | Active | optimizer | [W9_optimizer_01](attempts/W9_optimizer_01.md) |
 | T26 | Construct a bounded decision tree for every positive-scale cell whose output law is exactly the capped recursion. Prove a fixed upper bound on the fair bit budget. | Active | coord | [T26_coord_16](attempts/T26_coord_16.md) |
-| A16 | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. | Active | execution | [A16_execution_01](attempts/A16_execution_01.md) |
-| V9 | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. | Active | referee | [V9_referee_09](attempts/V9_referee_09.md) |
+| A16 | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. | Accepted | execution | [A16_execution_01](attempts/A16_execution_01.md) |
+| V9 | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. | Accepted | referee | [V9_referee_09](attempts/V9_referee_09.md) |
 | T27 | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. | Active | coord | [T27_coord_17](attempts/T27_coord_17.md) |
 | T28 | Exhibit and verify a full-code prefix lookup using only two cached endpoints plus logarithmically many CDF calls for each retained letter row, with exactly the desired law. | Active | interval | [T28_interval_01](attempts/T28_interval_01.md) |
 | T29 | Verify the size, arithmetic operations and integer values of an explicit shared table schedule for pair forward states without enumerating full codes. | Active | table | [T29_table_01](attempts/T29_table_01.md) |
@@ -201,8 +201,8 @@ During research, add each distinct approach as it is identified, including those
 | Operational meaning of adaptive finite random tapes | T25 | [T25_tapes_01](attempts/T25_tapes_01.md) | Pending | Realize a depth-H adaptive tree of exact integer sampling calls by independent finite fair bits, and prove that its unconditional test probability is the recursive sum with local tape subweights. |
 | Verified normalized proposal, finite optimization and quantization | W9 | [W9_optimizer_01](attempts/W9_optimizer_01.md) | Pending | Write a manuscript from the verified Streaming theorem including exact hypotheses, proof maps and the mathematical distinction between conditional concentration and unconditional estimation. |
 | Realization of the complete sampler on finite tapes | T26 | [T26_coord_16](attempts/T26_coord_16.md) | Pending | Construct a bounded decision tree for every positive-scale cell whose output law is exactly the capped recursion. Prove a fixed upper bound on the fair bit budget. |
-| Audit realization of probability and output laws | A16 | [A16_execution_01](attempts/A16_execution_01.md) | Pending | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. |
-| Fresh referee for optimizer manuscript | V9 | [V9_referee_09](attempts/V9_referee_09.md) | Pending | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. |
+| Audit realization of probability and output laws | A16 | [A16_execution_01](attempts/A16_execution_01.md) | Accepted | Challenge the finite-bit tree, terminal measure, coupling and confidence link T23–26 and independently reproduce operational diagnostics. |
+| Fresh referee for optimizer manuscript | V9 | [V9_referee_09](attempts/V9_referee_09.md) | Accepted | Independently referee optimizer.md at 92cd58b against the verified scope of Streaming at e6d5475 and the complete brief. |
 | Accuracy relative to the original Fourier score | T27 | [T27_coord_17](attempts/T27_coord_17.md) | Pending | Strengthen the successful output event to compare with the actual Fourier score of the supplied experiment and derive a tunable relative precision bound. |
 | Implicit integer lookup for large rows | T28 | [T28_interval_01](attempts/T28_interval_01.md) | Pending | Exhibit and verify a full-code prefix lookup using only two cached endpoints plus logarithmically many CDF calls for each retained letter row, with exactly the desired law. |
 | Finite work for the pair convolution | T29 | [T29_table_01](attempts/T29_table_01.md) | Pending | Verify the size, arithmetic operations and integer values of an explicit shared table schedule for pair forward states without enumerating full codes. |
@@ -250,6 +250,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T13–19 | sketch | [A12](attempts/A12_sampling_01.md), [A13](attempts/A13_arithmetic_01.md) | Dyadic input, rational masses, fixed replies | Exact diagnostics | Pending | No independence of adaptive choices assumed |
 | I18 | sketch | [A14](attempts/A14_geometric_01.md) | Realizations for raw queries depend on procedure | Exact diagnostics | Open | Restricted label arity |
 | T20–22 | sketch | [A15](attempts/A15_coupling_01.md) | Scope accepted | Exact diagnostics | Pending | Count rejection as failure |
+| T23–26 | sketch | [A16](attempts/A16_execution_01.md) | Scope accepted | Exact tape counts | Pending | Explicit tree size can exceed time budget |
 
 ## Handover
 
@@ -269,7 +270,7 @@ For each construction and claimed obstruction, complete the corresponding sectio
 | T13–16 | [Prefix law and expectations](../Statement/PrefixProduct.lean) at `807b689` | Joint target at `4553e73` pending both replays | T14 at `2908eb5`, T15 at `35ffa88`, T16 at `4c73fef`. A12 reviewed through `a514034`. A13 accepted T16 final steps, T17, T18 and T19. |
 | T17–19 | [Scale and sampler](../Statement/SamplingBudget.lean) at `bcc3188` | No verified bit or time complexity of the entire implementation | Joint arithmetic at `19a2407`, included in Computation. |
 | I18 | [Geometric pairs](attempts/I18_correlated_01.md) at `3907994` | Sketch only, limited label access | A14 recorded scope and further sketches. No general query obstruction. |
-| T20–26 | [Computation](../Statement/Computation.lean) at `4639118` | Compiles. Formal replay, A16 and full implementation cost pending | [T20](attempts/T20_counts_01.md) integer rows, [T21](attempts/T21_coord_14.md) capped probabilities, [T22](attempts/T22_allcells_01.md) simultaneous tests, [T23](attempts/T23_allcells_02.md) coupling, [T24](attempts/T24_coord_15.md) output laws, [T25](attempts/T25_tapes_01.md) fair tapes, [T26](attempts/T26_coord_16.md) tree. |
+| T20–26 | [Computation](../Statement/Computation.lean) at `4639118` | A16 accepted the stated scope. Formal replay and full implementation cost pending | [T20](attempts/T20_counts_01.md) integer rows, [T21](attempts/T21_coord_14.md) capped probabilities, [T22](attempts/T22_allcells_01.md) simultaneous tests, [T23](attempts/T23_allcells_02.md) coupling, [T24](attempts/T24_coord_15.md) output laws, [T25](attempts/T25_tapes_01.md) fair tapes, [T26](attempts/T26_coord_16.md) tree. |
 | T27 | [Score of the given experiment](attempts/T27_coord_17.md) | Approved permits a witness with the same risk and mixture values | Derive a direct enclosure for the actual Fourier score. |
 
 ### Active verification queue
@@ -291,6 +292,6 @@ The command in each log header is the reproduction command. Use the [pinned envi
 | [Finite certificates](manuscripts/certificates.md) revised at `84f8552` | [Joint declaration](../Statement/Certified.lean) | None | [V6](attempts/V6_referee_06.md) | Clean repeat queued | V6 accepted corrections | Pending repeat |
 | [Rate boundaries](manuscripts/boundaries.md) revised at `89c35fb` | [R2](attempts/R2_boundary_01.md) | None | [V7](attempts/V7_referee_07.md) | Queued at `4a2bb88` | V7 accepted corrections | Pending repeat |
 | [Exact queries](manuscripts/exact-queries.md) revised at `b30b89c` | [I7](attempts/I7_coord_04.md) | None | [V8](attempts/V8_referee_08.md) | Queued at `4a2bb88` | V8 accepted corrections | Pending repeat |
-| [Optimizer](manuscripts/optimizer.md) at `92cd58b` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | Under review | Pending |
+| [Optimizer](manuscripts/optimizer.md) at `07789c2` | [W9](attempts/W9_optimizer_01.md), [joint scope](../Statement/Streaming.lean) | None | [V9](attempts/V9_referee_09.md) | Queued at `e6d5475` | V9 accepted corrections | Pending repeat |
 
 Apply the [verification requirements](BRIEF.md#research-procedure) to each result before drafting. Record validation only after the referee and coordinator have completed their independent checks.

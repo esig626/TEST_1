@@ -1,7 +1,5 @@
 # Attempt record
 
-Copy this file for each attempt and link the copy from the [board](../BOARD.md). Retain earlier entries when the status changes.
-
 ## Assignment
 
 | Field | Entry |
@@ -12,54 +10,19 @@ Copy this file for each attempt and link the copy from the [board](../BOARD.md).
 | Exact question and method | Construct explicit finite laws for the capped estimator including a failure atom. Connect each complete terminal law to a joint confidence theorem. |
 | Dependencies and their verification status | T21 finite survival and T23 coupling. No independence across cells required. |
 
-## Claims
+## Claims and history
 
-| Claim ID | Exact statement, quantifiers and assumptions | Label | Argument or evidence | Dependencies |
-| --- | --- | --- | --- | --- |
+**T24, sketch.** For every positive-scale cell of T21 and $L>0$, there are finite probability weights and optional real reports. Every payoff on the reported sums extended by zero at the failure symbol has expectation given by the capped terminal recursion. Failures together with inaccurate reports have weight at most $2/K$ and all remaining corrected scores satisfy Approved. The inactive branch with all pairwise letter overlaps zero uses a single outcome of score zero and an empty bad set.
 
-Use one label per claim. Choose from `proved`, `sketch`, `heuristic` and `conjectural`. Reserve `proved` for results meeting the [verification requirements](../BRIEF.md#research-procedure).
-
-## Attempt history
-
-| Date and revision | Step taken | Outcome | First gap, loss or failure | What remains valid |
-| --- | --- | --- | --- | --- |
-
+At `790d112` [Discrete](../../Statement/OutputLaw.lean) represents arbitrary nonnegative finite mass, allowing total mass below one. Dependent sums implement mixtures and bind. At `3e90251` [discrete_draw](../../Statement/OutputDraw.lean) implements the capped recursion with those operations. At `b07014c` [terminal_discrete, terminal_event and terminal_bound](../../Statement/OutputRun.lean) identify event payoffs with T21 and bound the total by one. At `56cf207` [report and report_bad](../../Statement/OutputReport.lean) add the missing mass as a separate failure outcome. [cell and silent](../../Statement/OutputCell.lean) give the two cases. This avoids renormalizing after rejection. The exceptional set is a mathematical event, not an observable error flag for inaccurate numeric reports. Nor does this representation justify efficient execution. T26 takes the next step.
 ## Tightness and cost
 
-For a construction or an impossibility claim, use the [four tests](../BRIEF.md#four-tests-of-tightness). Cite claim IDs and distinguish an open question from a proved failure. For the last three rows record both growth laws separately. Include lower and upper limits for the exponents and boundary membership for both sets of rates.
+The target is the [Fourier comparison](X2_coord_02.md). The [full mixture](F1_formal_01.md) gives finite square-root accuracy and thus preserves both limits and both lower and upper error exponents on each grid. Its success exponent can differ on the exponential grid by [I3](I3_formal_02.md). On the linear grid both success exponents are zero. All rate assertions include boundary membership. Here the finite guarantees on the reported value require a good outcome. On the simultaneous event of [T22](T22_allcells_01.md), the estimates satisfy the finite test at every cell, both lower and upper limits for both exponents and both sets of rates, on both grids for all positive rates. Eventual validity alone suffices for the asymptotic claims. No single random answer certifies its own accuracy.
 
-| Test | Full mixture compared with $e_n^\star$ | Proposed bound compared with the mixture and $e_n^\star$ | Evidence or unresolved gap |
+Use [T19](T19_coord_13.md) for the scale input, [T20](T20_counts_01.md) for consistent one-observation prefix answers, digits, integer rows, work and storage estimates on both growth grids. There is no new analytical optimization or integration. The optimizer uses M weights and N updates. With $H=N(2n+2)$, $R=\mathrm{width}(KH)$ and $B$ from T20, a fixed tape has $HBR$ bits. With the simultaneous budget $K=2Ln(n+1)M(M+1)$ the bit count is polynomial in $n,M,b,L$ by substitution, hence exponential in $n$ on the exponential grid and polynomial on the linear grid at polynomially bounded $b,L$ (sketch). Materializing all tapes would use $2^{HBR}$ entries. These formulas are no time bound for a direct interpreter of the proof. [T28](T28_interval_01.md) and [T29](T29_table_01.md) pursue the efficient evaluation separately. No impossibility claim.
+
+## Verification and independent review
+
+| Exact type at `4639118` | Declaration | Reproduction | Independent review |
 | --- | --- | --- | --- |
-| Finite sample guarantee for all $n,M$ | | | |
-| Decay rate of $e_n^\star$ | | | |
-| Decay rate of $1-e_n^\star$ | | | |
-| Rates giving $e_n^\star\to0$ and rates giving $e_n^\star\to1$ | | | |
-
-Record the [cost model](../BRIEF.md#computational-usefulness) and the accuracy required of the inputs. Include the costs hidden in auxiliary quantities.
-
-| Quantity | General $n,M$ | $M_n=\lceil\exp(n\gamma)\rceil$ | $M_n=\lceil n\gamma\rceil$ |
-| --- | --- | --- | --- |
-| Formula size and number of individual observation integrals | | | |
-| Free parameters, constraints and optimisation dimensions | | | |
-| Total work, precision and memory | | | |
-
-## Impossibility and recovery
-
-For a negative claim, record the class of methods excluded, the retained inputs and permitted operations, the test that fails and the precise incompatibility. Identify what information is lost, what is necessary to recover it and what is known to suffice. For a computational obstruction, give the cost assumption and the lower bound. State exactly which alternatives remain open.
-
-## Independent audit
-
-Record the auditor, independent derivation, attempted disproof, primary references with exact locations, independent code and outputs where relevant, unresolved objections and affected claims.
-
-## Formal verification
-
-Use the [verification commands](../../README.md#verification). Record the exact assertion refuted for a disproof. Add one row per declaration. Include the axiom list, both kernel results and the exit status in the linked log.
-
-| Claim ID | Exact Lean type | Revision, module and declaration | Command and tool versions | Log and exit status | Independent reviewer |
-| --- | --- | --- | --- | --- | --- |
-
-## Outcome
-
-Give the final disposition, any unresolved steps and links to subsequent attempts. If abandoned, explain precisely why. Preserve the record.
-
-Identify which requirements remain open, what the evidence actually rules out and which approaches survive. Link the next distinct attempt or the verified result that settles this question in the [research avenues table](../BOARD.md#research-avenues). For an interrupted attempt, record the next concrete step and the revision from which to resume.
+| [Joint and law type](../../Statement/Computation.lean) | MinimaxTesting.computation, Cap.LawClaims and the zero branch | `bash scripts/verify.sh theorem Statement.Computation MinimaxTesting.computation` in the [pinned environment](../ENVIRONMENT.md). Local build passed, joint axiom audit and both kernel checks pending. | [A16](A16_execution_01.md) |
