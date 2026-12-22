@@ -51,7 +51,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | under review | Direct Lean passes | Independent review and replay |
 | [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | under review | Direct Lean passes | Independent review and replay |
 | [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | under review | Direct Lean passes | Independent review and replay |
-| [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | under review | Direct Lean passes | Independent review and replay |
+| [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | closed | Both kernels and independent audit accepted 021a | Apply via Bridge |
 | [T4-022](attempts/T4-022.md) | Can one prove exact threshold signs for the bulk and both rare principal sites? · T4-010c, Pointwise | adversary | c8747c3 | literature | under review | Added plus-plus case | Audit and replay |
 | [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | under review | Direct elaboration passed | Audit and replay |
 | [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | under review | Direct Lean passed | See record, review and verify as applicable |
@@ -61,16 +61,16 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-028](attempts/T4-028.md) | Can finite tables be embedded in a single countable observation space with explicit probabilities? · T4-010b and 010d | scope | 1226502 | coordinator | under review | Direct Lean passed | See record, review and verify as applicable |
 | [T4-029](attempts/T4-029.md) | Can the leaf allocation and padding be formalised with uniform one-hit products? · T4-010f, QueryBudget | coordinator | 1226502 | scope | under review | Direct Lean passed | See record, review and verify as applicable |
 | [T4-030](attempts/T4-030.md) | Do the count and sign bounds give high and low original tail probabilities on the specified laws? · T4-010c, Pointwise | adversary | 7e237a7 | scope | under review | Direct Lean passed | See record, review and verify as applicable |
-| [T4-031](attempts/T4-031.md) | Can each guard be realised as one label in the frozen experiment? · T4-010d, Preserves | scope | 7e237a7 | adversary | active | Assembly underway | See record |
+| [T4-031](attempts/T4-031.md) | Can each guard be realised as one label in the frozen experiment? · T4-010d, Preserves | scope | 7e237a7 | adversary | under review | Direct Lean passed | Individual checks required |
 | [T4-032](attempts/T4-032.md) | Can any finite set of forcing labels be embedded in the target optimisation? · T4-010d, Preserves | literature | 7e237a7 | coordinator | under review | Direct Lean passed | See record, review and verify as applicable |
 | [T4-033](attempts/T4-033.md) | Can one common finite site indexing support matching, tail counting and all guard labels? · T4-010b–g, exact counterexample | coordinator | c0a7aed | scope | under review | Layout defined | See record, review and verify as applicable |
-| [T4-034](attempts/T4-034.md) | Can the three good blocks and a Dirac label force uniqueness for every competing Q? · T4-010d, Preserves | literature | c0a7aed | scope | active | Assembly underway | See record |
-| [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | active | Assembly underway | See record |
-| [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | active | Assembly underway | See record |
-| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | active | Assembly underway | See record |
-| [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | claimed | Pending | Review all signs, computational scope and formal interfaces independently as they become available. |
-| [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | claimed | Pending | Audit the witness calculations and refute any incorrect uses. |
-| [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | claimed | Pending | Challenge the row construction and final contradiction. |
+| [T4-034](attempts/T4-034.md) | Can the three good blocks and a Dirac label force uniqueness for every competing Q? · T4-010d, Preserves | literature | c0a7aed | scope | under review | Direct Lean passed | Individual checks required |
+| [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | under review | Direct Lean passed | Individual checks required |
+| [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | under review | Direct Lean passed | Individual checks required |
+| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | active | Witness built, Result pending | Build against precompiled imports |
+| [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | under review | No interpretive gap found | Recheck final blobs |
+| [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | under review | Source review completed | Log verification |
+| [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | active | Row quantifiers checked | Review final assembly |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -114,6 +114,13 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 030a–c | High and low tail bounds | sketch | T4-030, Tails | scope | Singular and boundary cases | Pending |
 | 032a | Forcing labels imply the required optimised row gap | sketch | T4-032, Labels.row | coordinator | Arbitrary common Q | Await replay |
 | 033a | Indexing and ratio tables | sketch | T4-033, Frame | scope | Need witnesses | T4-037 |
+| 021a | Paired transcript theorem | proved | 3091354, Matching.paired | adversary | Interval subtype handles site bounds | [Replay](logs/paired-3091354.log) |
+| 031a–b | Bulk and one-hit constraints | sketch | T4-031, Pin | adversary | Zero Q allowed | Await verification |
+| 034a | All common Q forced by the labels | sketch | T4-034, Force.row | scope | Outside mass checked | Await verification |
+| 035a | Exact integral execution equals the abstract paired run | sketch | T4-035, Bridge.eval_eq | adversary | Unused sites and infinite answers | Await verification |
+| 036a–c | Tail comparisons on the chosen sites | sketch | T4-036, Realize | literature | Sign checked | Await verification |
+| 037a–b | Build the two normalised tables, derive the literal negation | sketch | T4-037 | scope, adversary and literature | First final compile during prebuild could not load Atoms | Recheck after prebuild |
+| 038a–f,039a–d | Formal witness consistency and scope checks | sketch | T4-038, T4-039 | coordinator | No interpretive gap found | Recheck final assembly |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -152,3 +159,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · First supporting theorem 016a accepted. This supplies only the scalar step. For 021a take the parameter type to be the interval subtype so every pivot is valid.
 
 2026-12-22 · The schedule, discrete probabilities and event calculations elaborate separately. T4-034 to T4-037 must realise and connect them. Official replays are serialised after an interrupted concurrent export.
+
+2026-12-22 · The abstract paired result passed both kernels. Physical realisation, guard selection and the probability table now have Lean source. Keep Result out of the record until its elaboration is known.
