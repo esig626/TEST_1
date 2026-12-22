@@ -123,7 +123,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-24](attempts/D1-24.md) | D1 | coordinator | 2026-12-22, 2c5d760 | Y1–4 sketch | Common gate mark, integer signals and determinant exchanges. No exterior spectral floor. Exact support still exceptional. | D3-44 |
 | [D3-44](attempts/D3-44.md) | D3 | independent span reviewer | 2026-12-22, 046b35e | Pending | Review the integral character lift and span search in D1-24 after publication. Recheck one-law primitives, ties, retrieval, dimensions, external work and scope. | independent of coordinator |
 | [D3-45](attempts/D3-45.md) | D3 | coordinator | 2026-12-22, c55f09b | 43d sketch | The packing example holds for arbitrary offsets. No structured V5 lower bound follows. | D3-43 audit |
-| [D1-25](attempts/D1-25.md) | D1 | coordinator | 2026-12-22, c7c470f | Pending | Test the additive subgroup proposal following D3-44. Audit membership by elementary integer arithmetic, support prices and whether it changes the actual obstruction in Y4. | independent group reviewer pending |
+| [D1-25](attempts/D1-25.md) | D1 | coordinator | 2026-12-22, c7c470f | U1–3 sketch | Residue subgroup generation removes determinant exchanges. Exact support and many projected subsets persist. | D3-46 |
 | [D3-46](attempts/D3-46.md) | D3 | independent group reviewer | 2026-12-22, 805ab02 | Pending | Review D1-25 after publication including the generation invariant, exact membership algorithm, projected subsets and support price. | independent of coordinator |
 | [D3-47](attempts/D3-47.md) | D3 | coordinator | 2026-12-22, ff15dc2 | Pending | Recheck the R4 obstruction to Y2 from D3-44 at the precise coefficient error and exact retrieval conditions. | independent of span reviewer |
 
