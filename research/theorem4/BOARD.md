@@ -46,7 +46,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-013](attempts/T4-013.md) | Can any constructive plan or alternative optimiser escape 010b–f? · T4-010b–f, Target | literature | 4766f33 | scope | claimed | Pending | Independently rederive all steps and attack the proposed disproof. |
 | [T4-014](attempts/T4-014.md) | Do the final constants, adaptive matching and fixed-family embedding work? · T4-010b–f, Target | adversary | 4766f33 | scope | claimed | Pending | Independently seek a counterexample to every step including hidden cost and representation issues. |
 | [T4-015](attempts/T4-015.md) | Are all steps sufficient for the exact Lean type? · T4-010b–f, Target | scope | 4766f33 | literature | claimed | Pending | Check the corrected argument, including singularities, feasible events, and arbitrary universe. |
-| [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | claimed | Pending | Formalise uncountable thinning and the bounded pivot weight lemma in Matching.lean. |
+| [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | under review | Direct Lean passed after insertion fix | Independent review and supporting replay |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -64,6 +64,7 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 010b–d | Match every adaptive query exactly, separate closed tails and pin the common Q | sketch | T4-010 at 297e267 | scope | Finite support and block feasibility | Independent audit pending |
 | 010e–f | Three blocks give feasible sizes | sketch | T4-010 at 297e267 | scope | Extra n in first version | 010e withdrawn, check 010f |
 | 011a, 012a–e | Cross-checks of the two surveys | sketch | T4-011 and T4-012 | coordinator | Assumptions and rounding | See records |
+| 016a | One pivot freezes an arbitrary extended integral on an uncountable family | sketch | T4-016, Matching.freeze | adversary | Must preserve prior queries under iteration | Supporting replay pending |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -89,3 +90,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · [Opening integrity and statement checks](logs/start-a50177a.log) at a50177a passed. Definition only. Both kernels accepted the export with digest 27118b1f0d84e9c65dd2ffad4265b276a9d44a84dddb2dc4b8443595de346c37. Survey complete, source cross-checks continuing. Begin T4-007 through T4-010.
 
 2026-12-22 · Candidate literal disproof T4-010b–d,f. All steps still require independent challenge, Lean implementation and verification. No verdict.
+
+2026-12-22 · One-query matching step elaborates, with arbitrary infinite values. Still need iteration and all links to Target.
