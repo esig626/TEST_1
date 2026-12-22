@@ -84,6 +84,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D2-08](attempts/D2-08.md) | D2 | impossibility | 2026-12-22, 24ed6aa | Q1–4 sketch | Obstruction to finite adaptive scalar linear queries. A nonlinear one-law overlap survives. | D3-25 |
 | [D3-24](attempts/D3-24.md) | D3 | construction | 2026-12-22, 73c6051 | A6 P3 sketch | A6 checked separately. Bounded integer dimension for all forward orders at fixed M,d. | D1-13, D3-23 audit |
 | [D3-25](attempts/D3-25.md) | D3 | scope | 2026-12-22, 89be37f | Pending | Audit D2-08 at publication. Check arbitrary adaptive extended integrals by a common transcript, the six-law separation including singularities, and all surviving one-law operations. | independent of impossibility |
+| [D1-14](attempts/D1-14.md) | D1 | construction | 2026-12-22, 0ede434 | Pending | Replace the complete one-law profile cover by tests on the minimum cost for each coarse type and the small-column convex hull. Check whether the number of queries is polynomial in n for fixed M and accuracy. | pending independent audit |
 
 ## Research avenues
 
