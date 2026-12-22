@@ -1,6 +1,6 @@
 # A query obstruction to tensorising the converse of Theorem 4(i)
 
-**Abstract.** The closed likelihood threshold can put a fixed amount of probability exactly on its boundary. We construct two pairs of laws that give identical replies to every query made by a prescribed adaptive procedure, yet have different probabilities at that threshold. A second part of the construction controls the supremum over the comparison law. Extra hypotheses force any comparison law giving a minimum report above $0.989$ to coincide with the one used in the first pair. At rate $\log 5$, the original optimised probability stays at least $0.992$ while the optimised lower bound stays at most $0.989$ for all sufficiently large sample sizes.
+**Abstract.** The closed likelihood threshold can put a fixed amount of probability exactly on its boundary. Fix any adaptive procedure of polynomial query depth that returns a valid lower bound for every pair of laws. We construct two pairs that give identical replies to every query the procedure makes, yet have different probabilities at that threshold. A second part of the construction controls the supremum over the comparison law. Extra hypotheses force any comparison law giving a minimum report above $0.989$ to coincide with the one used in the first pair. At rate $\log 5$, the original optimised probability stays at least $0.992$ while the optimised lower bound stays at most $0.989$ for all sufficiently large sample sizes.
 
 ## The question and the result
 
