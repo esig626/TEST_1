@@ -43,6 +43,10 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | under review | Candidate full exact transcript and common-Q obstruction | Check corrected parameters in 010f and all quantifiers |
 | [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | under review | Lower-bound source scope | Review objections |
 | [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | under review | Approximation source scope | Review objections |
+| [T4-013](attempts/T4-013.md) | Can any constructive plan or alternative optimiser escape 010b–f? · T4-010b–f, Target | literature | 4766f33 | scope | claimed | Pending | Independently rederive all steps and attack the proposed disproof. |
+| [T4-014](attempts/T4-014.md) | Do the final constants, adaptive matching and fixed-family embedding work? · T4-010b–f, Target | adversary | 4766f33 | scope | claimed | Pending | Independently seek a counterexample to every step including hidden cost and representation issues. |
+| [T4-015](attempts/T4-015.md) | Are all steps sufficient for the exact Lean type? · T4-010b–f, Target | scope | 4766f33 | literature | claimed | Pending | Check the corrected argument, including singularities, feasible events, and arbitrary universe. |
+| [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | claimed | Pending | Formalise uncountable thinning and the bounded pivot weight lemma in Matching.lean. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
