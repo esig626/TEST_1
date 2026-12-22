@@ -118,11 +118,11 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-41](attempts/D3-41.md) | D3 | independent Lean scope reviewer | 2026-12-22, bdaebf8 | 41a–b sketch | Accepts the finite theorem only. Product lower bounds for nonunit factors, encoding without wraparound and evaluation remain separate. | D4-06 audit |
 | [D3-42](attempts/D3-42.md) | D3 | coordinator | 2026-12-22, dfa9d2a | 39a–b sketch | Both bounds checked. A long prefix can be forced even with the rank supplied. The lower bound counts projected subsets only. | D3-39 audit |
 | [D6-04](attempts/D6-04.md) | D6 | coordinator | 2026-12-22, 906f007 | Pending | Repeat the verification of the finite rectangle declaration on a clean worktree at bb3fabe with no shared local project build artifacts and record both kernel exits. | D3-41 |
-| [D1-23](attempts/D1-23.md) | D1 | coordinator | 2026-12-22, 8bd45b9 | Z1–4 sketch | Exact streaming finite rectangle arithmetic and threshold-preserving binary entries. No scale selector included. | D3-43 |
-| [D3-43](attempts/D3-43.md) | D3 | independent integer arithmetic reviewer | 2026-12-22, 1573e6c | Pending | Audit D1-23 after publication and reproduce the exact finite arithmetic checks with independent code and a separate derivation without any sample loops. | independent of coordinator |
+| [D1-23](attempts/D1-23.md) | D1 | coordinator | 2026-12-22, 8bd45b9 | Z1–4 sketch | Integer evaluation and ten scalar checks reviewed. Simultaneous transfer only. Charge a possible packed table. | D3-43, D3-45 |
+| [D3-43](attempts/D3-43.md) | D3 | independent integer arithmetic reviewer | 2026-12-22, 1573e6c | 43a–e sketch | Ten exact fixtures independently reproduced by interpolation and ring arithmetic. Storage caveat verified in D3-45. | D3-45 for 43d |
 | [D1-24](attempts/D1-24.md) | D1 | coordinator | 2026-12-22, 2c5d760 | Y1–4 sketch | Common gate mark, integer signals and determinant exchanges. No exterior spectral floor. Exact support still exceptional. | D3-44 |
 | [D3-44](attempts/D3-44.md) | D3 | independent span reviewer | 2026-12-22, 046b35e | Pending | Review the integral character lift and span search in D1-24 after publication. Recheck one-law primitives, ties, retrieval, dimensions, external work and scope. | independent of coordinator |
-| [D3-45](attempts/D3-45.md) | D3 | coordinator | 2026-12-22, c55f09b | Pending | Check the packed-integer countercheck from D3-43 separately, including the exponent inequalities and whether this forces sample enumeration under the V5 mesh. | independent of the arithmetic reviewer |
+| [D3-45](attempts/D3-45.md) | D3 | coordinator | 2026-12-22, c55f09b | 43d sketch | The packing example holds for arbitrary offsets. No structured V5 lower bound follows. | D3-43 audit |
 
 ## Research avenues
 
