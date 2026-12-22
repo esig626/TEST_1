@@ -102,6 +102,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-32](attempts/D3-32.md) | D3 | coordinator | 2026-12-22, 5e577fc | A10 sketch | 30a,c and R1–4 confirmed in scope. No comparison with all histograms of the original law. | independent audit |
 | [D2-10](attempts/D2-10.md) | D2 | impossibility | 2026-12-22, a9319e8 | Pending | Test the extension of the exact linear access obstruction to fixed probability kernels and divergence replies. Use sparse perturbations and common continuity points only with the precise stated hypotheses. | independent D3 pending |
 | [D3-33](attempts/D3-33.md) | D3 | independent access reviewer | 2026-12-22, bb4c7a5 | Pending | Check the fixed-kernel and exact-linear transcript theorem in D2-10 once published. Reconstruct the sparse perturbations, every oracle and excluded nonlinear operation. | independent of D2 |
+| [D1-19](attempts/D1-19.md) | D1 | coordinator | 2026-12-22, 3f15ab0 | Pending | Obtain a universal stopping index for one-letter scale signatures from a single finite order-two divergence at fixed absolute tolerance. Separate all n-dependent Fourier work and bound the cost against law conditioning. | pending D3 |
 
 ## Research avenues
 
