@@ -37,21 +37,21 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-004](attempts/T4-004.md) | What lower bounds in the literature apply to arbitrary adaptive nonnegative integral queries? · Negation of Target | adversary | 695d30a | literature | under review | No full exact-Plan obstruction found in sources | T4-011 |
 | [T4-005](attempts/T4-005.md) | What atom-sensitive bounds exist for sums via concentration and finite weighted grids? · Preserves and QueryBudget | coordinator | 621cc95 | scope | closed | Concentration can be one | See T4-006 qualification |
 | [T4-006](attempts/T4-006.md) | Do the Fourier and concentration records survive an independent source and endpoint check? · T4-002 and T4-005, Pointwise | scope | 7953903 | coordinator | closed | Accepted two qualifications | Retain corrected scope |
-| [T4-007](attempts/T4-007.md) | Can a certified finite adaptive distribution approximation preserve the exact optimised guarantee? · All four clauses of Target | literature | 7953903 | adversary | active | Opening work | See attempt record |
-| [T4-008](attempts/T4-008.md) | Can indistinguishable laws force loss even after optimisation for arbitrary exact adaptive plans? · Literal negation of Target | adversary | 7953903 | literature | active | Opening work | See attempt record |
+| [T4-007](attempts/T4-007.md) | Can a certified finite adaptive distribution approximation preserve the exact optimised guarantee? · All four clauses of Target | literature | 7953903 | adversary | under review | Redistribution and discretisation incomplete | Cross-check conditional claims |
+| [T4-008](attempts/T4-008.md) | Can indistinguishable laws force loss even after optimisation for arbitrary exact adaptive plans? · Literal negation of Target | adversary | 7953903 | literature | under review | Independent obstruction, alternate guards | Audit against corrected 010 |
 | [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | under review | Source elaborates and argument reviewed | Official replay |
 | [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | under review | 010g repairs the all-centre event | Test the remaining steps |
 | [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | under review | Lower-bound source scope | Review objections |
 | [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | under review | Approximation source scope | Review objections |
-| [T4-013](attempts/T4-013.md) | Can any constructive plan or alternative optimiser escape 010b–f? · T4-010b–f, Target | literature | 4766f33 | scope | claimed | Pending | Independently rederive all steps and attack the proposed disproof. |
-| [T4-014](attempts/T4-014.md) | Do the final constants, adaptive matching and fixed-family embedding work? · T4-010b–f, Target | adversary | 4766f33 | scope | claimed | Pending | Independently seek a counterexample to every step including hidden cost and representation issues. |
+| [T4-013](attempts/T4-013.md) | Can any constructive plan or alternative optimiser escape 010b–f? · T4-010b–f, Target | literature | 4766f33 | scope | closed | Corrected 010g passes informal check | Require full formal proofs |
+| [T4-014](attempts/T4-014.md) | Do the final constants, adaptive matching and fixed-family embedding work? · T4-010b–f, Target | adversary | 4766f33 | scope | closed | Corrected 010g passes informal check | Require full formal proofs |
 | [T4-015](attempts/T4-015.md) | Are all steps sufficient for the exact Lean type? · T4-010b–f, Target | scope | 4766f33 | literature | claimed | Pending | Check the corrected argument, including singularities, feasible events, and arbitrary universe. |
 | [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | under review | Direct Lean passed after insertion fix | Independent review and supporting replay |
-| [T4-017](attempts/T4-017.md) | Does Matching.freeze match arbitrary extended responses without a gap? · T4-016, 010b | adversary | fa409cc | scope | claimed | Pending | Independently check source, including infinite replies. |
-| [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | claimed | Pending | Prove the block rigidity lemma in Block.lean. |
-| [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | claimed | Pending | Prove the scalar guard existence and probability bounds in Guard.lean. |
-| [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | claimed | Pending | Prove the abstract fixed-row embedding in Rows.lean. |
-| [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | claimed | Pending | Prove the paired distribution induction in Pivots.lean. |
+| [T4-017](attempts/T4-017.md) | Does Matching.freeze match arbitrary extended responses without a gap? · T4-016, 010b | adversary | fa409cc | scope | closed | No scalar matching issue found | Require iteration and replay |
+| [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | active | Lean work underway | See record |
+| [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | active | Lean work underway | See record |
+| [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | active | Lean work underway | See record |
+| [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | active | Lean work underway | See record |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -72,6 +72,11 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 016a | One pivot freezes an arbitrary extended integral on an uncountable family | sketch | T4-016, Matching.freeze | adversary | Must preserve prior queries under iteration | Supporting replay pending |
 | 009a | Pointwise implies FiniteConverse | sketch | Finite.finite_of_pointwise (in Theorem4 namespace), T4-009 | coordinator | Common base, exceptional sets and extremum order checked | Await replay |
 | 010g | All-centre event follows directly from z > a eventually | sketch | T4-010 | literature | 010d score comparison too weak | Supersede comparison by 010g |
+| 007a,b,d | Conditional slack creation, grid estimate and proposed obstruction | sketch | T4-007 | adversary | No general slack or polynomial grid | Review pending |
+| 007c,e | Redistribution or single bulk anchor | heuristic | T4-007 | adversary | Can move mass to the bulk | Superseded |
+| 008a–i | Alternate guarded label and adaptive argument, see individual labels and revisions | sketch | T4-008 | literature | Type constraints and reserve sites | Keep separate from 010 |
+| 013a–e, 014a–e | Corrected argument survives two independent challenges | sketch | T4-013 and T4-014 | scope | Check on zero hits | Use 010g |
+| 017a | Uncountable scalar thinning handles infinite responses | sketch | T4-017 | scope | Extension to adaptive queries pending | 016a audit accepted |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -101,3 +106,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · One-query matching step elaborates, with arbitrary infinite values. Still need iteration and all links to Target.
 
 2026-12-22 · T4-013 detected an invalid implication in the original anchor argument. Use 010g. Finite converse support ready for official verification.
+
+2026-12-22 · Conditional construction and alternate negative route preserved. Two independent reviews identified the issue addressed by 010g. No final claim.
