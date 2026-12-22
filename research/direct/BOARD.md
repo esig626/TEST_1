@@ -96,6 +96,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D6-03](attempts/D6-03.md) | D6 | fresh referee | 2026-12-22, c9d0cc3 | T2 T3 proved | Fresh referee accepts c9d0cc3 unchanged at analytical scope. Clean repeats tracked separately. | fresh referee |
 | [D3-30](attempts/D3-30.md) | D3 | independent profile reviewer | 2026-12-22, 8ffd139 | Pending | Review D1-17 against the permitted computations, handling non-effective scale queries, arbitrary supports and the finite-alphabet counts. Identify which costs remain unpriced. | independent of D1 |
 | [D7-02](attempts/D7-02.md) | D7 | fresh avenues reviewer | 2026-12-22, 78d6540 | Pending | Challenge the current boundary between exact analytical tensorisation and numerical evaluation. Search primary literature for missed routes after D1-17 and D2-08. Identify a plausible next route and state whether the closure criteria are met. | independent of D0–D6 |
+| [D1-18](attempts/D1-18.md) | D1 | construction | 2026-12-22, 1724e42 | Pending | Pursue the D7-02 suggestion to calculate the aggregate tail decision by Fourier orthogonality and reweighted one-law scale moments. Account for local operations, precision and all polynomial interpolation costs. | independent D3 pending |
 
 ## Research avenues
 
