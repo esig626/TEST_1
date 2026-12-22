@@ -4,11 +4,11 @@
 
 **Authorised on 2026-12-22. The problem is open.** The user explicitly authorised commencement on research/theorem-4-converse at the remote tip a50177a62f0e35683c5ae963887ddf87ada921ae0eecced647636fb151b42351. Work is limited to Theorem 4(i). Push progress on this branch alone. A draft pull request waits for validated resolution. Do not merge.
 
-The coordinator fetched, switched the clean existing checkout, pulled with fast forward only, read the six required documents and confirmed the freeze and started the definition replay using the installed toolchain. The initial setup and inspection notes below are historical.
+The coordinator fetched, switched the clean existing checkout and pulled with fast forward only. After reading the six required documents, the coordinator confirmed the freeze and replayed the definition using the installed toolchain. The initial setup and inspection notes below are historical.
 
 The only objective is to tensorise the converse probability in Theorem 4(i), preserving its lower limit guarantee. All entries below concern that question.
 
-## Setup record
+## Setup record at inspection (historical)
 
 | Item | State |
 | --- | --- |
@@ -68,11 +68,11 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | under review | Direct Lean passed | Individual checks required |
 | [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | under review | Direct Lean passed | Individual checks required |
 | [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | under review | Direct Lean accepted complete negation | Run frozen disproof gate |
-| [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | under review | No interpretive gap found | Recheck final blobs |
-| [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | under review | Source review completed | Log verification |
-| [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | active | Row quantifiers checked | Review final assembly |
-| [T4-041](attempts/T4-041.md) | Is there a viable construction or interpretation overlooked by the proposed exact contradiction? · Complete Target, closure challenge | avenues | ddacd72 | coordinator | claimed | Pending | Fresh context review of candidate coverage, independent of earlier authors. |
-| [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | claimed | Pending | Collect the exact theorem audits and both kernel replays, preserving failures and digests. |
+| [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | closed | Source and interpretation reviewed | Rerun if mathematics changes |
+| [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | closed | No substantive objection | Verification pending |
+| [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | closed | Final source and quantifiers reviewed | Verification pending |
+| [T4-041](attempts/T4-041.md) | Is there a viable construction or interpretation overlooked by the proposed exact contradiction? · Complete Target, closure challenge | avenues | ddacd72 | coordinator | closed | No uncovered avenue within the frozen quantifiers | Retain the stated model limitation |
+| [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | active | Build passed, replay in progress | Audit each theorem in the exported dependency closure |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -124,6 +124,9 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 037a–b | Build the two normalised tables, derive the literal negation | sketch | T4-037 | scope, adversary and literature | First final compile during prebuild could not load Atoms | Recheck after prebuild |
 | 038a–f,039a–d | Formal witness consistency and scope checks | sketch | T4-038, T4-039 | coordinator | No interpretive gap found | Recheck final assembly |
 | 009a | Pointwise implies FiniteConverse | proved | fa409cc, finite_of_pointwise | coordinator | Decision normalisation and singular guards audited | [Both kernels](logs/finite-fa409cc.log) |
+| 040a–d | Fixed family and final assembly consistent | sketch | T4-040, f6a5646 | coordinator | Two different comparison pairs | Only the high pair is used in the row |
+| 041a–e | Independent coverage challenge found no method outside the argument within Plan | sketch | T4-041, f6a5646 | coordinator | Alternative encodings and optimiser perturbations | Scope retained |
+| 042a | Each audited public theorem must have its own proof in a checked export | sketch | T4-042 and checks/ | avenues | Missing records must fail | Await outputs |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -132,6 +135,8 @@ Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append change
 | Claim | Lean declaration and type | Revision and commands | Axioms | Lean and Lean4Lean logs | Independent derivation, code and sources | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
 | 016a | Matching.freeze in Statement.Theorem4.Matching | 3613773, command in log | propext, Classical.choice, Quot.sound | [Both replays](logs/freeze-3613773.log) | [T4-017](attempts/T4-017.md) | proved, scalar step only |
+| 009a | MinimaxTesting.Theorem4.finite_of_pointwise | fa409cc | propext, Classical.choice, Quot.sound | [Individual verification](logs/finite-fa409cc.log) | [Coordinator review](attempts/T4-009.md) | proved |
+| 021a | MinimaxTesting.Theorem4.Matching.paired | 3091354 | propext, Classical.choice, Quot.sound | [Individual verification](logs/paired-3091354.log) | [Adversary review](attempts/T4-021.md) | proved |
 
 ## Writing and validation
 
@@ -140,7 +145,7 @@ Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append change
 
 ## Handover
 
-The current stopping point is inspection. No attempt IDs are allocated. During an authorised run, append the latest revision, unresolved objections, routes still open, reasons for closing any routes and the next concrete action. The [closure rule](BRIEF.md#persistence-and-closure) applies even if all current approaches fail.
+The original stopping point was inspection, with no attempt IDs allocated. During an authorised run, append the latest revision, unresolved objections, routes still open, reasons for closing any routes and the next concrete action. The [closure rule](BRIEF.md#persistence-and-closure) applies even if all current approaches fail.
 
 
 2026-12-22 · Inspection hold lifted by the user. First assign independent scope review.
@@ -166,3 +171,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · The abstract paired result passed both kernels. Physical realisation, guard selection and the probability table now have Lean source. Keep Result out of the record until its elaboration is known.
 
 2026-12-22 · Assembled source at Statement/Theorem4/Result.lean. The first complete direct Lean run passed. Pending exact replay, individual checks, validation and fresh review. No resolution declared.
+
+2026-12-22 · Candidate f6a5646 is under verification. [Coverage review](attempts/T4-041.md) found no overlooked bypass. Additional checks match individual origins, types, axioms and proof records to the disproof export.
