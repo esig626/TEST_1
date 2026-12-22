@@ -1,0 +1,30 @@
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+93d07b3a283eba86cb4036afdfa880457d5c59bfc8485effade885b8b32e5658
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [6573/6578] Built Statement.Direct.Energy (6.5s)
+✔ [6575/6578] Built Statement.Direct.Smooth (11s)
+✔ [6577/6578] Built Statement.Direct.Explicit (8.7s)
+Build completed successfully (6578 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Direct.explicit_eq in Statement.Direct.Explicit depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl HasFTaylorSeriesUpToOn.comp: lean4lean took 1912
+[anonymous]:thmDecl contDiffWithinAt_succ_iff_hasFDerivWithinAt: lean4lean took 1287
+[anonymous]:thmDecl FormalMultilinearSeries.rightInv.eq_def: lean4lean took 1709
+[anonymous]:thmDecl MeasureTheory.hasFDerivAt_convolution_right_with_param: lean4lean took 1090
+[anonymous]:thmDecl VectorFourier.hasFTaylorSeriesUpTo_fourierIntegral: lean4lean took 1146
+[anonymous]:thmDecl ContinuousLinearMap.norm_iteratedFDerivWithin_le_of_bilinear: lean4lean took 1133
+[anonymous]:thmDecl ContinuousMultilinearMap.hasFTaylorSeriesUpTo_iteratedFDeriv: lean4lean took 1307
+[anonymous]:thmDecl VectorFourier.norm_iteratedFDeriv_fourierPowSMulRight: lean4lean took 1149
+[anonymous]:thmDecl VectorFourier.fourierIntegral_iteratedFDeriv: lean4lean took 1744
+checked 53074 declarations
+Replayed MinimaxTesting.Direct.explicit_eq in both kernels. Audit its mathematical scope separately.
+exit 0

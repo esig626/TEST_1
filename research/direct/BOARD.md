@@ -2,7 +2,7 @@
 
 [Active brief](BRIEF.md) · [Frozen definition](../../Statement.lean#L87-L118) · [Attempt template](attempts/TEMPLATE.md) · [Verification](../../README.md#verification)
 
-**Open. T1 is an independently verified analytical identity. Full computation and closure remain open.** The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
+**Open. T1 and T2 are independently verified analytical identities. Full computation and closure remain open.** The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
 
 ## Claiming work
 
@@ -44,12 +44,12 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | K1–3 sketch | TV and pairwise moment discontinuity. Mixture moments survive. | D3-07 |
 | [D3-05](attempts/D3-05.md) | D3 | scope | 2026-12-22, 82dd235 | T1 sketch | Exact type at 82dd235 confirmed. Inverse not costed. | D4-01 audit |
 | [D3-06](attempts/D3-06.md) | D3 | coordinator | 2026-12-22, d00e1e3 | J-audit sketch | Independent integer certificates and full-weight checks of J1–4. | D2-02 audit |
-| [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | T2 sketch | Explicit Fourier formula accepted by scope. Full cost open. | D3-11 |
+| [D1-05](attempts/D1-05.md) | D1 | coordinator | 2026-12-22, de3f8e3 | T2 proved | Full mathematical identity at 93d07b3. Finite work remains open. | D3-11 |
 | [D2-04](attempts/D2-04.md) | D2 | impossibility | 2026-12-22, a0b0fd8 | L1–3 sketch | Two draws, fixed one-law mixture moment convergence. Richer tests survive. | D3-09 |
 | [D3-07](attempts/D3-07.md) | D3 | scope | 2026-12-22, f44231b | K1–3 sketch | Independent script and audit. | D2-03 audit |
 | [D3-08](attempts/D3-08.md) | D3 | scope | 2026-12-22, 30a07f9 | 03a–d sketch | Aggregate weight estimate corrected by D3-22. Earlier arithmetic retained as history. | D3-20 |
-| [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | T2 sketch | 93d07b3 built. Axiom audit and kernel checks underway. | D3-11 |
-| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | E1 sketch | 93d07b3 built as T2 dependency. | D3-11 |
+| [D4-02](attempts/D4-02.md) | D4 | coordinator | 2026-12-22, fbb5126 | T2 proved | Both kernels passed at 93d07b3. See the verification register for scope and repeats. | D3-11 |
+| [D4-03](attempts/D4-03.md) | D4 | construction | 2026-12-22, 9a88e5e | E1 checked within T2 | Transitive dependency of explicit_eq at 93d07b3. No separate result cited. | D3-11 |
 | [D2-05](attempts/D2-05.md) | D2 | impossibility | 2026-12-22, 5e6dd99 | N1–4 sketch | Effective inputs and non-effective one-observation tests distinguished. | D3-12 |
 | [D3-09](attempts/D3-09.md) | D3 | scope | 2026-12-22, 8438002 | L1–3 sketch | Independent integer checks. Scope restriction remains. | D2-04 audit |
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | 04a–d sketch | Rational repair accepted. Enumeration and unbounded oracle remain. | D1-04 audit |
@@ -62,7 +62,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-13](attempts/D3-13.md) | D3 | scope | 2026-12-22, 1b1a8be | 06a–e sketch | Finite-alphabet cost audit. Correct dyadic storage by one bit per factor. | D1-06 audit |
 | [D3-14](attempts/D3-14.md) | D3 | scope | 2026-12-22, 5feb443 | S1–3 P1 A3 sketch | Conditional scope check, A3 checked independently in D1-09. | D1-09 |
 | [D4-05](attempts/D4-05.md) | D4 | coordinator | 2026-12-22, f3c9850 | T3 sketch | 8405db5 source. Checking at 4db1424. | D3-16 |
-| [D6-01](attempts/D6-01.md) | D6 | coordinator | 2026-12-22, afdb149 | T2 repeat pending | Detached clean 93d07b3 built. Kernel verification staged. | fresh referee pending |
+| [D6-01](attempts/D6-01.md) | D6 | coordinator | 2026-12-22, afdb149 | T2 repeat pending | Clean checkout at 93d07b3. Separate build and kernel checks in progress. | fresh referee pending |
 | [D7-01](attempts/D7-01.md) | D7 | avenues reviewer | 2026-12-22, 2825003 | V1 sketch, V3 heuristic | Interim literature check. Follow D1-10, D2-06, D2-07. | D3-19 |
 | [D3-15](attempts/D3-15.md) | D3 | impossibility | 2026-12-22, 37968fc | 08a–d sketch | Bounded projected rank audit. Full rank remains. | D1-08 audit |
 | [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | T3 sketch | Checked operator counts, precision and cutoff caveats remain. | D4-05 audit |
@@ -94,7 +94,7 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Avenue | Question to settle | Status | Attempts, evidence and next step |
 | --- | --- | --- | --- |
 | Implicit transform | Is the joint score sufficient including zeros? | T1 proved | [D4-01](attempts/D4-01.md), [review](attempts/D3-05.md). Choice of inverse measure has no finite work certificate. |
-| Explicit transform | Can one eliminate that inverse? | T2 and T3 in verification | [D1-05](attempts/D1-05.md), [D4-05](attempts/D4-05.md). Coordinator to complete kernel logs and clean repeats. |
+| Explicit transform | Can one eliminate that inverse? | T2 proved. T3 in verification | [D1-05](attempts/D1-05.md), [D4-05](attempts/D4-05.md). Coordinator to complete kernel logs and clean repeats. |
 | Clipped transform | Is a fixed clipping level adequate? | Countercheck A1, sketch | [D3-04](attempts/D3-04.md). Identical laws can require exponential cutoff. Continue bounded tests instead. |
 | Supplied diagnostics | What fails, and what survives common optimisation? | B1–3, C1–2, L1 sketches | [Fixed cells](attempts/D3-02.md), [tangents](attempts/D3-03.md), [sources](attempts/D3-01.md), [second reading](attempts/D3-04.md). No general obstruction. |
 | Outer optimisation | Can orders and weights be rounded without losing endpoint control? | Conditional 03c | [D1-03](attempts/D1-03.md) with the [corrected floor](attempts/D3-22.md). Construction to address exponential weight search and the inner estimates. |
@@ -117,7 +117,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | Claim and attempt | Auditor and literature | Independent code and evidence | Lean module, declaration and revision | Axiom audit and both replays | Preprint and theorem number | Fresh referee | Coordinator repeat and verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 [D4-01](attempts/D4-01.md) | [D3-05](attempts/D3-05.md) | No numerical evidence | Statement.Direct.Transform, MinimaxTesting.Direct.value_eq at 82dd235 | [0, 44473 declarations](logs/T1-82dd235.log) | None | — | Proved identity only |
-| T2 [D4-02](attempts/D4-02.md) | [D3-11](attempts/D3-11.md) | No numerical evidence | Statement.Direct.Explicit, MinimaxTesting.Direct.explicit_eq at 93d07b3 | Pending | Pending | Pending | [D6-01](attempts/D6-01.md) |
+| T2 [D4-02](attempts/D4-02.md) | [D3-11](attempts/D3-11.md) | No numerical evidence | Statement.Direct.Explicit, MinimaxTesting.Direct.explicit_eq at 93d07b3 | [0, 53074 declarations](logs/T2-93d07b3.log) | Pending | Pending | [D6-01](attempts/D6-01.md) |
 | T3 [D4-05](attempts/D4-05.md) | [D3-16](attempts/D3-16.md) | No numerical evidence | Statement.Direct.Plan, MinimaxTesting.Direct.Plan.analytical at 4db1424 | Pending | Pending | Pending | [D6-02](attempts/D6-02.md) |
 | J1–4 | [D3-06](attempts/D3-06.md) | [Rational](checks/D2-02.py), [integer](checks/D3-06.py) | Pending | Pending | None | — | Scalar checks only |
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
