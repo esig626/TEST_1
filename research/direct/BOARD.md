@@ -120,7 +120,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D6-04](attempts/D6-04.md) | D6 | coordinator | 2026-12-22, 906f007 | Pending | Repeat the verification of the finite rectangle declaration on a clean worktree at bb3fabe with no shared local project build artifacts and record both kernel exits. | D3-41 |
 | [D1-23](attempts/D1-23.md) | D1 | coordinator | 2026-12-22, 8bd45b9 | Z1–4 sketch | Exact streaming finite rectangle arithmetic and threshold-preserving binary entries. No scale selector included. | D3-43 |
 | [D3-43](attempts/D3-43.md) | D3 | independent integer arithmetic reviewer | 2026-12-22, 1573e6c | Pending | Audit D1-23 after publication and reproduce the exact finite arithmetic checks with independent code and a separate derivation without any sample loops. | independent of coordinator |
-| [D1-24](attempts/D1-24.md) | D1 | coordinator | 2026-12-22, 2c5d760 | Pending | Replace spectral conditioning and scale prefixes by a bounded integer feature space for one-letter gates, with an external linear rectangle evaluation and a costed support query. | independent reviewer pending |
+| [D1-24](attempts/D1-24.md) | D1 | coordinator | 2026-12-22, 2c5d760 | Y1–4 sketch | Common gate mark, integer signals and determinant exchanges. No exterior spectral floor. Exact support still exceptional. | D3-44 |
 | [D3-44](attempts/D3-44.md) | D3 | independent span reviewer | 2026-12-22, 046b35e | Pending | Review the integral character lift and span search in D1-24 after publication. Recheck one-law primitives, ties, retrieval, dimensions, external work and scope. | independent of coordinator |
 
 ## Research avenues
