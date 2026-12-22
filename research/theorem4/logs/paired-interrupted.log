@@ -1,0 +1,24 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Pivots MinimaxTesting.Theorem4.Matching.paired
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+3e1eae743f011873c347b5874c0b12fc7333c5fbe0f0fed453ff6237132f1420
+ M research/theorem4/attempts/T4-019.md
+ M research/theorem4/attempts/T4-021.md
+ M research/theorem4/attempts/T4-022.md
+ M research/theorem4/attempts/T4-023.md
+ M research/theorem4/attempts/T4-024.md
+?? Statement/Theorem4/Atoms.lean
+?? Statement/Theorem4/Margins.lean
+?? Statement/Theorem4/Signs.lean
+?? Statement/Theorem4/Table.lean
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (5446 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+queue interrupted, exit 143

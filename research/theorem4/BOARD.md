@@ -54,20 +54,20 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | under review | Direct Lean passes | Independent review and replay |
 | [T4-022](attempts/T4-022.md) | Can one prove exact threshold signs for the bulk and both rare principal sites? · T4-010c, Pointwise | adversary | c8747c3 | literature | under review | Added plus-plus case | Audit and replay |
 | [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | under review | Direct elaboration passed | Audit and replay |
-| [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | claimed | Pending | Prove the discrete derivative and reply evaluation interface in Atoms.lean. |
-| [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | claimed | Pending | Check T4-007, 008 and audit qualifications independently. |
-| [T4-026](attempts/T4-026.md) | How much mass is carried by all-bulk, one-exception and two-exception product samples? · T4-010c, Pointwise | adversary | 1226502 | literature | claimed | Pending | Prove exact counting lemmas for product probabilities in Patterns.lean. |
-| [T4-027](attempts/T4-027.md) | Can the three block sizes and exponential ratios be selected eventually at every polynomial budget? · T4-010f, QueryBudget | literature | 1226502 | adversary | claimed | Pending | Formalise the asymptotic schedule in Schedule.lean. |
-| [T4-028](attempts/T4-028.md) | Can finite tables be embedded in a single countable observation space with explicit probabilities? · T4-010b and 010d | scope | 1226502 | coordinator | claimed | Pending | Prove finite support probability utilities in Table.lean. |
-| [T4-029](attempts/T4-029.md) | Can the leaf allocation and padding be formalised with uniform one-hit products? · T4-010f, QueryBudget | coordinator | 1226502 | scope | claimed | Pending | Construct principal and auxiliary block fillings in Leaves.lean. |
-| [T4-030](attempts/T4-030.md) | Do the count and sign bounds give high and low original tail probabilities on the specified laws? · T4-010c, Pointwise | adversary | 7e237a7 | scope | claimed | Pending | Connect Atoms, Signs, Patterns and Margins in Tails.lean. |
-| [T4-031](attempts/T4-031.md) | Can each guard be realised as one label in the frozen experiment? · T4-010d, Preserves | scope | 7e237a7 | adversary | claimed | Pending | Combine Atoms, Patterns and Guard for Dirac and one-leaf labels in Pin.lean. |
-| [T4-032](attempts/T4-032.md) | Can any finite set of forcing labels be embedded in the target optimisation? · T4-010d, Preserves | literature | 7e237a7 | coordinator | claimed | Pending | Prove a generic finite label selection and padding theorem in Labels.lean. |
-| [T4-033](attempts/T4-033.md) | Can one common finite site indexing support matching, tail counting and all guard labels? · T4-010b–g, exact counterexample | coordinator | c0a7aed | scope | claimed | Pending | Specify a shared layout and model of the two ratio groups in Frame.lean. |
-| [T4-034](attempts/T4-034.md) | Can the three good blocks and a Dirac label force uniqueness for every competing Q? · T4-010d, Preserves | literature | c0a7aed | scope | claimed | Pending | Apply block rigidity, Pin and Labels in Force.lean. |
-| [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | claimed | Pending | Prove the run identity for the shared layout in Bridge.lean. |
-| [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | claimed | Pending | Apply Tails to the shared layout in Realize.lean. |
-| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | claimed | Pending | Construct the site weights, choose the two parameter pairs and apply the row theorem. |
+| [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | under review | Reviewed alternate routes | See record, review and verify as applicable |
+| [T4-026](attempts/T4-026.md) | How much mass is carried by all-bulk, one-exception and two-exception product samples? · T4-010c, Pointwise | adversary | 1226502 | literature | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-027](attempts/T4-027.md) | Can the three block sizes and exponential ratios be selected eventually at every polynomial budget? · T4-010f, QueryBudget | literature | 1226502 | adversary | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-028](attempts/T4-028.md) | Can finite tables be embedded in a single countable observation space with explicit probabilities? · T4-010b and 010d | scope | 1226502 | coordinator | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-029](attempts/T4-029.md) | Can the leaf allocation and padding be formalised with uniform one-hit products? · T4-010f, QueryBudget | coordinator | 1226502 | scope | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-030](attempts/T4-030.md) | Do the count and sign bounds give high and low original tail probabilities on the specified laws? · T4-010c, Pointwise | adversary | 7e237a7 | scope | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-031](attempts/T4-031.md) | Can each guard be realised as one label in the frozen experiment? · T4-010d, Preserves | scope | 7e237a7 | adversary | active | Assembly underway | See record |
+| [T4-032](attempts/T4-032.md) | Can any finite set of forcing labels be embedded in the target optimisation? · T4-010d, Preserves | literature | 7e237a7 | coordinator | under review | Direct Lean passed | See record, review and verify as applicable |
+| [T4-033](attempts/T4-033.md) | Can one common finite site indexing support matching, tail counting and all guard labels? · T4-010b–g, exact counterexample | coordinator | c0a7aed | scope | under review | Layout defined | See record, review and verify as applicable |
+| [T4-034](attempts/T4-034.md) | Can the three good blocks and a Dirac label force uniqueness for every competing Q? · T4-010d, Preserves | literature | c0a7aed | scope | active | Assembly underway | See record |
+| [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | active | Assembly underway | See record |
+| [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | active | Assembly underway | See record |
+| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | active | Assembly underway | See record |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -102,6 +102,15 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 016a | Single extended reply can be fixed on an uncountable subfamily | proved | 3613773, Matching.freeze | adversary | Infinite and degenerate cases checked | Both replays exit 0 |
 | 022a | Signs for up to two rare observations | sketch | T4-022, Signs.comparisons | literature | Positive double needed | Added |
 | 023a | Probability margins from zero, one and selected two-rare events | sketch | T4-023, Margins.separation | scope | Check binomial remainder | Pending |
+| 024a–c | Discrete queries and exact reference event | sketch | T4-024, Atoms | adversary | Singleton null cases | Pending |
+| 025a–b | Alternate routes do not supply a simpler complete proof | sketch | T4-025 | scope | Input and asymptotic gaps | Retain for comparison |
+| 026a–d | Product patterns and their masses | sketch | T4-026, Patterns | literature | Equal and distinct exceptions | Await replays |
+| 027a | Eventual block sizing for every polynomial | sketch | T4-027, Schedule | adversary | Constants and ceiling | Pending |
+| 028a–c | Finite tables embed into a countable space | sketch | T4-028, Table | coordinator | Mass off range | Pending |
+| 029a–b | Scaled guard products and padding | sketch | T4-029, Leaves | scope | Decimal casts fixed | Pending |
+| 030a–c | High and low tail bounds | sketch | T4-030, Tails | scope | Singular and boundary cases | Pending |
+| 032a | Forcing labels imply the required optimised row gap | sketch | T4-032, Labels.row | coordinator | Arbitrary common Q | Await replay |
+| 033a | Indexing and ratio tables | sketch | T4-033, Frame | scope | Need witnesses | T4-037 |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -138,3 +147,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · Rows, guards, rigidity and paired iteration now have Lean source. No assembled counterexample or manuscript. Check each declaration before promotion.
 
 2026-12-22 · First supporting theorem 016a accepted. This supplies only the scalar step. For 021a take the parameter type to be the interval subtype so every pivot is valid.
+
+2026-12-22 · The schedule, discrete probabilities and event calculations elaborate separately. T4-034 to T4-037 must realise and connect them. Official replays are serialised after an interrupted concurrent export.
