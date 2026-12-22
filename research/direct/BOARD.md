@@ -156,12 +156,14 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Total variation | Can fixed kernels test the whole range? | TV1 sketch | [D1-20](attempts/D1-20.md), [D3-36](attempts/D3-36.md). Endpoint corrected. Direct mark summation can traverse every sample index tuple. [D3-38](attempts/D3-38.md) confirms the scope. |
 | Lattice of measures | Can we avoid that Cartesian sum? | LM1–3 sketches | [D1-21](attempts/D1-21.md), [D3-38](attempts/D3-38.md), [D3-40](attempts/D3-40.md). Rational cutoffs corrected. A support flag still encodes halting. The list can require exponentially many centers on a large alphabet. |
 | Moment matrix | Does one rank suffice instead of the list? | SR1–4 sketches | [D1-22](attempts/D1-22.md), [D3-39](attempts/D3-39.md), [D3-42](attempts/D3-42.md). Construction to specify rank access and spectral conditioning independently. The success prefix spans the whole support. Rank can encode halting. |
+| Finite integer evaluation | Can coarse activations avoid unstable numerical comparison? | Z1–4 sketches | [D1-23](attempts/D1-23.md), [D3-43](attempts/D3-43.md), [D3-45](attempts/D3-45.md). The integer checks are exact on their fixtures. Large residues can pack many counts. Construction to certify the implementation at the V5 shifts. |
+| Selecting integer features | Can one avoid conditioning on a smallest eigenvalue? | Y1–4 and U1–3 sketches | [D1-24](attempts/D1-24.md), [D1-25](attempts/D1-25.md). The one-law support flag requires a separate cost. Review the projected and full storage cases in [D3-44](attempts/D3-44.md), [D3-46](attempts/D3-46.md), [D3-47](attempts/D3-47.md) and [D3-48](attempts/D3-48.md). |
 | General admissibility | Do the formal obligations cover all permitted resources? | Open | [D0-01](attempts/D0-01.md), [D0-02](attempts/D0-02.md), [model](MODEL.md). Coordinator to link the actual one-observation interfaces, execution and costs to T3. Logical schema only. |
 | Other approaches | Which methods have been missed? | Two independent interim reviews | [D7-01](attempts/D7-01.md) generated the compression and complexity checks. [D7-02](attempts/D7-02.md) led to the character and support investigations above. Obtain a fresh assessment before any closure. |
 
 ## Independent checks and manuscript register
 
-The [coordinator run at 4576695](logs/side-checks-4576695.log) repeated the eight scripts then present with Python 3.14.10. [X1](logs/X1-3194822.log) subsequently checked both rational and integer versions. Each returned 0. These checks concern scalar side conditions only.
+The [coordinator run at 4576695](logs/side-checks-4576695.log) repeated the eight scripts then present with Python 3.14.10. [X1](logs/X1-3194822.log) subsequently checked both rational and integer versions. Each returned 0. These checks concern scalar side conditions only. The [repeat at 73c5209](logs/side-checks-73c5209.log) includes the ten Z4 fixtures in the two implementations. All eleven tracked scripts returned zero. Run each with Python 3 as in the log.
 
 Add one row per claim or numerical result. Link referee reports and check logs at the recorded revision. Link all repeat runs and corrections. A manuscript may reference only verified mathematical results or explicitly certified computations.
 
@@ -176,6 +178,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
 | G1–4 | [D3-17](attempts/D3-17.md) | [Integer inequalities](checks/D3-17.py), [independent](checks/D3-28.py), [audit](attempts/D3-28.md) | Pending | Pending | None | — | Conditional only |
 | X1 | [D3-33](attempts/D3-33.md) | [Rational](attempts/D3-33.md#independent-audit), [integer](checks/D3-37.py), [both exits](logs/X1-3194822.log) | Pending | Pending | None | — | Scalar checks only |
+| Z4 | [D3-43](attempts/D3-43.md) | [Integer implementation](checks/D1-23.py), [interpolation and independent ring implementation](checks/D3-43.py), [coordinator repeat](logs/side-checks-73c5209.log) | No code equivalence theorem | Pending | None | — | Ten exact finite checks only |
 | S1–3 | [D3-14](attempts/D3-14.md) | No numerical evidence | Statement.Direct.Separation, MinimaxTesting.Direct.Separation.restricted_model at 37968fc | [0, 28179 declarations](logs/S3-37968fc.log) | None | — | Conditional S3 only |
 
 ## Closure review
