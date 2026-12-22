@@ -101,6 +101,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-31](attempts/D3-31.md) | D3 | scope | 2026-12-22, cc8eb19 | Pending | Audit the D7-02 frequency and leverage ideas and D1-18 frequency aggregation under the full one-observation contract. Check algebra, all implied precision, primary sources and any hidden work. | independent of D7 and D1 |
 | [D3-32](attempts/D3-32.md) | D3 | coordinator | 2026-12-22, 5e577fc | A10 sketch | 30a,c and R1–4 confirmed in scope. No comparison with all histograms of the original law. | independent audit |
 | [D2-10](attempts/D2-10.md) | D2 | impossibility | 2026-12-22, a9319e8 | Pending | Test the extension of the exact linear access obstruction to fixed probability kernels and divergence replies. Use sparse perturbations and common continuity points only with the precise stated hypotheses. | independent D3 pending |
+| [D3-33](attempts/D3-33.md) | D3 | independent access reviewer | 2026-12-22, bb4c7a5 | Pending | Check the fixed-kernel and exact-linear transcript theorem in D2-10 once published. Reconstruct the sparse perturbations, every oracle and excluded nonlinear operation. | independent of D2 |
 
 ## Research avenues
 
