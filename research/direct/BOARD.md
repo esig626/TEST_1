@@ -105,6 +105,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-19](attempts/D1-19.md) | D1 | coordinator | 2026-12-22, 3f15ab0 | H1 sketch | Finite order-two divergence gives a scale cutoff for all tests. Continuous density access alone is insufficient. | D3-34 |
 | [D3-34](attempts/D3-34.md) | D3 | independent horizon reviewer | 2026-12-22, d5e1903 | H1 sketch | Two smoothing radii and finite auxiliary divergence checked. Charge uK in precision and H+1 scales. | D1-19 audit |
 | [D3-35](attempts/D3-35.md) | D3 | coordinator | 2026-12-22, 721648e | A9 sketch | Independent rank argument checked. Large original alphabet and terminal-score restriction remain. | D3-31 audit |
+| [D1-20](attempts/D1-20.md) | D1 | coordinator | 2026-12-22, b2b0c32 | Pending | Test exact total variation of fixed one-observation probability kernels for simultaneous-scale queries via smooth positive parts, summable ridge expansions and geometric weights. Keep the tail decision outside every kernel. | independent access review pending |
 
 ## Research avenues
 
