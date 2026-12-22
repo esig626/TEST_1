@@ -108,12 +108,12 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-20](attempts/D1-20.md) | D1 | coordinator | 2026-12-22, b2b0c32 | TV1 sketch | Two fixed-kernel TV values for one-letter range access. Equality testing remains non-effective. | D3-36 |
 | [D3-36](attempts/D3-36.md) | D3 | independent variation reviewer | 2026-12-22, 01abcfc | TV1, scan sketch | Endpoint swap corrected in 78b94fa. The unreduced mark product may traverse all strings. | D3-38 for scan |
 | [D3-37](attempts/D3-37.md) | D3 | coordinator | 2026-12-22, 5141641 | X-audit sketch | Reproduced with a common upper bound on all tail corrections and integer arithmetic. | D3-33 replication |
-| [D1-21](attempts/D1-21.md) | D1 | coordinator | 2026-12-22, 78b94fa | LM1–3 sketch | Scale-axis lattice flag and dyadic lower centers. Unbounded support access and a large packing count remain. | D3-38 |
+| [D1-21](attempts/D1-21.md) | D1 | coordinator | 2026-12-22, 78b94fa | LM1–3 sketch | Corrected rational thresholds. Scale support remains exceptional. A complete cover can grow exponentially. | D3-38 |
 | [D0-02](attempts/D0-02.md) | D0 | independent computational scope reviewer | 2026-12-22, e1c947d | D0 scope review | One verified evaluation of the fixed analytical program needs uniform accuracy, charged law queries and a trace with no hidden sample work. | independent of coordinator |
 | [D3-38](attempts/D3-38.md) | D3 | independent lattice reviewer | 2026-12-22, 3823f8e | LM1–3, TV1 scan, 38a sketch | LM3 needs rational thresholds. Unreduced TV1 scan confirmed. Packing contrast reviewed in D3-40. | D3-40 for 38a |
 | [D1-22](attempts/D1-22.md) | D1 | coordinator | 2026-12-22, dd45900 | SR1–4 sketch | Geometric moment matrix and a support dimension replace the whole cover. Rank can encode halting. | D3-39 |
 | [D3-39](attempts/D3-39.md) | D3 | independent spectral reviewer | 2026-12-22, 4a6f182 | Pending | Audit the geometric moment matrix and support rank method D1-22 once published. Check the spectral margin, stopping rule, latent work and boundary of the rank query. | independent of coordinator |
-| [D3-40](attempts/D3-40.md) | D3 | coordinator | 2026-12-22, df9eca1 | Pending | Check the binary patterns and finite support contrast for the LM3 cover in D3-38, including normalisation, precision of thresholds and how far the inference goes. | independent of lattice reviewer |
+| [D3-40](attempts/D3-40.md) | D3 | coordinator | 2026-12-22, df9eca1 | 38a sketch | Both packing estimates confirmed. Exponentially many centers here require an already large one-law input. | D3-38 audit |
 
 ## Research avenues
 
