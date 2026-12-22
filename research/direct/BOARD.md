@@ -94,6 +94,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-29](attempts/D3-29.md) | D3 | independent tail reviewer | 2026-12-22, 277279d | 16a–d A8 26d sketch | Nonlinear tests checked. Histogram and conditioning examples apply only to the stated searches. | D1-16, D3-26 and D3-27 audit |
 | [D1-17](attempts/D1-17.md) | D1 | construction | 2026-12-22, 1fe81c4 | 17a–d sketch | Adaptive scale signatures can cover every support at different scales. Check whether this conflicts with evaluation costs. | D3-30 |
 | [D6-03](attempts/D6-03.md) | D6 | fresh referee | 2026-12-22, c9d0cc3 | Pending | Review the exact published analytical manuscript, its scope, sources, conventions, proof map and primary kernel evidence. Check the two independent repeat records separately. | independent of derivation and initial reviews |
+| [D3-30](attempts/D3-30.md) | D3 | independent profile reviewer | 2026-12-22, 8ffd139 | Pending | Review D1-17 against the permitted computations, handling non-effective scale queries, arbitrary supports and the finite-alphabet counts. Identify which costs remain unpriced. | independent of D1 |
 
 ## Research avenues
 
