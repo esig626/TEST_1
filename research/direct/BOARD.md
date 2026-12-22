@@ -80,9 +80,9 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-21](attempts/D3-21.md) | D3 | scope | 2026-12-22, 1dcb9cb | F2 sketch | Finite Fourier body independently checked. Use D3-22 floor and explicit dyadic rounding. | D1-11 audit |
 | [D3-22](attempts/D3-22.md) | D3 | coordinator | 2026-12-22, 7d234d5 | A5-G sketch | A5 confirmed. Use the corrected weight floor for every grid application. | D3-20 on grid |
 | [D3-23](attempts/D3-23.md) | D3 | scope | 2026-12-22, 69066fd | 12a–d A6 sketch | Weighted query confirmed conditionally. Even the approximate cover can encode halting. | A6 review pending |
-| [D1-13](attempts/D1-13.md) | D1 | coordinator | 2026-12-22, 3a300df | P3 sketch | Integer dimension independent of n at fixed active size, order and slack. Cost of profile cover remains. | D3-24 |
-| [D2-08](attempts/D2-08.md) | D2 | impossibility | 2026-12-22, 24ed6aa | Pending | Check whether the full class of individual-law oracles can evade the effective separation by an ordinary integral on one observation. Resolve the data representation caveat for discontinuous tail information without giving any oracle the target. | pending independent review |
-| [D3-24](attempts/D3-24.md) | D3 | construction | 2026-12-22, 73c6051 | Pending | Review A6 in D3-23, then check D1-13 rounded integer and continuous split when published. Challenge dependence on n and hidden histogram enumeration. | independent of scope and coordinator |
+| [D1-13](attempts/D1-13.md) | D1 | coordinator | 2026-12-22, 3a300df | P3 sketch | Bounded integer dimension across the order mesh at fixed M and dyadic accuracy. Profiles remain conditional. | D3-24 |
+| [D2-08](attempts/D2-08.md) | D2 | impossibility | 2026-12-22, 24ed6aa | Q1–4 sketch | Obstruction to finite adaptive scalar linear queries. A nonlinear one-law overlap survives. | D3-25 |
+| [D3-24](attempts/D3-24.md) | D3 | construction | 2026-12-22, 73c6051 | A6 P3 sketch | A6 checked separately. Bounded integer dimension for all forward orders at fixed M,d. | D1-13, D3-23 audit |
 | [D3-25](attempts/D3-25.md) | D3 | scope | 2026-12-22, 89be37f | Pending | Audit D2-08 at publication. Check arbitrary adaptive extended integrals by a common transcript, the six-law separation including singularities, and all surviving one-law operations. | independent of impossibility |
 
 ## Research avenues
