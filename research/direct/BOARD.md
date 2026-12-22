@@ -109,7 +109,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-36](attempts/D3-36.md) | D3 | independent variation reviewer | 2026-12-22, 01abcfc | TV1, scan sketch | Endpoint swap corrected in 78b94fa. The unreduced mark product may traverse all strings. | D3-38 for scan |
 | [D3-37](attempts/D3-37.md) | D3 | coordinator | 2026-12-22, 5141641 | X-audit sketch | Reproduced with a common upper bound on all tail corrections and integer arithmetic. | D3-33 replication |
 | [D1-21](attempts/D1-21.md) | D1 | coordinator | 2026-12-22, 78b94fa | LM1–3 sketch | Scale-axis lattice flag and dyadic lower centers. Unbounded support access and a large packing count remain. | D3-38 |
-| [D0-02](attempts/D0-02.md) | D0 | independent computational scope reviewer | 2026-12-22, e1c947d | Pending | Reassess the precise computational gap after T2, T3, 03c, V5, H1 and TV1 at the full brief. Identify the least additional theorem for a verdict without restricting inputs, assuming an evaluator, or requiring uniform polynomial running time by fiat. | independent of the coordinator |
+| [D0-02](attempts/D0-02.md) | D0 | independent computational scope reviewer | 2026-12-22, e1c947d | D0 scope review | One verified evaluation of the fixed analytical program needs uniform accuracy, charged law queries and a trace with no hidden sample work. | independent of coordinator |
 | [D3-38](attempts/D3-38.md) | D3 | independent lattice reviewer | 2026-12-22, 3823f8e | Pending | After publication review D1-21 and the alternative-index scan in D3-36. Check whether the one-law operations hide Cartesian work, how to bound witness search and which exact tests remain. | independent of coordinator |
 
 ## Research avenues
