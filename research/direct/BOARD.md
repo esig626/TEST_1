@@ -87,7 +87,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-14](attempts/D1-14.md) | D1 | construction | 2026-12-22, 0ede434 | Pending | Replace the complete one-law profile cover by tests on the minimum cost for each coarse type and the small-column convex hull. Check whether the number of queries is polynomial in n for fixed M and accuracy. | pending independent audit |
 | [D3-26](attempts/D3-26.md) | D3 | impossibility | 2026-12-22, 3175437 | Pending | Audit A7 in D3-25 and D1-14 when available. Check the one-law weighted overlap contract, direction discretisation with arbitrary sample size, profile compression and actual law access versus the full admissible class. | independent of construction and scope |
 | [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | Pending | Write the analytical result using only independently verified T2 and, after both replays, T3. Map claims to checked declarations and state the boundary of the work estimates. | fresh context D6 pending |
-| [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | Pending | Remove the explicit inverse small-order loss in F2 by combining acceptance with one-step quantiles for positive ratios. Reprice the full computation at fixed M and accuracy with explicit conditioning variables. | pending independent audit |
+| [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | F3 sketch | Control small orders by marginal quantiles after acceptance. Cost depends on tail data. | pending review |
 
 ## Research avenues
 
