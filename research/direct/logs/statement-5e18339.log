@@ -1,0 +1,18 @@
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+5e18339f0ee4b0041a632182651b6b54901c06a0e442acd569d7cbc688fb3fba
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (5440 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.MixtureTheorem in Statement depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 25032 declarations
+Checked the statement and dependencies only. F1 has not been proved by this check.
+exit 0

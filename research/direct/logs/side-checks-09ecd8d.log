@@ -1,0 +1,109 @@
+numerical side checks only
+09ecd8de46e9d6a6205968f1c1baff7ba3817a3ad85f368115e468f355dea020
+Python 3.14.10
+python3 research/direct/checks/D2-02.py
+all A ratio  3/8 = 3/8
+all A mass  9/25 < 3/8
+private event  6561/390625 < 1/28
+one draw private event  6561/390625 < 1/24
+slope  2/9 < 1/4
+endpoint sum  1 = 1
+normalised tail  4722366482869645213696/79766443076872509863361 < 1/10
+exponent  3/5 = 3/5
+Taylor denominator  50/89 = 50/89
+Bernoulli loss  1/15 = 1/15
+strict violation  50/89 < 43/75
+admissible error  641/1000 < 1
+small orders  81/256 < 16/25
+surviving margin  1/4 < 2157/8000
+near vertex slope  1/1250 < 1/720
+accuracy separation  3/4000 < 1/1000
+exit 0
+python3 research/direct/checks/D2-03.py
+PASS positive H remainder
+PASS private mass
+PASS narrow lower
+PASS sixth lower
+PASS strict violation
+PASS power ratio
+PASS limited reverse
+PASS multiple broad weights
+PASS single broad weight
+PASS accuracy separation
+exit 0
+python3 research/direct/checks/D2-04.py
+PASS positive remainder
+PASS private mass
+PASS rare moment surplus
+PASS narrow rare moment surplus
+PASS reverse lower
+PASS narrow lower
+PASS combined tail
+PASS sixth lower
+PASS strict violation
+PASS power ratio
+PASS limited reverse
+PASS multiple broad weights
+PASS single broad weight
+PASS accuracy separation
+exit 0
+python3 research/direct/checks/D3-06.py
+PASS all-A and success
+PASS private mass
+PASS slope and total
+PASS tail bound
+PASS Taylor
+PASS power loss
+PASS strict gap
+PASS small orders
+PASS vertex
+PASS requested accuracy
+exit 0
+python3 research/direct/checks/D3-07.py
+PASS remaining mass at A
+PASS private atom above 1/25
+PASS reverse exact
+PASS order 256
+  floor in millionths 197744
+PASS order 5
+  floor in millionths 132879
+PASS two strict baselines
+PASS quoted strict sum
+  lower sum in millionths 1005217
+PASS Cauchy bound
+  floor in millionths 346410
+PASS two or more active
+PASS one active
+PASS no active without C
+PASS ratio in (0,1)
+PASS reverse fifth root
+  floor in millionths 869078
+PASS reverse contribution below 2/15
+PASS total with C
+PASS K3 disjoint intervals
+exit 0
+python3 research/direct/checks/D3-09.py
+PASS remaining H mass
+PASS broad reverse moment
+PASS narrow forward moment
+PASS private event
+PASS order five tail
+PASS reverse cost
+  floor in millionths 841095
+PASS narrow forward
+  floor in millionths 198242
+PASS sixth forward
+  floor in millionths 133230
+PASS three strict lower bounds
+PASS quoted sum
+  lower sum in millionths 1006426
+PASS multiple broad
+PASS single broad
+PASS narrow only
+PASS ratio in (0,1)
+PASS limited reverse
+  floor in millionths 869808
+PASS each clipped term
+PASS total with C
+PASS L3 disjoint intervals
+exit 0

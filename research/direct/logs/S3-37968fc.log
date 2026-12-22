@@ -1,0 +1,26 @@
+clean checkout 37968fc
+bash scripts/verify.sh theorem Statement.Direct.Separation MinimaxTesting.Direct.Separation.restricted_model
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+37968fc2472f18e7460d28df43b5fea8a18f1875315bddbbfdb91a84ca1f4739
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [5473/5474] Replayed Statement.Direct.Separation
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Data.EReal.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Computability.Halting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5474/5474] Ran Statement.Direct.Separation:irArts
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Data.EReal.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Computability.Halting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5474 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Direct.Separation.restricted_model in Statement.Direct.Separation depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 28179 declarations
+Replayed MinimaxTesting.Direct.Separation.restricted_model in both kernels. Audit its mathematical scope separately.
+exit 0

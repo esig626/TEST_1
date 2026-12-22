@@ -1,0 +1,21 @@
+31948226e36d50f4d5039df88560012718f664bc031c504dfbe559471c22f992
+Python 3.14.10
+python3 research/direct/checks/D3-37.py
+PASS broad tail
+PASS narrow tail
+PASS sixth tail
+PASS broad reverse
+PASS narrow forward
+PASS sixth forward
+PASS upper trial, reverse threshold
+PASS strict lower sum
+PASS sum 2003/2000 and threshold 1/399
+exit 0
+sed -n '103,116p' research/direct/attempts/D3-33.md | python3
+255 11207/11220 PASS
+255 394/399 PASS
+4 88/133 PASS
+4 65/63 PASS
+sum 2003/2000
+threshold 1/399
+exit 0

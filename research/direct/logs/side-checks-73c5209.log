@@ -1,0 +1,177 @@
+numerical side checks only
+73c5209ee463b29df333562f2486686a1978c02b03e15403a6b20a25d9004670
+Python 3.14.10
+python3 research/direct/checks/D1-23.py
+two axes 39/16
+duplicates 45/4
+unit 1
+hole 0
+large 36893488147419103232
+empty product 1
+no entries 0
+no axes 9/16
+empty range 0
+threshold tie 1
+exit 0
+python3 research/direct/checks/D2-02.py
+all A ratio  3/8 = 3/8
+all A mass  9/25 < 3/8
+private event  6561/390625 < 1/28
+one draw private event  6561/390625 < 1/24
+slope  2/9 < 1/4
+endpoint sum  1 = 1
+normalised tail  4722366482869645213696/79766443076872509863361 < 1/10
+exponent  3/5 = 3/5
+Taylor denominator  50/89 = 50/89
+Bernoulli loss  1/15 = 1/15
+strict violation  50/89 < 43/75
+admissible error  641/1000 < 1
+small orders  81/256 < 16/25
+surviving margin  1/4 < 2157/8000
+near vertex slope  1/1250 < 1/720
+accuracy separation  3/4000 < 1/1000
+exit 0
+python3 research/direct/checks/D2-03.py
+PASS positive H remainder
+PASS private mass
+PASS narrow lower
+PASS sixth lower
+PASS strict violation
+PASS power ratio
+PASS limited reverse
+PASS multiple broad weights
+PASS single broad weight
+PASS accuracy separation
+exit 0
+python3 research/direct/checks/D2-04.py
+PASS positive remainder
+PASS private mass
+PASS rare moment surplus
+PASS narrow rare moment surplus
+PASS reverse lower
+PASS narrow lower
+PASS combined tail
+PASS sixth lower
+PASS strict violation
+PASS power ratio
+PASS limited reverse
+PASS multiple broad weights
+PASS single broad weight
+PASS accuracy separation
+exit 0
+python3 research/direct/checks/D3-06.py
+PASS all-A and success
+PASS private mass
+PASS slope and total
+PASS tail bound
+PASS Taylor
+PASS power loss
+PASS strict gap
+PASS small orders
+PASS vertex
+PASS requested accuracy
+exit 0
+python3 research/direct/checks/D3-07.py
+PASS remaining mass at A
+PASS private atom above 1/25
+PASS reverse exact
+PASS order 256
+  floor in millionths 197744
+PASS order 5
+  floor in millionths 132879
+PASS two strict baselines
+PASS quoted strict sum
+  lower sum in millionths 1005217
+PASS Cauchy bound
+  floor in millionths 346410
+PASS two or more active
+PASS one active
+PASS no active without C
+PASS ratio in (0,1)
+PASS reverse fifth root
+  floor in millionths 869078
+PASS reverse contribution below 2/15
+PASS total with C
+PASS K3 disjoint intervals
+exit 0
+python3 research/direct/checks/D3-09.py
+PASS remaining H mass
+PASS broad reverse moment
+PASS narrow forward moment
+PASS private event
+PASS order five tail
+PASS reverse cost
+  floor in millionths 841095
+PASS narrow forward
+  floor in millionths 198242
+PASS sixth forward
+  floor in millionths 133230
+PASS three strict lower bounds
+PASS quoted sum
+  lower sum in millionths 1006426
+PASS multiple broad
+PASS single broad
+PASS narrow only
+PASS ratio in (0,1)
+PASS limited reverse
+  floor in millionths 869808
+PASS each clipped term
+PASS total with C
+PASS L3 disjoint intervals
+exit 0
+python3 research/direct/checks/D3-17.py
+PASS row tails
+PASS eighth power denominator
+PASS vanishing uncovered and smoothing costs
+PASS covered reward A exponent
+PASS double A and D scales
+PASS single A path survives
+PASS double D logarithmic suppression
+PASS c_1 enclosure
+c_1 in [538066172/1073741824, 538066173/1073741824]
+PASS cover penalty n=1
+PASS root sandwich n=1
+PASS c_2 enclosure
+c_2 in [371780286/1073741824, 371780287/1073741824]
+PASS cover penalty n=2
+PASS root sandwich n=2
+PASS rounding domain
+PASS rounding budget
+PASS promise midpoint
+PASS one-sided success loss
+PASS strict asymptotic slack
+remaining absolute slack before o(1) 18967/35500000
+exit 0
+python3 research/direct/checks/D3-28.py
+Row, weight and repeated-atom exponent checks passed
+501113172940935/1000000000000000 < c_1 < 501113172940936/1000000000000000
+Inside (538066172/1073741824, 538066173/1073741824)
+346247374004299/1000000000000000 < c_2 < 346247374004300/1000000000000000
+Inside (371780286/1073741824, 371780287/1073741824)
+Coverage factor, endpoints and derivative passed
+Estimator rounding at most 274432/8589934592 < 1/4000
+Slack before asymptotic errors = 18967/35500000
+exit 0
+python3 research/direct/checks/D3-37.py
+PASS broad tail
+PASS narrow tail
+PASS sixth tail
+PASS broad reverse
+PASS narrow forward
+PASS sixth forward
+PASS upper trial, reverse threshold
+PASS strict lower sum
+PASS sum 2003/2000 and threshold 1/399
+exit 0
+python3 research/direct/checks/D3-43.py
+two axes 39/16
+duplicates 45/4
+unit 1
+hole 0
+large 36893488147419103232
+empty product 1
+no entries 0
+no axes 9/16
+empty range 0
+threshold tie 1
+exit 0

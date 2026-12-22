@@ -1,0 +1,52 @@
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+82dd23538e3e3f32afda502e5063609b869aa1c90e369bd35fb25302952b1a73
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5444/5452] Built Statement.Imports.PowerInequalities (4.7s)
+✔ [5448/5460] Built Statement.Direct.Sufficiency (8.4s)
+✔ [6521/6546] Built Statement.PowerScalar (12s)
+✔ [6525/6546] Built Statement.Imports.LinearArithmetic (3.3s)
+✔ [6528/6546] Built Statement.Imports.Separation (4.8s)
+✔ [6532/6552] Built Statement.Imports.ProductIntegrals (4.6s)
+✔ [6534/6552] Built Statement.Imports.Degrees (3.4s)
+✔ [6536/6552] Built Statement.FormalRules (11s)
+✔ [6538/6552] Built Statement.Imports.Fourier (5.5s)
+✔ [6540/6556] Built Statement.PowerRoot (9.9s)
+✔ [6542/6556] Built Statement.FormalMinimax (11s)
+✔ [6544/6556] Built Statement.PowerMoments (8.9s)
+✔ [6546/6562] Built Statement.Imports.IntegralInequalities (3.8s)
+✔ [6548/6574] Built Statement.FormalDual (7.4s)
+✔ [6551/6574] Built Statement.PowerFourier (25s)
+✔ [6554/6574] Built Statement.FormalHolder (8.6s)
+✔ [6556/6576] Built Statement.FormalPosterior (7.0s)
+✔ [6558/6578] Built Statement.Imports.ExtendedRealSums (2.6s)
+✔ [6562/6582] Built Statement.PowerFinite (8.5s)
+✔ [6583/6596] Built Statement.FormalConverse (5.8s)
+✔ [6585/6596] Built Statement.FormalAccuracy (6.1s)
+✔ [6587/6596] Built Statement.Formal (4.0s)
+✔ [6589/6596] Built Statement.PowerTransform (7.9s)
+✔ [6591/6596] Built Statement.PowerFourierTransform (12s)
+✔ [6593/6596] Built Statement.CertificateMean (7.1s)
+⚠ [6595/6596] Built Statement.Direct.Transform (8.2s)
+warning: Statement/Direct/Transform.lean: imports `Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6596/6596] Ran Statement.Direct.Transform:irArts
+warning: Statement/Direct/Transform.lean: imports `Mathlib.MeasureTheory.Measure.CharacteristicFunction.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6596 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Direct.value_eq in Statement.Direct.Transform depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl Lean.Grind.Ring.OfSemiring.mul_helper: lean4lean took 1079
+[anonymous]:thmDecl continuousMultilinearCurryRightEquiv._proof_2: lean4lean took 1351
+[anonymous]:thmDecl continuousMultilinearCurryRightEquiv._proof_4: lean4lean took 1380
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_1: lean4lean took 1138
+[anonymous]:thmDecl continuousMultilinearCurryLeftEquiv._proof_2: lean4lean took 2298
+checked 44473 declarations
+Replayed MinimaxTesting.Direct.value_eq in both kernels. Audit its mathematical scope separately.
+exit 0

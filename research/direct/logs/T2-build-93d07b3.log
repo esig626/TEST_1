@@ -1,0 +1,35 @@
+93d07b3a283eba86cb4036afdfa880457d5c59bfc8485effade885b8b32e5658
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+✔ [5440/5452] Built Statement.Imports.PowerInequalities (16s)
+✔ [5796/5820] Built Statement (19s)
+✔ [6516/6544] Built Statement.Imports.LinearArithmetic (2.0s)
+✔ [6518/6544] Built Statement.Imports.Separation (4.7s)
+✔ [6520/6544] Built Statement.Imports.ProductIntegrals (5.6s)
+✔ [6523/6550] Built Statement.FormalRules (41s)
+✔ [6526/6550] Built Statement.PowerScalar (62s)
+✔ [6531/6550] Built Statement.Imports.Degrees (6.8s)
+✔ [6534/6554] Built Statement.FormalMinimax (15s)
+✔ [6537/6554] Built Statement.PowerRoot (16s)
+✔ [6539/6560] Built Statement.FormalDual (13s)
+✔ [6542/6574] Built Statement.Imports.IntegralInequalities (6.1s)
+✔ [6543/6574] Built Statement.Imports.Fourier (6.4s)
+✔ [6547/6578] Built Statement.PowerMoments (11s)
+✔ [6551/6578] Built Statement.PowerFinite (14s)
+✔ [6553/6578] Built Statement.FormalPosterior (11s)
+✔ [6554/6578] Built Statement.Direct.Energy (9.3s)
+✔ [6555/6578] Built Statement.FormalHolder (10s)
+✔ [6557/6578] Built Statement.Imports.ExtendedRealSums (3.5s)
+✔ [6561/6578] Built Statement.FormalConverse (9.7s)
+✔ [6563/6578] Built Statement.FormalAccuracy (11s)
+✔ [6565/6578] Built Statement.Formal (7.0s)
+✔ [6567/6578] Built Statement.PowerFourier (40s)
+✔ [6569/6578] Built Statement.PowerTransform (11s)
+✔ [6571/6578] Built Statement.PowerFourierTransform (20s)
+✔ [6573/6578] Built Statement.CertificateMean (11s)
+✔ [6575/6578] Built Statement.Direct.Smooth (14s)
+✔ [6577/6578] Built Statement.Direct.Explicit (13s)
+Build completed successfully (6578 jobs).
+exit 0

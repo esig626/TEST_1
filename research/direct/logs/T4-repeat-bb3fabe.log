@@ -1,0 +1,26 @@
+clean checkout bb3fabe
+bash scripts/verify.sh theorem Statement.Direct.Rectangle MinimaxTesting.Direct.Rectangle.decision
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+bb3fabebd3320e7fdd893bd6a5dbff7669a24166e76e8bdec45932e9718a0603
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [6289/6290] Replayed Statement.Direct.Rectangle
+warning: Statement/Direct/Rectangle.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6290/6290] Ran Statement.Direct.Rectangle:irArts
+warning: Statement/Direct/Rectangle.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6290 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Direct.Rectangle.decision in Statement.Direct.Rectangle depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl FractionalIdeal.eq_one_div_of_mul_eq_one_right: lean4lean took 17379
+[anonymous]:defnDecl DirectSum.sigmaLcurryEquiv: lean4lean took 1056
+checked 34469 declarations
+Replayed MinimaxTesting.Direct.Rectangle.decision in both kernels. Audit its mathematical scope separately.
+exit 0
