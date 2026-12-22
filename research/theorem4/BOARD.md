@@ -35,6 +35,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-002](attempts/T4-002.md) | Which checked Fourier declarations on the two previous branches transfer to this scalar tail? · Pointwise and QueryBudget | coordinator | 695d30a | scope | claimed | Pending | Trace hypotheses, replay evidence, atom handling and evaluation gaps before new mathematics. |
 | [T4-003](attempts/T4-003.md) | What do primary sources establish for scalar inversion and finite approximation of convolution tails? · Pointwise, Preserves and costs | literature | 695d30a | adversary | claimed | Pending | Check atoms, access, uniform errors and bit costs at precise source locations. |
 | [T4-004](attempts/T4-004.md) | What lower bounds in the literature apply to arbitrary adaptive nonnegative integral queries? · Negation of Target | adversary | 695d30a | literature | claimed | Pending | Test exact-reply and optimisation quantifiers in primary sources before new arguments. |
+| [T4-005](attempts/T4-005.md) | What atom-sensitive bounds exist for sums via concentration and finite weighted grids? · Preserves and QueryBudget | coordinator | 621cc95 | scope | claimed | Pending | Check primary sources for uniform conditions and the actual information used. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
