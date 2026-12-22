@@ -126,7 +126,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-25](attempts/D1-25.md) | D1 | coordinator | 2026-12-22, c7c470f | U1–3 sketch | Residue subgroup generation removes determinant exchanges. Exact support and many projected subsets persist. | D3-46 |
 | [D3-46](attempts/D3-46.md) | D3 | independent group reviewer | 2026-12-22, 805ab02 | U1–3, 46a sketch | Group routine accepted conditionally. A structured example permits recovery of all original histogram counts. | D3-48 for 46a |
 | [D3-47](attempts/D3-47.md) | D3 | coordinator | 2026-12-22, ff15dc2 | 44d sketch | Singleton probes force at least one terminal column per projected subset. Input size and the actual zero count matter. | D3-44 audit |
-| [D3-48](attempts/D3-48.md) | D3 | coordinator | 2026-12-22, 98b3489 | Pending | Test the structured spike packing objection to U1 in D3-46. Separate invertible storage, actual enumeration, the role of duplicate budgets and applicability to Y1. | independent of group reviewer |
+| [D3-48](attempts/D3-48.md) | D3 | coordinator | 2026-12-22, 98b3489 | 44e, 46a sketch | The single-block example works for both variants. Recovering every count uses further probes. No universal impossibility follows. | D3-44, D3-46 audit |
 
 ## Research avenues
 
