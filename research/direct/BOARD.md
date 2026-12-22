@@ -117,6 +117,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D4-06](attempts/D4-06.md) | D4 | coordinator | 2026-12-22, 50fb0cd | Pending | Formalise V5 finite character extraction for rectangular score and budget tests with a product of one-dimensional coefficient sums. Prove the witness and rejection implications of an absolute-error comparison. | independent Lean scope reviewer pending |
 | [D3-41](attempts/D3-41.md) | D3 | independent Lean scope reviewer | 2026-12-22, bdaebf8 | Pending | Audit the finite character extraction and numerical decision theorem of D4-06 after publication. Check scope against V5 including the group encoding and the no-enumeration boundary. | independent of coordinator |
 | [D3-42](attempts/D3-42.md) | D3 | coordinator | 2026-12-22, dfa9d2a | 39a–b sketch | Both bounds checked. A long prefix can be forced even with the rank supplied. The lower bound counts projected subsets only. | D3-39 audit |
+| [D6-04](attempts/D6-04.md) | D6 | coordinator | 2026-12-22, 906f007 | Pending | Repeat the verification of the finite rectangle declaration on a clean worktree at bb3fabe with no shared local project build artifacts and record both kernel exits. | D3-41 |
 
 ## Research avenues
 
