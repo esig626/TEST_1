@@ -40,9 +40,9 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-007](attempts/T4-007.md) | Can a certified finite adaptive distribution approximation preserve the exact optimised guarantee? · All four clauses of Target | literature | 7953903 | adversary | active | Opening work | See attempt record |
 | [T4-008](attempts/T4-008.md) | Can indistinguishable laws force loss even after optimisation for arbitrary exact adaptive plans? · Literal negation of Target | adversary | 7953903 | literature | active | Opening work | See attempt record |
 | [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | active | Opening work | See attempt record |
-| [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | active | Opening work | See attempt record |
-| [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | active | Opening work | See attempt record |
-| [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | active | Opening work | See attempt record |
+| [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | under review | Candidate full exact transcript and common-Q obstruction | Check corrected parameters in 010f and all quantifiers |
+| [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | under review | Lower-bound source scope | Review objections |
+| [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | under review | Approximation source scope | Review objections |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -56,6 +56,10 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 003a–e | Inversion, FFT, discrete approximation and concentration limitations | sketch | T4-003, b44f4a6 | adversary | Access and endpoint checks | T4-012 pending |
 | 004a–d | Reviewed lower bounds and moment matching results leave exact adaptive plans open | sketch | T4-004, b44f4a6 | literature | Nonlinear objective and exact responses | T4-011 pending |
 | T4-006a–c | Endpoint and signed summand qualifications | sketch | T4-006, b44f4a6 | coordinator | A general minorant can be negative, signed sums need all thresholds | Corrections appended to T4-002 and T4-005 |
+| 010a | Sacrifice of arbitrary Q mass lacks a uniform justification | heuristic | T4-010 | scope | Rare protected leaves | Superseded by 010d |
+| 010b–d | Match every adaptive query exactly, separate closed tails and pin the common Q | sketch | T4-010 at 297e267 | scope | Finite support and block feasibility | Independent audit pending |
+| 010e–f | Three blocks give feasible sizes | sketch | T4-010 at 297e267 | scope | Extra n in first version | 010e withdrawn, check 010f |
+| 011a, 012a–e | Cross-checks of the two surveys | sketch | T4-011 and T4-012 | coordinator | Assumptions and rounding | See records |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -79,3 +83,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · Scope review accepted for research. Use the original type and separate positive cost obligations. See T4-002 through T4-005 for prior results and their limits.
 
 2026-12-22 · [Opening integrity and statement checks](logs/start-a50177a.log) at a50177a passed. Definition only. Both kernels accepted the export with digest 27118b1f0d84e9c65dd2ffad4265b276a9d44a84dddb2dc4b8443595de346c37. Survey complete, source cross-checks continuing. Begin T4-007 through T4-010.
+
+2026-12-22 · Candidate literal disproof T4-010b–d,f. All steps still require independent challenge, Lean implementation and verification. No verdict.
