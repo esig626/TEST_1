@@ -108,6 +108,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-20](attempts/D1-20.md) | D1 | coordinator | 2026-12-22, b2b0c32 | TV1 sketch | Two fixed-kernel TV values for one-letter range access. Equality testing remains non-effective. | D3-36 |
 | [D3-36](attempts/D3-36.md) | D3 | independent variation reviewer | 2026-12-22, 01abcfc | Pending | After D1-20 is published, check the fixed stochastic kernel representation by exact total variation, the two-sided Fourier and ridge calculus, the open predicates and cost boundary. | independent of coordinator |
 | [D3-37](attempts/D3-37.md) | D3 | coordinator | 2026-12-22, 5141641 | X-audit sketch | Reproduced with a common upper bound on all tail corrections and integer arithmetic. | D3-33 replication |
+| [D1-21](attempts/D1-21.md) | D1 | coordinator | 2026-12-22, 78b94fa | Pending | Eliminate the Cartesian marks in TV1 with finite joins and meets of one-observation measures on the scale axis. Determine the price of a scale-only support query, local work and the residual enumeration risk. | independent review pending |
 
 ## Research avenues
 
