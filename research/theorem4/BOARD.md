@@ -56,6 +56,10 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | claimed | Pending | Prove scalar probability separation in Margins.lean. |
 | [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | claimed | Pending | Prove the discrete derivative and reply evaluation interface in Atoms.lean. |
 | [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | claimed | Pending | Check T4-007, 008 and audit qualifications independently. |
+| [T4-026](attempts/T4-026.md) | How much mass is carried by all-bulk, one-exception and two-exception product samples? · T4-010c, Pointwise | adversary | 1226502 | literature | claimed | Pending | Prove exact counting lemmas for product probabilities in Patterns.lean. |
+| [T4-027](attempts/T4-027.md) | Can the three block sizes and exponential ratios be selected eventually at every polynomial budget? · T4-010f, QueryBudget | literature | 1226502 | adversary | claimed | Pending | Formalise the asymptotic schedule in Schedule.lean. |
+| [T4-028](attempts/T4-028.md) | Can finite tables be embedded in a single countable observation space with explicit probabilities? · T4-010b and 010d | scope | 1226502 | coordinator | claimed | Pending | Prove finite support probability utilities in Table.lean. |
+| [T4-029](attempts/T4-029.md) | Can the leaf allocation and padding be formalised with uniform one-hit products? · T4-010f, QueryBudget | coordinator | 1226502 | scope | claimed | Pending | Construct principal and auxiliary block fillings in Leaves.lean. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
