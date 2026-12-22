@@ -19,7 +19,7 @@ Use one record for each distinct attempt, including audits and failed approaches
 | D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Assigned |
 | D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | In progress |
 | D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | In progress |
-| D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Verified T2 in preparation |
+| D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Analytical draft in review |
 | D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Clean repeats underway |
 | D7 | Independently check for missed avenues and review the final scope | Disposition of every route and a verdict against the full brief | Open |
 
@@ -86,13 +86,13 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-25](attempts/D3-25.md) | D3 | scope | 2026-12-22, 89be37f | Q1–4 A7 sketch | Linear queries must stay fixed by prior answers. A7 uses pointwise access to local mass. | D3-26 |
 | [D1-14](attempts/D1-14.md) | D1 | construction | 2026-12-22, 0ede434 | 14a–d sketch | One-letter weighted overlaps with a call bound independent of n at fixed M,d. Exceptional access remains. | D3-26 |
 | [D3-26](attempts/D3-26.md) | D3 | impossibility | 2026-12-22, 3175437 | 26a–e sketch | Tests checked. 26d gives a possible histogram scan under growing dimension. | D3-29 |
-| [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | Pending | Write the analytical result using only independently verified T2 and, after both replays, T3. Map claims to checked declarations and state the boundary of the work estimates. | fresh context D6 pending |
+| [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | T2 T3 proved | Analytical manuscript with two checked theorems. Clean repeats and fresh review pending. | D6-03 |
 | [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | F3 sketch | Conditionally polynomial body work at fixed M and accuracy with named law parameters. | D3-27 |
 | [D3-27](attempts/D3-27.md) | D3 | scope | 2026-12-22, 2a3e4ea | F3 A8 sketch | Positive quantile calculation checked. A8 explores conditioning dependence on three atoms. | D3-29 |
 | [D1-16](attempts/D1-16.md) | D1 | construction | 2026-12-22, ad96f3e | 16a–d sketch | One-law order-two divergence can realise the simultaneous comparisons. Non-effective access persists. | D3-29 |
 | [D3-28](attempts/D3-28.md) | D3 | independent arithmetic reviewer | 2026-12-22, f78f4d3 | G1–4 scalar checks | Reproduced dyadic enclosures by independent integer code. No graph optimisation verdict. | D3-17 replication |
 | [D3-29](attempts/D3-29.md) | D3 | independent tail reviewer | 2026-12-22, 277279d | 16a–d A8 26d sketch | Nonlinear tests checked. Histogram and conditioning examples apply only to the stated searches. | D1-16, D3-26 and D3-27 audit |
-| [D1-17](attempts/D1-17.md) | D1 | construction | 2026-12-22, 1fe81c4 | Pending | Eliminate coarse support enumeration in D1-14 without hiding a product optimiser in the law query. Test adaptive one-letter summaries against 26d and the scale co-occurrence constraint. | pending D3 |
+| [D1-17](attempts/D1-17.md) | D1 | construction | 2026-12-22, 1fe81c4 | 17a–d sketch | Adaptive scale signatures can cover every support at different scales. Check whether this conflicts with evaluation costs. | D3-30 |
 
 ## Research avenues
 
@@ -127,8 +127,8 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | Claim and attempt | Auditor and literature | Independent code and evidence | Lean module, declaration and revision | Axiom audit and both replays | Preprint and theorem number | Fresh referee | Coordinator repeat and verdict |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 [D4-01](attempts/D4-01.md) | [D3-05](attempts/D3-05.md) | No numerical evidence | Statement.Direct.Transform, MinimaxTesting.Direct.value_eq at 82dd235 | [0, 44473 declarations](logs/T1-82dd235.log) | None | — | Proved identity only |
-| T2 [D4-02](attempts/D4-02.md) | [D3-11](attempts/D3-11.md) | No numerical evidence | Statement.Direct.Explicit, MinimaxTesting.Direct.explicit_eq at 93d07b3 | [0, 53074 declarations](logs/T2-93d07b3.log) | Pending | Pending | [D6-01](attempts/D6-01.md) |
-| T3 [D4-05](attempts/D4-05.md) | [D3-16](attempts/D3-16.md) | No numerical evidence | Statement.Direct.Plan, MinimaxTesting.Direct.Plan.analytical at 4db1424 | [0, 53106 declarations](logs/T3-4db1424.log) | Pending | Pending | [D6-02](attempts/D6-02.md) |
+| T2 [D4-02](attempts/D4-02.md) | [D3-11](attempts/D3-11.md) | No numerical evidence | Statement.Direct.Explicit, MinimaxTesting.Direct.explicit_eq at 93d07b3 | [0, 53074 declarations](logs/T2-93d07b3.log) | [Theorem 1](manuscripts/analytical-tensorisation.md) | Pending | [D6-01](attempts/D6-01.md) |
+| T3 [D4-05](attempts/D4-05.md) | [D3-16](attempts/D3-16.md) | No numerical evidence | Statement.Direct.Plan, MinimaxTesting.Direct.Plan.analytical at 4db1424 | [0, 53106 declarations](logs/T3-4db1424.log) | [Theorem 2](manuscripts/analytical-tensorisation.md) | Pending | [D6-02](attempts/D6-02.md) |
 | J1–4 | [D3-06](attempts/D3-06.md) | [Rational](checks/D2-02.py), [integer](checks/D3-06.py) | Pending | Pending | None | — | Scalar checks only |
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
