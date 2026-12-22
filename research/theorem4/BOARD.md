@@ -31,11 +31,11 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 
 | ID and record | Question and target clause | Owner | Starting revision | Independent auditor | Work status | First gap or outcome | Next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [T4-001](attempts/T4-001.md) | Does the frozen proposition plus the brief match the supplied Theorem 4(i) question? · Target and separate cost requirements | scope | 2c93d20 | coordinator | claimed | Pending | Review every quantifier and report any discrepancy before assessing methods. |
-| [T4-002](attempts/T4-002.md) | Which checked Fourier declarations on the two previous branches transfer to this scalar tail? · Pointwise and QueryBudget | coordinator | 695d30a | scope | claimed | Pending | Trace hypotheses, replay evidence, atom handling and evaluation gaps before new mathematics. |
-| [T4-003](attempts/T4-003.md) | What do primary sources establish for scalar inversion and finite approximation of convolution tails? · Pointwise, Preserves and costs | literature | 695d30a | adversary | claimed | Pending | Check atoms, access, uniform errors and bit costs at precise source locations. |
-| [T4-004](attempts/T4-004.md) | What lower bounds in the literature apply to arbitrary adaptive nonnegative integral queries? · Negation of Target | adversary | 695d30a | literature | claimed | Pending | Test exact-reply and optimisation quantifiers in primary sources before new arguments. |
-| [T4-005](attempts/T4-005.md) | What atom-sensitive bounds exist for sums via concentration and finite weighted grids? · Preserves and QueryBudget | coordinator | 621cc95 | scope | claimed | Pending | Check primary sources for uniform conditions and the actual information used. |
+| [T4-001](attempts/T4-001.md) | Does the frozen proposition plus the brief match the supplied Theorem 4(i) question? · Target and separate cost requirements | scope | 2c93d20 | coordinator | closed | No discrepancy found with combined gates | Carry costs separately |
+| [T4-002](attempts/T4-002.md) | Which checked Fourier declarations on the two previous branches transfer to this scalar tail? · Pointwise and QueryBudget | coordinator | 695d30a | scope | under review | Smooth tests require a boundary correction | Independent audit |
+| [T4-003](attempts/T4-003.md) | What do primary sources establish for scalar inversion and finite approximation of convolution tails? · Pointwise, Preserves and costs | literature | 695d30a | adversary | active | Initial quantiles require justification | Complete primary source checks |
+| [T4-004](attempts/T4-004.md) | What lower bounds in the literature apply to arbitrary adaptive nonnegative integral queries? · Negation of Target | adversary | 695d30a | literature | active | Tolerance lower bounds have narrower scope | Check exact model |
+| [T4-005](attempts/T4-005.md) | What atom-sensitive bounds exist for sums via concentration and finite weighted grids? · Preserves and QueryBudget | coordinator | 621cc95 | scope | under review | No uniform concentration estimate from these sources | Independent source check |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -43,6 +43,9 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 
 | Claim ID and attempt | Exact statement | Label | Evidence and revision | Auditor | Objection or counterexample | Resolution |
 | --- | --- | --- | --- | --- | --- | --- |
+| T4-001a–c | Reference, family and separate gates align with the supplied condition | sketch | 006be7b, T4-001 | coordinator | Null sets, shared Q and exact replies tested | No scope blocker found |
+| T4-002a–b | Scalar smooth-test inversion transfers, direct indicator substitution fails | sketch | 9b1a442, T4-002 | scope | Endpoint atom | Audit pending |
+| T4-005a–b | Concentration and trimming results alone lack uniform input discretisation | sketch | 9b1a442, T4-005 | scope | Degenerate laws and rounding | Audit pending |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -62,3 +65,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 
 
 2026-12-22 · Inspection hold lifted by the user. First assign independent scope review.
+
+2026-12-22 · Scope review accepted for research. Use the original type and separate positive cost obligations. See T4-002 through T4-005 for prior results and their limits.
