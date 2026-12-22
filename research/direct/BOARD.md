@@ -85,6 +85,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-24](attempts/D3-24.md) | D3 | construction | 2026-12-22, 73c6051 | A6 P3 sketch | A6 checked separately. Bounded integer dimension for all forward orders at fixed M,d. | D1-13, D3-23 audit |
 | [D3-25](attempts/D3-25.md) | D3 | scope | 2026-12-22, 89be37f | Pending | Audit D2-08 at publication. Check arbitrary adaptive extended integrals by a common transcript, the six-law separation including singularities, and all surviving one-law operations. | independent of impossibility |
 | [D1-14](attempts/D1-14.md) | D1 | construction | 2026-12-22, 0ede434 | Pending | Replace the complete one-law profile cover by tests on the minimum cost for each coarse type and the small-column convex hull. Check whether the number of queries is polynomial in n for fixed M and accuracy. | pending independent audit |
+| [D3-26](attempts/D3-26.md) | D3 | impossibility | 2026-12-22, 3175437 | Pending | Audit A7 in D3-25 and D1-14 when available. Check the one-law weighted overlap contract, direction discretisation with arbitrary sample size, profile compression and actual law access versus the full admissible class. | independent of construction and scope |
 
 ## Research avenues
 
