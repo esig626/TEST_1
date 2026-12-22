@@ -1,0 +1,63 @@
+2026-12-22 · a50177a62f0e35683c5ae963887ddf87ada921ae0eecced647636fb151b42351
+git diff --exit-code 006be7b71aacbb22f820b345e52a63edc265e5af4c25d6be462ec4cfd348296e -- Statement/Theorem4/Target.lean research/theorem4/FROZEN.sha256 scripts/theorem4.sh scripts/Theorem4Audit.lean
+exit 0
+bash scripts/theorem4.sh integrity
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+exit 0
+bash scripts/theorem4.sh statement
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checking statement Statement.Theorem4.Target MinimaxTesting.Theorem4.Target
+a50177a62f0e35683c5ae963887ddf87ada921ae0eecced647636fb151b42351
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5441/5442] Built Statement.Theorem4.Target (30s)
+Build completed successfully (5442 jobs).
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+statement: MinimaxTesting.Theorem4.Target in Statement.Theorem4.Target depends on [propext, Classical.choice, Quot.sound]
+Export SHA256: 27118b1f0d84e9c65dd2ffad4265b276a9d44a84dddb2dc4b8443595de346c37
+Lean kernel replay
+Lean default kernel accepts the solution
+Lean4Lean independent replay
+checked 24917 declarations
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Statement and dependencies checked only. The research problem is open.
+exit 0
