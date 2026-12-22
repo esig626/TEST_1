@@ -99,7 +99,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-18](attempts/D1-18.md) | D1 | construction | 2026-12-22, 1724e42 | 18a–e sketch | Fourier box count without an explicit coefficient list. Global moment access can encode halting. | D3-31 |
 | [D2-09](attempts/D2-09.md) | D2 | impossibility | 2026-12-22, db03b82 | R1–4 sketch | Reweighting and projected support obstructions. Full scope remains open. | D3-32 |
 | [D3-31](attempts/D3-31.md) | D3 | scope | 2026-12-22, cc8eb19 | Pending | Audit the D7-02 frequency and leverage ideas and D1-18 frequency aggregation under the full one-observation contract. Check algebra, all implied precision, primary sources and any hidden work. | independent of D7 and D1 |
-| [D3-32](attempts/D3-32.md) | D3 | coordinator | 2026-12-22, 5e577fc | Pending | Independently check the D3-30 counterexamples to loose atomic support and effective access, and the D2-09 cost challenges to spectral aggregation. | independent of D3-30 and D2-09 |
+| [D3-32](attempts/D3-32.md) | D3 | coordinator | 2026-12-22, 5e577fc | A10 sketch | 30a,c and R1–4 confirmed in scope. No comparison with all histograms of the original law. | independent audit |
 | [D2-10](attempts/D2-10.md) | D2 | impossibility | 2026-12-22, a9319e8 | Pending | Test the extension of the exact linear access obstruction to fixed probability kernels and divergence replies. Use sparse perturbations and common continuity points only with the precise stated hypotheses. | independent D3 pending |
 
 ## Research avenues
