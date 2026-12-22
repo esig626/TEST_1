@@ -79,7 +79,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-12](attempts/D1-12.md) | D1 | construction | 2026-12-22, b3b7536 | 12a–d sketch | Approximate profile cover via weighted one-law overlap. Access may encode halting. | D3-23 |
 | [D3-21](attempts/D3-21.md) | D3 | scope | 2026-12-22, 1dcb9cb | F2 sketch | Finite Fourier body independently checked. Use D3-22 floor and explicit dyadic rounding. | D1-11 audit |
 | [D3-22](attempts/D3-22.md) | D3 | coordinator | 2026-12-22, 7d234d5 | A5-G sketch | A5 confirmed. Use the corrected weight floor for every grid application. | D3-20 on grid |
-| [D3-23](attempts/D3-23.md) | D3 | scope | 2026-12-22, 69066fd | Pending | Check D1-12 profile compression, weighted scalar queries and halting example under the corrected D3-22 grid. Try to falsify the adaptive cover. | independent of D1 |
+| [D3-23](attempts/D3-23.md) | D3 | scope | 2026-12-22, 69066fd | 12a–d A6 sketch | Weighted query confirmed conditionally. Even the approximate cover can encode halting. | A6 review pending |
 | [D1-13](attempts/D1-13.md) | D1 | coordinator | 2026-12-22, 3a300df | Pending | Replace the tail lattice by a strict integer feasibility test using the few distinct log cells, a separating gap and fixed-dimensional integer optimisation. Count all work, including when the alphabet grows. | pending D3 |
 | [D2-08](attempts/D2-08.md) | D2 | impossibility | 2026-12-22, 24ed6aa | Pending | Check whether the full class of individual-law oracles can evade the effective separation by an ordinary integral on one observation. Resolve the data representation caveat for discontinuous tail information without giving any oracle the target. | pending independent review |
 
