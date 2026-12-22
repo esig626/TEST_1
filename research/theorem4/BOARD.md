@@ -60,6 +60,9 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-027](attempts/T4-027.md) | Can the three block sizes and exponential ratios be selected eventually at every polynomial budget? · T4-010f, QueryBudget | literature | 1226502 | adversary | claimed | Pending | Formalise the asymptotic schedule in Schedule.lean. |
 | [T4-028](attempts/T4-028.md) | Can finite tables be embedded in a single countable observation space with explicit probabilities? · T4-010b and 010d | scope | 1226502 | coordinator | claimed | Pending | Prove finite support probability utilities in Table.lean. |
 | [T4-029](attempts/T4-029.md) | Can the leaf allocation and padding be formalised with uniform one-hit products? · T4-010f, QueryBudget | coordinator | 1226502 | scope | claimed | Pending | Construct principal and auxiliary block fillings in Leaves.lean. |
+| [T4-030](attempts/T4-030.md) | Do the count and sign bounds give high and low original tail probabilities on the specified laws? · T4-010c, Pointwise | adversary | 7e237a7 | scope | claimed | Pending | Connect Atoms, Signs, Patterns and Margins in Tails.lean. |
+| [T4-031](attempts/T4-031.md) | Can each guard be realised as one label in the frozen experiment? · T4-010d, Preserves | scope | 7e237a7 | adversary | claimed | Pending | Combine Atoms, Patterns and Guard for Dirac and one-leaf labels in Pin.lean. |
+| [T4-032](attempts/T4-032.md) | Can any finite set of forcing labels be embedded in the target optimisation? · T4-010d, Preserves | literature | 7e237a7 | coordinator | claimed | Pending | Prove a generic finite label selection and padding theorem in Labels.lean. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
