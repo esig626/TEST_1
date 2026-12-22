@@ -107,7 +107,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-35](attempts/D3-35.md) | D3 | coordinator | 2026-12-22, 721648e | A9 sketch | Independent rank argument checked. Large original alphabet and terminal-score restriction remain. | D3-31 audit |
 | [D1-20](attempts/D1-20.md) | D1 | coordinator | 2026-12-22, b2b0c32 | TV1 sketch | Two fixed-kernel TV values for one-letter range access. Equality testing remains non-effective. | D3-36 |
 | [D3-36](attempts/D3-36.md) | D3 | independent variation reviewer | 2026-12-22, 01abcfc | Pending | After D1-20 is published, check the fixed stochastic kernel representation by exact total variation, the two-sided Fourier and ridge calculus, the open predicates and cost boundary. | independent of coordinator |
-| [D3-37](attempts/D3-37.md) | D3 | coordinator | 2026-12-22, 5141641 | Pending | Reproduce the D3-33 scalar certificates with integer upper bounds on all tail corrections, then repeat the paired scripts. No universal numerical verdict. | independent of D2-10 and D3-33 |
+| [D3-37](attempts/D3-37.md) | D3 | coordinator | 2026-12-22, 5141641 | X-audit sketch | Reproduced with a common upper bound on all tail corrections and integer arithmetic. | D3-33 replication |
 
 ## Research avenues
 
