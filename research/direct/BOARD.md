@@ -148,6 +148,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
 | G1–4 | [D3-17](attempts/D3-17.md) | [Integer inequalities](checks/D3-17.py), [independent](checks/D3-28.py), [audit](attempts/D3-28.md) | Pending | Pending | None | — | Conditional only |
+| X1 | [D3-33](attempts/D3-33.md) | [Rational](attempts/D3-33.md#independent-audit), [integer](checks/D3-37.py), [both exits](logs/X1-3194822.log) | Pending | Pending | None | — | Scalar checks only |
 | S1–3 | [D3-14](attempts/D3-14.md) | No numerical evidence | Statement.Direct.Separation, MinimaxTesting.Direct.Separation.restricted_model at 37968fc | [0, 28179 declarations](logs/S3-37968fc.log) | None | — | Conditional S3 only |
 
 ## Closure review
