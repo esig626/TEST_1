@@ -1,0 +1,33 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Block MinimaxTesting.Theorem4.Block.rigid
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+50ae1ca0be2ac0f9a4d40aa2a4ced57f398287c7e8e15c9ec39f64b22f62977d
+ M research/theorem4/attempts/T4-031.md
+ M research/theorem4/attempts/T4-034.md
+ M research/theorem4/attempts/T4-035.md
+ M research/theorem4/attempts/T4-036.md
+ M research/theorem4/attempts/T4-038.md
+ M research/theorem4/attempts/T4-039.md
+ M research/theorem4/attempts/T4-040.md
+?? Statement/Theorem4/Bridge.lean
+?? Statement/Theorem4/Force.lean
+?? Statement/Theorem4/Pin.lean
+?? Statement/Theorem4/Realize.lean
+?? Statement/Theorem4/Result.lean
+?? Statement/Theorem4/Witness.lean
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (5444 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Theorem4.Block.rigid in Statement.Theorem4.Block depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 12101 declarations
+Replayed MinimaxTesting.Theorem4.Block.rigid in both kernels. Audit its mathematical scope separately.
+Export SHA256: f1bcba2e0d144c7594875f73f27bd2be4c4975abf34454e2946cfab58319a7b4
+exit 0

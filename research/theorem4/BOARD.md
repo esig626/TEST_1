@@ -48,7 +48,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-015](attempts/T4-015.md) | Are all steps sufficient for the exact Lean type? · T4-010b–f, Target | scope | 4766f33 | literature | closed | Corrected 010g accepted in scope | Require formalisation |
 | [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | closed | 016a accepted in both kernels | Apply to paired iteration |
 | [T4-017](attempts/T4-017.md) | Does Matching.freeze match arbitrary extended responses without a gap? · T4-016, 010b | adversary | fa409cc | scope | closed | No scalar matching issue found | Require iteration and replay |
-| [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | under review | Direct Lean passes | Independent review and replay |
+| [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | closed | Both kernels accepted the rigidity theorem | Apply on each disjoint block |
 | [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | under review | Direct Lean passes | Independent review and replay |
 | [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | under review | Direct Lean passes | Independent review and replay |
 | [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | closed | Both kernels and independent audit accepted 021a | Apply via Bridge |
@@ -75,7 +75,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | active | Build passed, replay in progress | Audit each theorem in the exported dependency closure |
 | [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | claimed | Pending | Write one preprint only after the theorem, supporting checks and independent audit pass. |
 | [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | claimed | Pending | Use a fresh context after publication of the manuscript and challenge every inference and citation. |
-| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | claimed | Pending | Repeat the frozen gate and all per-declaration checks for the cited revision. |
+| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Clean project rebuild passed | Rerun cited checks after manuscript |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -130,6 +130,7 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 040a–d | Fixed family and final assembly consistent | sketch | T4-040, f6a5646 | coordinator | Two different comparison pairs | Only the high pair is used in the row |
 | 041a–e | Independent coverage challenge found no method outside the argument within Plan | sketch | T4-041, f6a5646 | coordinator | Alternative encodings and optimiser perturbations | Scope retained |
 | 042a | Each audited public theorem must have its own proof in a checked export | sketch | T4-042 and checks/ | avenues | Missing records must fail | Await outputs |
+| 018a | Block.rigid at the stated inequality and equality conditions | proved | 50ae1ca, [standalone replay](logs/block-50ae1ca.log) | literature | Positivity and equality checked | Both kernels passed |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -176,3 +177,5 @@ The original stopping point was inspection, with no attempt IDs allocated. Durin
 2026-12-22 · Assembled source at Statement/Theorem4/Result.lean. The first complete direct Lean run passed. Pending exact replay, individual checks, validation and fresh review. No resolution declared.
 
 2026-12-22 · Candidate f6a5646 is under verification. [Coverage review](attempts/T4-041.md) found no overlooked bypass. Additional checks match individual origins, types, axioms and proof records to the disproof export.
+
+2026-12-22 · At f6a5646 the exact verdict type and axiom check passed and Lean accepted the export. Await independent replay. [Individual type and axiom output](logs/types-f6a5646.jsonl) covers 51 named declarations in that export. [Clean worktree](logs/clean-build-f6a5646.log) built from source.
