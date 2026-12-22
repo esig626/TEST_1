@@ -26,3 +26,12 @@ python3 "$checks/Inventory.py" "$out/terms" "$out/verdict.log" "$out/types.jsonl
 ```
 
 Each record contains the module, name, universe parameters, printed type and axiom list. The inventory locates the individual theorem records in the shared kernel input. Expression indices are local to the corresponding export. An index alone conveys no verification status. Acceptance requires the matching whole-export digest and both kernel verdicts. The official command prints the Lean4Lean declaration count and final success line only on success. The roster excludes the independent finite-converse implication, which is checked separately with the root README's supporting theorem command.
+
+For the independent coverage check, run the following in the proof checkout. Use the digest that the official command printed for that run.
+
+```bash
+digest=$(awk '/^Export SHA256:/ {print $3}' "$out/verdict.log")
+python3 "$checks/CrossCheck.py" "$out/terms" "$digest" "$out/types.jsonl"
+```
+
+[Independent review](../attempts/T4-042.md) describes the source layout assumptions and graph traversal. This check supplements both kernels. Only the matching export, verified type and successful replays establish the verdict.
