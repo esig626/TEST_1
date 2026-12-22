@@ -89,6 +89,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | Pending | Write the analytical result using only independently verified T2 and, after both replays, T3. Map claims to checked declarations and state the boundary of the work estimates. | fresh context D6 pending |
 | [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | F3 sketch | Control small orders by marginal quantiles after acceptance. Cost depends on tail data. | pending review |
 | [D3-27](attempts/D3-27.md) | D3 | scope | 2026-12-22, 2a3e4ea | Pending | Check F3 in D1-15 at 42c92eb, against the D1-14 interface. Test precision and fixed parameter versus growing dimension costs. | independent of coordinator |
+| [D1-16](attempts/D1-16.md) | D1 | construction | 2026-12-22, ad96f3e | Pending | Realise the simultaneous overlap contract via probability pushforwards from a single observation. Test whether one conventional divergence or integral suffices, charging every unbounded operation. | pending independent audit |
 
 ## Research avenues
 
