@@ -68,6 +68,9 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | active | Assembly underway | See record |
 | [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | active | Assembly underway | See record |
 | [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | active | Assembly underway | See record |
+| [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | claimed | Pending | Review all signs, computational scope and formal interfaces independently as they become available. |
+| [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | claimed | Pending | Audit the witness calculations and refute any incorrect uses. |
+| [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | claimed | Pending | Challenge the row construction and final contradiction. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
