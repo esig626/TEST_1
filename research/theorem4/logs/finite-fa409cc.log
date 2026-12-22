@@ -1,0 +1,27 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Finite MinimaxTesting.Theorem4.finite_of_pointwise
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+fa409cca24ee0e180e25d07679e34072d84d60f82ec15047e77ed874b407b379
+ M research/theorem4/attempts/T4-007.md
+ M research/theorem4/attempts/T4-008.md
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5523/5524] Built Statement.Theorem4.Finite (222s)
+Build completed successfully (5524 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Theorem4.finite_of_pointwise in Statement.Theorem4.Finite depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl _private.Mathlib.Order.Interval.Finset.Nat.0.Nat.instLocallyFiniteOrder._proof_2: lean4lean took 1231
+[anonymous]:thmDecl _private.Mathlib.Algebra.Order.Field.Basic.0.mul_self_inj_of_nonneg._proof_1_1: lean4lean took 1575
+[anonymous]:thmDecl _private.Init.Grind.Ring.Kronecker.0.Lean.Grind.CommRing.KList.denote_eq._proof_1_1: lean4lean took 2435
+[anonymous]:thmDecl _private.Mathlib.Analysis.Complex.Trigonometric.0.Real.sin_pos_of_pos_of_le_one._proof_1_3: lean4lean took 1028
+checked 34348 declarations
+Replayed MinimaxTesting.Theorem4.finite_of_pointwise in both kernels. Audit its mathematical scope separately.
+02ea0a42898a46830ce359472f0448dae117b809293bd742e0b2150ae841a468  /home/alarm/research/TEST_1/.lake/replay.TUKsbG77/terms
+exit 0

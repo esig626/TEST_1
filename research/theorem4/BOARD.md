@@ -39,7 +39,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-006](attempts/T4-006.md) | Do the Fourier and concentration records survive an independent source and endpoint check? · T4-002 and T4-005, Pointwise | scope | 7953903 | coordinator | closed | Accepted two qualifications | Retain corrected scope |
 | [T4-007](attempts/T4-007.md) | Can a certified finite adaptive distribution approximation preserve the exact optimised guarantee? · All four clauses of Target | literature | 7953903 | adversary | under review | Redistribution and discretisation incomplete | Cross-check conditional claims |
 | [T4-008](attempts/T4-008.md) | Can indistinguishable laws force loss even after optimisation for arbitrary exact adaptive plans? · Literal negation of Target | adversary | 7953903 | literature | under review | Independent obstruction, alternate guards | Audit against corrected 010 |
-| [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | under review | Source elaborates and argument reviewed | Official replay |
+| [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | closed | Both kernels accepted the exact implication | See individual log |
 | [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | under review | 010g repairs the all-centre event | Test the remaining steps |
 | [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | under review | Lower-bound source scope | Review objections |
 | [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | under review | Approximation source scope | Review objections |
@@ -67,7 +67,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-034](attempts/T4-034.md) | Can the three good blocks and a Dirac label force uniqueness for every competing Q? · T4-010d, Preserves | literature | c0a7aed | scope | under review | Direct Lean passed | Individual checks required |
 | [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | under review | Direct Lean passed | Individual checks required |
 | [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | under review | Direct Lean passed | Individual checks required |
-| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | active | Witness built, Result pending | Build against precompiled imports |
+| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | under review | Direct Lean accepted complete negation | Run frozen disproof gate |
 | [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | under review | No interpretive gap found | Recheck final blobs |
 | [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | under review | Source review completed | Log verification |
 | [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | active | Row quantifiers checked | Review final assembly |
@@ -123,6 +123,7 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 036a–c | Tail comparisons on the chosen sites | sketch | T4-036, Realize | literature | Sign checked | Await verification |
 | 037a–b | Build the two normalised tables, derive the literal negation | sketch | T4-037 | scope, adversary and literature | First final compile during prebuild could not load Atoms | Recheck after prebuild |
 | 038a–f,039a–d | Formal witness consistency and scope checks | sketch | T4-038, T4-039 | coordinator | No interpretive gap found | Recheck final assembly |
+| 009a | Pointwise implies FiniteConverse | proved | fa409cc, finite_of_pointwise | coordinator | Decision normalisation and singular guards audited | [Both kernels](logs/finite-fa409cc.log) |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -163,3 +164,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · The schedule, discrete probabilities and event calculations elaborate separately. T4-034 to T4-037 must realise and connect them. Official replays are serialised after an interrupted concurrent export.
 
 2026-12-22 · The abstract paired result passed both kernels. Physical realisation, guard selection and the probability table now have Lean source. Keep Result out of the record until its elaboration is known.
+
+2026-12-22 · Assembled source at Statement/Theorem4/Result.lean. The first complete direct Lean run passed. Pending exact replay, individual checks, validation and fresh review. No resolution declared.
