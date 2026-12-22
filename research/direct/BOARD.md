@@ -17,10 +17,10 @@ Use one record for each distinct attempt, including audits and failed approaches
 | D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Assigned |
 | D1 | Construct a direct tensorisation of the full mixture | Derivation from the frozen constraint, tightness and complete cost accounting | Assigned |
 | D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Assigned |
-| D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | Awaiting claims |
-| D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | Awaiting claims |
+| D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | In progress |
+| D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | In progress |
 | D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Awaiting verification |
-| D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Awaiting manuscript |
+| D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Clean repeats underway |
 | D7 | Independently check for missed avenues and review the final scope | Disposition of every route and a verdict against the full brief | Open |
 
 At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the proposition and its negation aligned. Record any provisional assumptions until D0 is complete. Repeat D3 to D7 as new work appears.
@@ -38,7 +38,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-03](attempts/D3-03.md) | D3 | coordinator | 2026-12-22, d396206 | C2 sketch | Optimised product tangents have strict residuals in both directions. | D3-04 |
 | [D3-04](attempts/D3-04.md) | D3 | scope | 2026-12-22, 2dc6d5d | A1 B1 B2 C1 sketch | Reviewed 01a–d and I1–6. Clipping can cost exponentially even at fixed M. | D3-01 to D3-03 |
 | [D1-03](attempts/D1-03.md) | D1 | construction | 2026-12-22, 20d1f41 | 03a–d sketch | Use corrected floor in D3-22. Exponential weight search and inner estimates remain. | D3-08, D3-20 |
-| [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | J1–4 sketch | Total variation obstruction. Check the numerical side conditions and derivatives. | D3-06 |
+| [D2-02](attempts/D2-02.md) | D2 | impossibility | 2026-12-22, 9fe9d5f | J1–4 sketch | Total variation obstruction. Reproduced the scalar conditions. | D3-06 |
 | [D4-01](attempts/D4-01.md) | D4 | coordinator | 2026-12-22, c78907b | T1 proved | Both kernels passed at 82dd235. See verification register. | D3-05 |
 | [D1-04](attempts/D1-04.md) | D1 | construction | 2026-12-22, 9cd072a | 04a–d sketch | Rational correction and tail checks. See D1-07. | D3-10 |
 | [D2-03](attempts/D2-03.md) | D2 | impossibility | 2026-12-22, ac9dcdf | K1–3 sketch | TV and pairwise moment discontinuity. Mixture moments survive. | D3-07 |
@@ -66,12 +66,12 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D7-01](attempts/D7-01.md) | D7 | avenues reviewer | 2026-12-22, 2825003 | V1 sketch, V3 heuristic | Interim literature check. Follow D1-10, D2-06, D2-07. | D3-19 |
 | [D3-15](attempts/D3-15.md) | D3 | impossibility | 2026-12-22, 37968fc | 08a–d sketch | Bounded projected rank audit. Full rank remains. | D1-08 audit |
 | [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | T3 sketch | Checked operator counts, precision and cutoff caveats remain. | D4-05 audit |
-| [D2-06](attempts/D2-06.md) | D2 | avenues reviewer | 2026-12-22, e9fb58f | G1–4 sketch | Cubic graph promise gap. Numerical side conditions and hypotheses under review. | D3-17 |
+| [D2-06](attempts/D2-06.md) | D2 | avenues reviewer | 2026-12-22, e9fb58f | G1–4 sketch | Cubic graph promise gap. Conditional only. See D3-17. | D3-17 |
 | [D1-09](attempts/D1-09.md) | D1 | coordinator | 2026-12-22, 4db1424 | P2 sketch | Coefficient powering and independent A3 check. No finite H bound. | D3-18 |
 | [D6-02](attempts/D6-02.md) | D6 | coordinator | 2026-12-22, fac19f7 | T3 repeat pending | Detached clean 4db1424, separate project build and replay staged. | fresh referee pending |
 | [D3-17](attempts/D3-17.md) | D3 | impossibility | 2026-12-22, 70e4349 | G1–4 sketch | Conditional gap audit. Exact scalar checks only. | D2-06 audit |
 | [D3-18](attempts/D3-18.md) | D3 | scope | 2026-12-22, a5ef7e7 | P2 A4 sketch | Checked packed powers. Histogram scan can remain exponential. | D1-09 |
-| [D2-07](attempts/D2-07.md) | D2 | avenues reviewer | 2026-12-22, c1ca790 | V2 V4 sketch | Simultaneous compression tests. No optimised lower bound yet. | D3-19 |
+| [D2-07](attempts/D2-07.md) | D2 | avenues reviewer | 2026-12-22, c1ca790 | V2 V4 sketch | Simultaneous compression tests. A5 explains why the tested trial does not control the infimum. | D3-19 |
 | [D1-10](attempts/D1-10.md) | D1 | construction | 2026-12-22, 45475e2 | 10a–d sketch | Bounded secants. Use reduced floor in D3-22 for the accumulated errors. | D3-20 |
 | [D3-19](attempts/D3-19.md) | D3 | scope | 2026-12-22, e168ff4 | V1 V2 V4 A5 sketch | Simultaneous tables audited. The relevant V4 trial is below B. | D3-22 |
 | [D1-11](attempts/D1-11.md) | D1 | coordinator | 2026-12-22, 45e8f03 | F2 sketch | Finite Fourier body with a tail certificate. Hidden work and M dependence under review. | D3-21 |
@@ -94,14 +94,18 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Explicit transform | Can one eliminate that inverse? | T2 and T3 in verification | [D1-05](attempts/D1-05.md), [D4-05](attempts/D4-05.md). Coordinator to complete kernel logs and clean repeats. |
 | Clipped transform | Is a fixed clipping level adequate? | Countercheck A1, sketch | [D3-04](attempts/D3-04.md). Identical laws can require exponential cutoff. Continue bounded tests instead. |
 | Supplied diagnostics | What fails, and what survives common optimisation? | B1–3, C1–2, L1 sketches | [Fixed cells](attempts/D3-02.md), [tangents](attempts/D3-03.md), [sources](attempts/D3-01.md), [second reading](attempts/D3-04.md). No general obstruction. |
-| Outer optimisation | Can orders and weights be rounded without losing endpoint control? | Conditional 03c | [D1-03](attempts/D1-03.md), [D3-08](attempts/D3-08.md). Inner enclosures needed. Dense weights still exponential. |
-| Tail access | Can finite one-law tests control rare alignments? | Open | [D1-04](attempts/D1-04.md), [D1-07](attempts/D1-07.md), [D1-09](attempts/D1-09.md). Coordinator to check coefficient recovery, oracle necessity and hidden work. |
+| Outer optimisation | Can orders and weights be rounded without losing endpoint control? | Conditional 03c | [D1-03](attempts/D1-03.md) with the [corrected floor](attempts/D3-22.md). Construction to address exponential weight search and the inner estimates. |
+| Tail access | Can finite one-law tests control rare alignments? | Open | [D1-04](attempts/D1-04.md), [D1-07](attempts/D1-07.md), [D1-09](attempts/D1-09.md). Packed coefficients can still distinguish every histogram by [A4](attempts/D3-18.md). Continue via 12a–d and P3. |
+| Weighted tail profiles | Can an adaptive cover be produced effectively? | Conditional sketches | [D1-12](attempts/D1-12.md), [D3-23](attempts/D3-23.md). A6 challenges the cover itself. Construction to check A6 and [integer dimension reduction](attempts/D1-13.md) in D3-24. |
+| Finite Fourier computation | Can the analytical formula give upper enclosures without visiting sample histograms? | F2 sketch | [D1-11](attempts/D1-11.md), [D3-21](attempts/D3-21.md). Conditional error radius for the bounded part. Coordinator to address boundary support and frequency growth. |
+| Simultaneous signed tests | Can convex compression preserve the necessary scores? | Restricted sketches | [D1-10](attempts/D1-10.md), [D3-20](attempts/D3-20.md). Raw relative errors can fail. [D2-07](attempts/D2-07.md), [A5](attempts/D3-19.md) and [independent A5 check](attempts/D3-22.md) leave scores at the optimiser open. Test the order and weight choices that survive there. |
 | Bounded inputs | What does a finite moment calculation cost? | Restricted sketches | [D1-06](attempts/D1-06.md), [D1-08](attempts/D1-08.md). Construction to address growing projected rank and the unrestricted class. |
 | Discontinuity | Are the active reverse direction and joint tail information necessary? | J, K, L sketches | [D2-02](attempts/D2-02.md) through [D2-04](attempts/D2-04.md), reproduced scalar checks below. Stronger information survives. |
 | Computability | Can a program solve the problem on arbitrary computable law indices? | N, S conditional sketches | [D2-05](attempts/D2-05.md), [D4-04](attempts/D4-04.md). Formalise the family. Tests and numerical effectiveness are premises, so there is no full negative verdict. |
-| Complexity | Can dense instances encode a graph promise? | G sketches under review | [D2-06](attempts/D2-06.md). D3-17 to check constants, input sizes and the reduction. |
+| Complexity | Can dense instances encode a graph promise? | G conditional sketches | [D2-06](attempts/D2-06.md), [D3-17](attempts/D3-17.md). Graph promise and deterministic versus randomised hypotheses remain. No absolute lower bound. |
+| Exact linear integral queries | Can adaptive queries detect simultaneous tail changes? | Under investigation | Impossibility agent [D2-08](attempts/D2-08.md). Ensure any obstruction accounts for nonlinear access before judging coverage. |
 | General admissibility | Do the formal obligations cover all permitted resources? | Open | [D0-01](attempts/D0-01.md), [model](MODEL.md). Scope reviewer approved the logical schema only. |
-| Other approaches | Which methods have been missed? | Independent interim review | [D7-01](attempts/D7-01.md). Pursue any uncovered route before closure. |
+| Other approaches | Which methods have been missed? | Independent interim review | [D7-01](attempts/D7-01.md). Signed tests, integer feasibility and graph reductions are active. Commission a fresh review before any closure. |
 
 ## Independent checks and manuscript register
 
@@ -115,6 +119,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | J1–4 | [D3-06](attempts/D3-06.md) | [Rational](checks/D2-02.py), [integer](checks/D3-06.py) | Pending | Pending | None | — | Scalar checks only |
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
+| G1–4 | [D3-17](attempts/D3-17.md) | [Integer inequalities](checks/D3-17.py) | Pending | Pending | None | — | Conditional only |
 | S1–3 | [D3-14](attempts/D3-14.md) | No numerical evidence | Statement.Direct.Separation, MinimaxTesting.Direct.Separation.restricted_model at 37968fc | Local build only | None | — | Conditional result |
 
 ## Closure review
@@ -140,3 +145,9 @@ On 2026-12-22 the clean aarch64 checkout of esig626/TEST_1 was switched from res
 ### Checkpoint after f797be2
 
 Coordinator verified T1 at 82dd235. T2 and T3 have passed scope review at their analytical types only. Active checks and repeats are recorded under D4 and D6. Continue the scale-cost challenge, full-rank case, D3-17 and D7-01. The historical branch and PR are untouched. No manuscript verdict and no closure.
+
+### Checkpoint after a984a05
+
+Work is on [draft PR 2](https://github.com/esig626/TEST_1/pull/2). The exact schema and its negation at 9cd072a are reviewed as logical interfaces. Neither an arbitrary choice of `permitted` nor a restricted obstruction establishes the computational result. The coordinator is checking T2 at 93d07b3 and T3 at 4db1424. On the Pi see `.lake/direct/{explicit,plan,repeat-explicit,repeat-plan}.log`. Record each completed exit separately. No manuscript claim before both kernels and the scope check.
+
+For any resumed conditional evaluation use [D3-22](attempts/D3-22.md) in **every** weight-grid calculation, including F2 and the profile methods. The old aggregate loss calculation missed a factor of M. D3-21 confirms the finite Fourier approximation with tail control and precision qualifications. The one-letter profile cover still requires exceptional access (A6). Next check the D3-24 response to P3 and A6 and independently audit D2-08, including all surviving nonlinear operations. The programme remains open.
