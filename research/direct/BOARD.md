@@ -116,7 +116,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-40](attempts/D3-40.md) | D3 | coordinator | 2026-12-22, df9eca1 | 38a sketch | Both packing estimates confirmed. Exponentially many centers here require an already large one-law input. | D3-38 audit |
 | [D4-06](attempts/D4-06.md) | D4 | coordinator | 2026-12-22, 50fb0cd | Pending | Formalise V5 finite character extraction for rectangular score and budget tests with a product of one-dimensional coefficient sums. Prove the witness and rejection implications of an absolute-error comparison. | independent Lean scope reviewer pending |
 | [D3-41](attempts/D3-41.md) | D3 | independent Lean scope reviewer | 2026-12-22, bdaebf8 | Pending | Audit the finite character extraction and numerical decision theorem of D4-06 after publication. Check scope against V5 including the group encoding and the no-enumeration boundary. | independent of coordinator |
-| [D3-42](attempts/D3-42.md) | D3 | coordinator | 2026-12-22, dfa9d2a | Pending | Check the compulsory prefix and finite support rank bounds in 39a–b, distinguishing projected subsets, original labels and precision. | independent of spectral reviewer |
+| [D3-42](attempts/D3-42.md) | D3 | coordinator | 2026-12-22, dfa9d2a | 39a–b sketch | Both bounds checked. A long prefix can be forced even with the rank supplied. The lower bound counts projected subsets only. | D3-39 audit |
 
 ## Research avenues
 
