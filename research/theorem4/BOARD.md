@@ -2,7 +2,9 @@
 
 [Brief](BRIEF.md) · [Frozen statement](../../Statement/Theorem4/Target.lean) · [Attempt template](attempts/TEMPLATE.md) · [Verification](../../README.md#verification)
 
-**Awaiting inspection. Research is closed to assignments.** No authorisation to start has been recorded. The problem is open.
+**Authorised on 2026-12-22. The problem is open.** The user explicitly authorised commencement on research/theorem-4-converse at the remote tip a50177a62f0e35683c5ae963887ddf87ada921ae0eecced647636fb151b42351. Work is limited to Theorem 4(i). Push progress on this branch alone. A draft pull request waits for validated resolution. Do not merge.
+
+The coordinator fetched, switched the clean existing checkout, pulled with fast forward only, read the six required documents and confirmed the freeze and started the definition replay using the installed toolchain. The initial setup and inspection notes below are historical.
 
 The only objective is to tensorise the converse probability in Theorem 4(i), preserving its lower limit guarantee. All entries below concern that question.
 
@@ -52,3 +54,6 @@ Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append change
 ## Handover
 
 The current stopping point is inspection. No attempt IDs are allocated. During an authorised run, append the latest revision, unresolved objections, routes still open, reasons for closing any routes and the next concrete action. The [closure rule](BRIEF.md#persistence-and-closure) applies even if all current approaches fail.
+
+
+2026-12-22 · Inspection hold lifted by the user. First assign independent scope review.
