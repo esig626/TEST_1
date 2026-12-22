@@ -85,11 +85,11 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-24](attempts/D3-24.md) | D3 | construction | 2026-12-22, 73c6051 | A6 P3 sketch | A6 checked separately. Bounded integer dimension for all forward orders at fixed M,d. | D1-13, D3-23 audit |
 | [D3-25](attempts/D3-25.md) | D3 | scope | 2026-12-22, 89be37f | Q1–4 A7 sketch | Linear queries must stay fixed by prior answers. A7 uses pointwise access to local mass. | D3-26 |
 | [D1-14](attempts/D1-14.md) | D1 | construction | 2026-12-22, 0ede434 | 14a–d sketch | One-letter weighted overlaps with a call bound independent of n at fixed M,d. Exceptional access remains. | D3-26 |
-| [D3-26](attempts/D3-26.md) | D3 | impossibility | 2026-12-22, 3175437 | Pending | Audit A7 in D3-25 and D1-14 when available. Check the one-law weighted overlap contract, direction discretisation with arbitrary sample size, profile compression and actual law access versus the full admissible class. | independent of construction and scope |
+| [D3-26](attempts/D3-26.md) | D3 | impossibility | 2026-12-22, 3175437 | 26a–e sketch | Tests checked. 26d gives a possible histogram scan under growing dimension. | D3-29 |
 | [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | Pending | Write the analytical result using only independently verified T2 and, after both replays, T3. Map claims to checked declarations and state the boundary of the work estimates. | fresh context D6 pending |
-| [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | F3 sketch | Control small orders by marginal quantiles after acceptance. Cost depends on tail data. | pending review |
-| [D3-27](attempts/D3-27.md) | D3 | scope | 2026-12-22, 2a3e4ea | Pending | Check F3 in D1-15 at 42c92eb, against the D1-14 interface. Test precision and fixed parameter versus growing dimension costs. | independent of coordinator |
-| [D1-16](attempts/D1-16.md) | D1 | construction | 2026-12-22, ad96f3e | Pending | Realise the simultaneous overlap contract via probability pushforwards from a single observation. Test whether one conventional divergence or integral suffices, charging every unbounded operation. | pending independent audit |
+| [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | F3 sketch | Conditionally polynomial body work at fixed M and accuracy with named law parameters. | D3-27 |
+| [D3-27](attempts/D3-27.md) | D3 | scope | 2026-12-22, 2a3e4ea | F3 A8 sketch | Positive quantile calculation checked. A8 explores conditioning dependence on three atoms. | D3-29 |
+| [D1-16](attempts/D1-16.md) | D1 | construction | 2026-12-22, ad96f3e | 16a–d sketch | One-law order-two divergence can realise the simultaneous comparisons. Non-effective access persists. | D3-29 |
 | [D3-28](attempts/D3-28.md) | D3 | independent arithmetic reviewer | 2026-12-22, f78f4d3 | Pending | Reproduce the graph scalar certificates in D3-17 with independently written integer code derived from D2-06 first. Check every certified interval. No graph optimisation verdict. | independent of D2-06 and D3-17 |
 
 ## Research avenues
