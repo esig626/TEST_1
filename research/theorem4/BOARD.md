@@ -2,11 +2,17 @@
 
 [Brief](BRIEF.md) · [Frozen statement](../../Statement/Theorem4/Target.lean) · [Attempt template](attempts/TEMPLATE.md) · [Verification](../../README.md#verification)
 
-**Authorised on 2026-12-22. The literal negation has passed both kernels. Validation is pending.** The user explicitly authorised commencement on research/theorem-4-converse at the remote tip a50177a62f0e35683c5ae963887ddf87ada921ae0eecced647636fb151b42351. Work is limited to Theorem 4(i). Push progress on this branch alone. A draft pull request waits for validated resolution. Do not merge.
+**Authorised on 2026-12-22. Resolved by verified impossibility in the frozen model.** The user explicitly authorised commencement on research/theorem-4-converse at the remote tip a50177a62f0e35683c5ae963887ddf87ada921ae0eecced647636fb151b42351. Work is limited to Theorem 4(i). Push progress on this branch alone. The user authorised a draft pull request after validation. Do not merge.
 
 The coordinator fetched, switched the clean existing checkout and pulled with fast forward only. After reading the six required documents, the coordinator confirmed the freeze and replayed the definition using the installed toolchain. The initial setup and inspection notes below are historical.
 
 The only objective is to tensorise the converse probability in Theorem 4(i), preserving its lower limit guarantee. All entries below concern that question.
+
+## Result
+
+**037b · proved.** [Theorem 1](manuscripts/query-obstruction.md) gives the literal negation of the frozen existence question. For every procedure with polynomial query depth and universal pointwise validity, a fixed family at rate log 5 has original optimised probability at least 0.992 and optimised report at most 0.989 for all sufficiently large sample sizes. The first preservation implication fails. The original converse is unaffected. Even exact adaptive integrals and unrestricted scalar processing within the frozen plan do not suffice. This verdict concerns that model only.
+
+[Lean declaration](../../Statement/Theorem4/Result.lean#L98) · [Verification and declaration map](verification.md) · [Fresh referee](attempts/T4-044.md) · [Clean replication and independent validation](attempts/T4-045.md)
 
 ## Disposition of the research routes
 
@@ -93,7 +99,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | closed | Both kernels and independent coverage check passed | T4-045 clean repeat |
 | [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | closed | Preprint accepted at 977d2bb | Track clean replay in T4-045 |
 | [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | closed | Fresh referee accepted abstract revision and proof | No open objections |
-| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Clean export byte-identical, Lean accepted | Await Lean4Lean and final record comparisons |
+| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | closed | Clean repeat matched all cited checks, auditor accepted | Validated resolution, draft PR only |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -156,6 +162,7 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 003–004, 011–012 | Survey qualifications only | sketch | T4-011, T4-012 | literature, adversary and coordinator | Endpoint, rounding and bounded image | No external premise in proof |
 | 007a,b,d and 008b–i | Conditional approximation and alternate obstruction | sketch | T4-007 and T4-008 audit sections | adversary and literature | Lack of slack, asymmetric proportions, reserve corrections | Unused |
 | 025c–f | Distinct principal masses allowed despite matching high parameters | sketch | [T4-025](attempts/T4-025.md) | scope | Correction to 025b | Proof and manuscript already use individual bounds |
+| 045a | Literal negation of the frozen target, clean repetition of 037b | proved | [Clean replay](logs/clean-disproof-f6a5646.log) at f6a5646 | avenues | Different builds and all theorem records checked | Byte-identical exports, types and inventories |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -167,12 +174,13 @@ Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append change
 | 009a | MinimaxTesting.Theorem4.finite_of_pointwise | fa409cc | propext, Classical.choice, Quot.sound | [Individual verification](logs/finite-fa409cc.log) | [Coordinator review](attempts/T4-009.md) | proved |
 | 021a | MinimaxTesting.Theorem4.Matching.paired | 3091354 | propext, Classical.choice, Quot.sound | [Individual verification](logs/paired-3091354.log) | [Adversary review](attempts/T4-021.md) | proved |
 | 037b and supporting declarations | MinimaxTesting.Theorem4.impossible · ¬ Target.{u} | [f6a5646 and commands](verification.md) | propext, Classical.choice, Quot.sound | [Checked export](logs/disproof-f6a5646.log) | [Coverage](attempts/T4-042.md) and T4-038–041 | proved |
+| 045a | MinimaxTesting.Theorem4.impossible · ¬ Target.{u} | [Clean f6a5646](attempts/T4-045.md) | propext, Classical.choice, Quot.sound | [Clean replays](logs/clean-disproof-f6a5646.log) | [Comparison](logs/clean-comparison-f6a5646.log) and independent T4-045 review | proved |
 
 ## Writing and validation
 
 | Preprint and revision | Result to proof map | Numerical evidence | Fresh referee and report | Coordinator clean rerun | Objections and decision |
 | --- | --- | --- | --- | --- | --- |
-| [Query obstruction](manuscripts/query-obstruction.md) at 977d2bb | [Theorem 1 and all declarations](verification.md) at f6a5646 | None | [Fresh referee report](attempts/T4-044.md) | [In progress](attempts/T4-045.md) | Accepted after abstract clarification |
+| [Query obstruction](manuscripts/query-obstruction.md) at 977d2bb | [Theorem 1 and all declarations](verification.md) at f6a5646 | None | [Fresh referee report](attempts/T4-044.md) | [Passed](attempts/T4-045.md) | Accepted after abstract clarification |
 
 ## Handover
 
@@ -216,3 +224,5 @@ The original stopping point was inspection, with no attempt IDs allocated. Durin
 2026-12-22 · The [fresh referee](attempts/T4-044.md) accepted the [final manuscript](manuscripts/query-obstruction.md) at 977d2bb. The [additional row replay](logs/rows-99826ad.log) passed. T4-045 remains the last validation step.
 
 2026-12-22 · The clean proof export matches the original byte for byte. The Lean kernel accepted it. Await Lean4Lean and the individual verification comparisons. The route dispositions at the top of this board summarise the independent reviews.
+
+2026-12-22 · Closed after all six stages. The [negative theorem](manuscripts/query-obstruction.md) at proof revision f6a5646 is verified and independently validated. The referee accepted manuscript revision 977d2bb. The clean repeat and coverage review leave no unresolved objection. No other approach is needed to decide the stated existence question. Submit the requested draft against the direct parent of this branch to isolate the Theorem 4 changes, then stop. No merge or additional programme is authorised.

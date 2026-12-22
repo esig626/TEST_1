@@ -2,7 +2,7 @@
 
 [Research brief](research/theorem4/BRIEF.md) · [Shared board](research/theorem4/BOARD.md) · [Frozen Lean statement](Statement/Theorem4/Target.lean) · [Verification log](research/theorem4/logs/statement.log) · [Instructions](AGENTS.md)
 
-**Awaiting inspection. No research attempts have started.**
+**Resolved by verified impossibility in the frozen query model.** See the [preprint](research/theorem4/manuscripts/query-obstruction.md), [Lean result](Statement/Theorem4/Result.lean#L98) and [verification and independent validation](research/theorem4/verification.md). The initial inspection status in the original brief is historical.
 
 Can the probability below be bounded from below using only integrals over one observation, while preserving every error guarantee in the converse of Theorem 4?
 

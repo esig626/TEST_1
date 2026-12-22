@@ -33,3 +33,7 @@ Each entry below is relative to `MinimaxTesting.Theorem4`. [Frame.lean](../../St
 | [T4-036](attempts/T4-036.md) | [Realize](../../Statement/Theorem4/Realize.lean) | `Realize.high`, `Realize.low` |
 | [T4-037](attempts/T4-037.md) | [Witness](../../Statement/Theorem4/Witness.lean) | `Frame.build` |
 | [T4-037](attempts/T4-037.md) | [Result](../../Statement/Theorem4/Result.lean) | `impossible` |
+
+## Independent validation
+
+The [preprint](manuscripts/query-obstruction.md) at [977d2bb](https://github.com/esig626/TEST_1/commit/977d2bbd0ae73766c05ba6c2411489f8b66b026b644a9b450dc3bf8e450c542f) received [fresh referee acceptance](attempts/T4-044.md). The [coordinator's clean repeat](attempts/T4-045.md) used a detached checkout of the exact proof revision above. The [project rebuild](logs/clean-build-f6a5646.log), [exact disproof and both replays](logs/clean-disproof-f6a5646.log) and [individual checks and comparisons](logs/clean-comparison-f6a5646.log) exited 0. The two exports were byte-identical. The type and inventory files were also byte-identical across the runs. These records include no numerical evidence about the probabilities. All constants in the theorem are checked in Lean.
