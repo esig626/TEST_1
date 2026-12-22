@@ -31,6 +31,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 
 | ID and record | Question and target clause | Owner | Starting revision | Independent auditor | Work status | First gap or outcome | Next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| [T4-001](attempts/T4-001.md) | Does the frozen proposition plus the brief match the supplied Theorem 4(i) question? · Target and separate cost requirements | scope | 2c93d20 | coordinator | claimed | Pending | Review every quantifier and report any discrepancy before assessing methods. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
