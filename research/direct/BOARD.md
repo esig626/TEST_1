@@ -119,6 +119,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-42](attempts/D3-42.md) | D3 | coordinator | 2026-12-22, dfa9d2a | 39a–b sketch | Both bounds checked. A long prefix can be forced even with the rank supplied. The lower bound counts projected subsets only. | D3-39 audit |
 | [D6-04](attempts/D6-04.md) | D6 | coordinator | 2026-12-22, 906f007 | Pending | Repeat the verification of the finite rectangle declaration on a clean worktree at bb3fabe with no shared local project build artifacts and record both kernel exits. | D3-41 |
 | [D1-23](attempts/D1-23.md) | D1 | coordinator | 2026-12-22, 8bd45b9 | Pending | Evaluate the finite V5 rectangle exactly on dyadic activations by character powers modulo an explicit odd integer. Give streaming code, costs and rigorous scalar checks, without Cartesian samples. | independent integer arithmetic reviewer pending |
+| [D3-43](attempts/D3-43.md) | D3 | independent integer arithmetic reviewer | 2026-12-22, 1573e6c | Pending | Audit D1-23 after publication and reproduce the exact finite arithmetic checks with independent code and a separate derivation without any sample loops. | independent of coordinator |
 
 ## Research avenues
 
