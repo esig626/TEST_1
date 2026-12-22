@@ -20,7 +20,7 @@ Use one record for each distinct attempt, including audits and failed approaches
 | D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | In progress |
 | D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | In progress |
 | D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Analytical draft accepted by referee |
-| D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Clean repeats underway |
+| D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Analytical repeats passed |
 | D7 | Independently check for missed avenues and review the final scope | Disposition of every route and a verdict against the full brief | Open |
 
 At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the proposition and its negation aligned. Record any provisional assumptions until D0 is complete. Repeat D3 to D7 as new work appears.
@@ -68,7 +68,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-16](attempts/D3-16.md) | D3 | scope | 2026-12-22, 8405db5 | T3 sketch | Checked operator counts, precision and cutoff caveats remain. | D4-05 audit |
 | [D2-06](attempts/D2-06.md) | D2 | avenues reviewer | 2026-12-22, e9fb58f | G1–4 sketch | Cubic graph promise gap. Conditional only. See D3-17. | D3-17 |
 | [D1-09](attempts/D1-09.md) | D1 | coordinator | 2026-12-22, 4db1424 | P2 sketch | Coefficient powering and independent A3 check. No finite H bound. | D3-18 |
-| [D6-02](attempts/D6-02.md) | D6 | coordinator | 2026-12-22, fac19f7 | T3 repeat pending | Clean checkout at 4db1424. Separate build and kernel checks in progress. | fresh referee pending |
+| [D6-02](attempts/D6-02.md) | D6 | coordinator | 2026-12-22, fac19f7 | T3 proved | Clean repeat passed at 4db1424. Both kernels and transitive audit. | D6-03 |
 | [D3-17](attempts/D3-17.md) | D3 | impossibility | 2026-12-22, 70e4349 | G1–4 sketch | Conditional gap audit. Exact scalar checks only. | D2-06 audit |
 | [D3-18](attempts/D3-18.md) | D3 | scope | 2026-12-22, a5ef7e7 | P2 A4 sketch | Checked packed powers. Histogram scan can remain exponential. | D1-09 |
 | [D2-07](attempts/D2-07.md) | D2 | avenues reviewer | 2026-12-22, c1ca790 | V2 V4 sketch | Simultaneous compression tests. A5 explains why the tested trial does not control the infimum. | D3-19 |
@@ -86,7 +86,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-25](attempts/D3-25.md) | D3 | scope | 2026-12-22, 89be37f | Q1–4 A7 sketch | Linear queries must stay fixed by prior answers. A7 uses pointwise access to local mass. | D3-26 |
 | [D1-14](attempts/D1-14.md) | D1 | construction | 2026-12-22, 0ede434 | 14a–d sketch | One-letter weighted overlaps with a call bound independent of n at fixed M,d. Exceptional access remains. | D3-26 |
 | [D3-26](attempts/D3-26.md) | D3 | impossibility | 2026-12-22, 3175437 | 26a–e sketch | Tests checked. 26d gives a possible histogram scan under growing dimension. | D3-29 |
-| [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | T2 T3 proved | Draft c9d0cc3 accepted at analytical scope, clean repeats pending. | D6-03 |
+| [D5-01](attempts/D5-01.md) | D5 | coordinator | 2026-12-22, 58bc5c0 | T2 T3 proved | Draft c9d0cc3 accepted at analytical scope. Clean repeats passed. | D6-03 |
 | [D1-15](attempts/D1-15.md) | D1 | coordinator | 2026-12-22, eac58d0 | F3 sketch | Conditionally polynomial body work at fixed M and accuracy with named law parameters. | D3-27 |
 | [D3-27](attempts/D3-27.md) | D3 | scope | 2026-12-22, 2a3e4ea | F3 A8 sketch | Positive quantile calculation checked. A8 explores conditioning dependence on three atoms. | D3-29 |
 | [D1-16](attempts/D1-16.md) | D1 | construction | 2026-12-22, ad96f3e | 16a–d sketch | One-law order-two divergence can realise the simultaneous comparisons. Non-effective access persists. | D3-29 |
@@ -98,9 +98,9 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D7-02](attempts/D7-02.md) | D7 | fresh avenues reviewer | 2026-12-22, 78d6540 | V5–7 heuristic, V8 conjectural | Spectral tail test and adaptive search. Check the cost of the one-law gap decision separately. | D3-31 |
 | [D1-18](attempts/D1-18.md) | D1 | construction | 2026-12-22, 1724e42 | 18a–e sketch | Fourier box count without an explicit coefficient list. Global moment access can encode halting. | D3-31 |
 | [D2-09](attempts/D2-09.md) | D2 | impossibility | 2026-12-22, db03b82 | R1–4 sketch | Reweighting and projected support obstructions. Full scope remains open. | D3-32 |
-| [D3-31](attempts/D3-31.md) | D3 | scope | 2026-12-22, cc8eb19 | Pending | Audit the D7-02 frequency and leverage ideas and D1-18 frequency aggregation under the full one-observation contract. Check algebra, all implied precision, primary sources and any hidden work. | independent of D7 and D1 |
+| [D3-31](attempts/D3-31.md) | D3 | scope | 2026-12-22, cc8eb19 | V5–7,18a–e, A9 sketch | Conditional frequency aggregation checked. V8 remains conjectural. | D3-35 for A9 |
 | [D3-32](attempts/D3-32.md) | D3 | coordinator | 2026-12-22, 5e577fc | A10 sketch | 30a,c and R1–4 confirmed in scope. No comparison with all histograms of the original law. | independent audit |
-| [D2-10](attempts/D2-10.md) | D2 | impossibility | 2026-12-22, a9319e8 | Pending | Test the extension of the exact linear access obstruction to fixed probability kernels and divergence replies. Use sparse perturbations and common continuity points only with the precise stated hypotheses. | independent D3 pending |
+| [D2-10](attempts/D2-10.md) | D2 | impossibility | 2026-12-22, a9319e8 | X1–4 sketch | Exact finite-order kernel queries and adaptive linear tests. Total variation still separates the classes. | D3-33 |
 | [D3-33](attempts/D3-33.md) | D3 | independent access reviewer | 2026-12-22, bb4c7a5 | Pending | Check the fixed-kernel and exact-linear transcript theorem in D2-10 once published. Reconstruct the sparse perturbations, every oracle and excluded nonlinear operation. | independent of D2 |
 | [D1-19](attempts/D1-19.md) | D1 | coordinator | 2026-12-22, 3f15ab0 | H1 sketch | Finite order-two divergence gives a scale cutoff for all tests. Continuous density access alone is insufficient. | D3-34 |
 | [D3-34](attempts/D3-34.md) | D3 | independent horizon reviewer | 2026-12-22, d5e1903 | Pending | Check D1-19, including the two smoothing radii, singular sets, halting comparison, V5 interface and actual cost of the derived divergence. | independent of coordinator |
@@ -113,7 +113,7 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Avenue | Question to settle | Status | Attempts, evidence and next step |
 | --- | --- | --- | --- |
 | Implicit transform | Is the joint score sufficient including zeros? | T1 proved | [D4-01](attempts/D4-01.md), [review](attempts/D3-05.md). Choice of inverse measure has no finite work certificate. |
-| Explicit transform | Can one eliminate that inverse? | T2 and T3 proved | [D1-05](attempts/D1-05.md), [D4-05](attempts/D4-05.md). Coordinator to complete kernel logs and clean repeats. |
+| Explicit transform | Can one eliminate that inverse? | T2 and T3 proved | [D1-05](attempts/D1-05.md), [D4-05](attempts/D4-05.md). [Referee accepted](attempts/D6-03.md). Both clean repeats passed. |
 | Clipped transform | Is a fixed clipping level adequate? | Countercheck A1, sketch | [D3-04](attempts/D3-04.md). Identical laws can require exponential cutoff. Continue bounded tests instead. |
 | Supplied diagnostics | What fails, and what survives common optimisation? | B1–3, C1–2, L1 sketches | [Fixed cells](attempts/D3-02.md), [tangents](attempts/D3-03.md), [sources](attempts/D3-01.md), [second reading](attempts/D3-04.md). No general obstruction. |
 | Outer optimisation | Can orders and weights be rounded without losing endpoint control? | Conditional 03c | [D1-03](attempts/D1-03.md) with the [corrected floor](attempts/D3-22.md). Construction to address exponential weight search and the inner estimates. |
@@ -140,7 +140,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | T1 [D4-01](attempts/D4-01.md) | [D3-05](attempts/D3-05.md) | No numerical evidence | Statement.Direct.Transform, MinimaxTesting.Direct.value_eq at 82dd235 | [0, 44473 declarations](logs/T1-82dd235.log) | None | — | Proved identity only |
 | T2 [D4-02](attempts/D4-02.md) | [D3-11](attempts/D3-11.md) | No numerical evidence | Statement.Direct.Explicit, MinimaxTesting.Direct.explicit_eq at 93d07b3 | [0, 53074 declarations](logs/T2-93d07b3.log) | [Theorem 1](manuscripts/analytical-tensorisation.md) | [Accept](attempts/D6-03.md) | [Passed](attempts/D6-01.md), [log](logs/T2-repeat-93d07b3.log) |
-| T3 [D4-05](attempts/D4-05.md) | [D3-16](attempts/D3-16.md) | No numerical evidence | Statement.Direct.Plan, MinimaxTesting.Direct.Plan.analytical at 4db1424 | [0, 53106 declarations](logs/T3-4db1424.log) | [Theorem 2](manuscripts/analytical-tensorisation.md) | [Accept](attempts/D6-03.md) | [D6-02](attempts/D6-02.md) |
+| T3 [D4-05](attempts/D4-05.md) | [D3-16](attempts/D3-16.md) | No numerical evidence | Statement.Direct.Plan, MinimaxTesting.Direct.Plan.analytical at 4db1424 | [0, 53106 declarations](logs/T3-4db1424.log) | [Theorem 2](manuscripts/analytical-tensorisation.md) | [Accept](attempts/D6-03.md) | [Passed](attempts/D6-02.md), [log](logs/T3-repeat-4db1424.log) |
 | J1–4 | [D3-06](attempts/D3-06.md) | [Rational](checks/D2-02.py), [integer](checks/D3-06.py) | Pending | Pending | None | — | Scalar checks only |
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
@@ -155,7 +155,7 @@ Follow the [persistence rule](BRIEF.md#persistence-and-closure). The coordinator
 - [ ] Every attempted route, including dead ends, has a linked record, a precise disposition and independent scrutiny.
 - [ ] An independent reviewer checked the formal claim against the original optimisation, direct derivation, accuracy and cost model. No substitute converse or narrower class was accepted.
 - [ ] A verified construction or a verified impossibility theorem meets the entire brief. Link the exact declaration and evidence.
-- [ ] Every manuscript has a theorem map, fresh referee decision, clean coordinator repeat and no unresolved objections.
+- [x] Every manuscript has a theorem map, fresh referee decision, clean coordinator repeat and no unresolved objections.
 
 ## Handover
 
