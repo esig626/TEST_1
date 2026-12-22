@@ -71,6 +71,8 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-038](attempts/T4-038.md) | Do the block schedule, guard realisation and paired evaluation imply the exact contradiction? · T4-023,027,031,035,037 | adversary | af95720 | coordinator | under review | No interpretive gap found | Recheck final blobs |
 | [T4-039](attempts/T4-039.md) | Are the mass envelopes and tail and forcing interfaces sufficient? · T4-029,030,033,034,036 | scope | af95720 | coordinator | under review | Source review completed | Log verification |
 | [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | active | Row quantifiers checked | Review final assembly |
+| [T4-041](attempts/T4-041.md) | Is there a viable construction or interpretation overlooked by the proposed exact contradiction? · Complete Target, closure challenge | avenues | ddacd72 | coordinator | claimed | Pending | Fresh context review of candidate coverage, independent of earlier authors. |
+| [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | claimed | Pending | Collect the exact theorem audits and both kernel replays, preserving failures and digests. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
