@@ -101,7 +101,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-31](attempts/D3-31.md) | D3 | scope | 2026-12-22, cc8eb19 | V5–7,18a–e, A9 sketch | Conditional frequency aggregation checked. V8 remains conjectural. | D3-35 for A9 |
 | [D3-32](attempts/D3-32.md) | D3 | coordinator | 2026-12-22, 5e577fc | A10 sketch | 30a,c and R1–4 confirmed in scope. No comparison with all histograms of the original law. | independent audit |
 | [D2-10](attempts/D2-10.md) | D2 | impossibility | 2026-12-22, a9319e8 | X1–4 sketch | Exact finite-order kernel queries and adaptive linear tests. Total variation still separates the classes. | D3-33 |
-| [D3-33](attempts/D3-33.md) | D3 | independent access reviewer | 2026-12-22, bb4c7a5 | Pending | Check the fixed-kernel and exact-linear transcript theorem in D2-10 once published. Reconstruct the sparse perturbations, every oracle and excluded nonlinear operation. | independent of D2 |
+| [D3-33](attempts/D3-33.md) | D3 | independent access reviewer | 2026-12-22, bb4c7a5 | X1–4 sketch | Exact real compensation checked in the stated smooth query class. TV still escapes. | D2-10 audit |
 | [D1-19](attempts/D1-19.md) | D1 | coordinator | 2026-12-22, 3f15ab0 | H1 sketch | Finite order-two divergence gives a scale cutoff for all tests. Continuous density access alone is insufficient. | D3-34 |
 | [D3-34](attempts/D3-34.md) | D3 | independent horizon reviewer | 2026-12-22, d5e1903 | H1 sketch | Two smoothing radii and finite auxiliary divergence checked. Charge uK in precision and H+1 scales. | D1-19 audit |
 | [D3-35](attempts/D3-35.md) | D3 | coordinator | 2026-12-22, 721648e | A9 sketch | Independent rank argument checked. Large original alphabet and terminal-score restriction remain. | D3-31 audit |
