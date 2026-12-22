@@ -1,0 +1,9 @@
+bb3fabebd3320e7fdd893bd6a5dbff7669a24166e76e8bdec45932e9718a0603
+lake build +Statement.Direct.Rectangle
+✔ [6287/6290] Built Statement (16s)
+⚠ [6289/6290] Built Statement.Direct.Rectangle (27s)
+warning: Statement/Direct/Rectangle.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [6290/6290] Ran Statement.Direct.Rectangle:irArts
+warning: Statement/Direct/Rectangle.lean: imports `Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (6290 jobs).
+exit 0
