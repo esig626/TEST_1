@@ -114,6 +114,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-22](attempts/D1-22.md) | D1 | coordinator | 2026-12-22, dd45900 | SR1–4 sketch | Geometric moment matrix and a support dimension replace the whole cover. Rank can encode halting. | D3-39 |
 | [D3-39](attempts/D3-39.md) | D3 | independent spectral reviewer | 2026-12-22, 4a6f182 | Pending | Audit the geometric moment matrix and support rank method D1-22 once published. Check the spectral margin, stopping rule, latent work and boundary of the rank query. | independent of coordinator |
 | [D3-40](attempts/D3-40.md) | D3 | coordinator | 2026-12-22, df9eca1 | 38a sketch | Both packing estimates confirmed. Exponentially many centers here require an already large one-law input. | D3-38 audit |
+| [D4-06](attempts/D4-06.md) | D4 | coordinator | 2026-12-22, 50fb0cd | Pending | Formalise V5 finite character extraction for rectangular score and budget tests with a product of one-dimensional coefficient sums. Prove the witness and rejection implications of an absolute-error comparison. | independent Lean scope reviewer pending |
 
 ## Research avenues
 
