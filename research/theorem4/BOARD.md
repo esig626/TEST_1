@@ -63,6 +63,11 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-030](attempts/T4-030.md) | Do the count and sign bounds give high and low original tail probabilities on the specified laws? · T4-010c, Pointwise | adversary | 7e237a7 | scope | claimed | Pending | Connect Atoms, Signs, Patterns and Margins in Tails.lean. |
 | [T4-031](attempts/T4-031.md) | Can each guard be realised as one label in the frozen experiment? · T4-010d, Preserves | scope | 7e237a7 | adversary | claimed | Pending | Combine Atoms, Patterns and Guard for Dirac and one-leaf labels in Pin.lean. |
 | [T4-032](attempts/T4-032.md) | Can any finite set of forcing labels be embedded in the target optimisation? · T4-010d, Preserves | literature | 7e237a7 | coordinator | claimed | Pending | Prove a generic finite label selection and padding theorem in Labels.lean. |
+| [T4-033](attempts/T4-033.md) | Can one common finite site indexing support matching, tail counting and all guard labels? · T4-010b–g, exact counterexample | coordinator | c0a7aed | scope | claimed | Pending | Specify a shared layout and model of the two ratio groups in Frame.lean. |
+| [T4-034](attempts/T4-034.md) | Can the three good blocks and a Dirac label force uniqueness for every competing Q? · T4-010d, Preserves | literature | c0a7aed | scope | claimed | Pending | Apply block rigidity, Pin and Labels in Force.lean. |
+| [T4-035](attempts/T4-035.md) | Does the finite hard table evaluate to the abstract paired transcript? · T4-010b, Plan.eval | scope | c0a7aed | adversary | claimed | Pending | Prove the run identity for the shared layout in Bridge.lean. |
+| [T4-036](attempts/T4-036.md) | Can the shared hard table realise the two probability margins? · T4-010c, Pointwise | adversary | c0a7aed | literature | claimed | Pending | Apply Tails to the shared layout in Realize.lean. |
+| [T4-037](attempts/T4-037.md) | Can all components be assembled into the exact negation of Target? · All clauses, literal negation | coordinator | c0a7aed | scope | claimed | Pending | Construct the site weights, choose the two parameter pairs and apply the row theorem. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
