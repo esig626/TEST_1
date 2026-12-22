@@ -55,7 +55,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-022](attempts/T4-022.md) | Can one prove exact threshold signs for the bulk and both rare principal sites? · T4-010c, Pointwise | adversary | c8747c3 | literature | closed | Checked at f6a5646 in both kernels | [Proof map](verification.md) |
 | [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | closed | Checked at f6a5646 in both kernels | [Proof map](verification.md) |
 | [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | closed | Checked at f6a5646 in both kernels | [Proof map](verification.md) |
-| [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | under review | Reviewed alternate routes | See record, review and verify as applicable |
+| [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | closed | Corrected the parameter and mass distinction | No impact on theorem or manuscript |
 | [T4-026](attempts/T4-026.md) | How much mass is carried by all-bulk, one-exception and two-exception product samples? · T4-010c, Pointwise | adversary | 1226502 | literature | closed | Checked at f6a5646 in both kernels | [Proof map](verification.md) |
 | [T4-027](attempts/T4-027.md) | Can the three block sizes and exponential ratios be selected eventually at every polynomial budget? · T4-010f, QueryBudget | literature | 1226502 | adversary | closed | Checked at f6a5646 in both kernels | [Proof map](verification.md) |
 | [T4-028](attempts/T4-028.md) | Can finite tables be embedded in a single countable observation space with explicit probabilities? · T4-010b and 010d | scope | 1226502 | coordinator | closed | Checked at f6a5646 in both kernels | [Proof map](verification.md) |
@@ -73,9 +73,9 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | closed | Final source and quantifiers reviewed | Verification pending |
 | [T4-041](attempts/T4-041.md) | Is there a viable construction or interpretation overlooked by the proposed exact contradiction? · Complete Target, closure challenge | avenues | ddacd72 | coordinator | closed | No uncovered avenue within the frozen quantifiers | Retain the stated model limitation |
 | [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | closed | Both kernels and independent coverage check passed | T4-045 clean repeat |
-| [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | under review | Abstract qualified at referee request | Check final wording and repeat gates |
-| [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | active | Preprint available | Attempt to refute and check all correspondences |
-| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Preprint available | Repeat all cited gates at f6a5646 |
+| [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | closed | Preprint accepted at 977d2bb | Track clean replay in T4-045 |
+| [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | closed | Fresh referee accepted abstract revision and proof | No open objections |
+| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Clean export in progress | Compare proof records and replay results |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -137,6 +137,7 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 043a | Theorem 1, literal negation with the gap used in its proof | proved | [Preprint](manuscripts/query-obstruction.md) and [proof map](verification.md) | referee | Validation pending | See T4-044 and T4-045 |
 | 003–004, 011–012 | Survey qualifications only | sketch | T4-011, T4-012 | literature, adversary and coordinator | Endpoint, rounding and bounded image | No external premise in proof |
 | 007a,b,d and 008b–i | Conditional approximation and alternate obstruction | sketch | T4-007 and T4-008 audit sections | adversary and literature | Lack of slack, asymmetric proportions, reserve corrections | Unused |
+| 025c–f | Distinct principal masses allowed despite matching high parameters | sketch | [T4-025](attempts/T4-025.md) | scope | Correction to 025b | Proof and manuscript already use individual bounds |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -153,6 +154,7 @@ Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append change
 
 | Preprint and revision | Result to proof map | Numerical evidence | Fresh referee and report | Coordinator clean rerun | Objections and decision |
 | --- | --- | --- | --- | --- | --- |
+| [Query obstruction](manuscripts/query-obstruction.md) at 977d2bb | [Theorem 1 and all declarations](verification.md) at f6a5646 | None | [Fresh referee report](attempts/T4-044.md) | [In progress](attempts/T4-045.md) | Accepted after abstract clarification |
 
 ## Handover
 
@@ -192,3 +194,5 @@ The original stopping point was inspection, with no attempt IDs allocated. Durin
 2026-12-22 · First [preprint](manuscripts/query-obstruction.md) ready for T4-044 and T4-045. The proof tree is unchanged from f6a5646.
 
 2026-12-22 · Source reviews and unused routes now have dispositions. The referee requested that both restrictions on the procedure appear explicitly in the abstract. Updated the abstract only. Clean repeat running against the unchanged proof tree.
+
+2026-12-22 · The [fresh referee](attempts/T4-044.md) accepted the [final manuscript](manuscripts/query-obstruction.md) at 977d2bb. The [additional row replay](logs/rows-99826ad.log) passed. T4-045 remains the last validation step.
