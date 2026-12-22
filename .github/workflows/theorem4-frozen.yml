@@ -1,0 +1,23 @@
+name: Theorem 4 frozen inputs
+on:
+  push:
+    branches: ['research/theorem-4-converse']
+  pull_request:
+    branches: ['research/theorem-4-converse']
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compare protected files with the immutable Theorem 4 commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FREEZE: '006be7b71aacbb22f820b345e52a63edc265e5af4c25d6be462ec4cfd348296e'
+        run: |
+          set -euo pipefail
+          for file in Statement/Theorem4/Target.lean research/theorem4/FROZEN.sha256 scripts/Theorem4Audit.lean scripts/theorem4.sh FROZEN.sha256 Statement.lean scripts/Audit.lean scripts/verify.sh lean-toolchain lakefile.toml lake-manifest.json .github/workflows/frozen.yml; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$FREEZE" > expected
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GITHUB_REPOSITORY/contents/$file?ref=$GITHUB_SHA" > actual
+            cmp expected actual || { echo "Changed frozen input: $file"; exit 1; }
+          done
