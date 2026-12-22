@@ -52,6 +52,10 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | active | Lean work underway | See record |
 | [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | active | Lean work underway | See record |
 | [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | active | Lean work underway | See record |
+| [T4-022](attempts/T4-022.md) | Can one prove exact threshold signs for the bulk and both rare principal sites? · T4-010c, Pointwise | adversary | c8747c3 | literature | claimed | Pending | Formalise product inequalities in Signs.lean using the square root parametrisation. |
+| [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | claimed | Pending | Prove scalar probability separation in Margins.lean. |
+| [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | claimed | Pending | Prove the discrete derivative and reply evaluation interface in Atoms.lean. |
+| [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | claimed | Pending | Check T4-007, 008 and audit qualifications independently. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
