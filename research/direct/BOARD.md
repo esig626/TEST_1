@@ -55,7 +55,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-10](attempts/D3-10.md) | D3 | scope | 2026-12-22, 547b18a | 04a–d sketch | Rational repair accepted. Enumeration and unbounded oracle remain. | D1-04 audit |
 | [D1-06](attempts/D1-06.md) | D1 | construction | 2026-12-22, ee4f47a | 06a–e sketch | Finite-alphabet evaluation and log-cell approximation. Check M dependence. | D3-13 |
 | [D3-11](attempts/D3-11.md) | D3 | scope | 2026-12-22, 93d07b3 | E1 T2 A2 sketch | Identity scope accepted, access and truncation still under review. | D1-07 for A2 |
-| [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | S1–3 sketch | 37968fc checked for type. Requires Tests and hnum. | D3-14 |
+| [D4-04](attempts/D4-04.md) | D4 | impossibility | 2026-12-22, eb933dc | S3 proved conditionally | Both kernels on restricted_model. Neither Tests nor numerical coverage of all procedures is established. | D3-14 |
 | [D3-12](attempts/D3-12.md) | D3 | coordinator | 2026-12-22, ad47fee | N-audit sketch | Conditional computability review. Full scope unresolved. | D2-05 audit |
 | [D1-07](attempts/D1-07.md) | D1 | coordinator | 2026-12-22, 660566f | P1 sketch | Scale profile cutoff replaces short lists. Worst-case oracle uncosted. | D3-14 |
 | [D1-08](attempts/D1-08.md) | D1 | construction | 2026-12-22, 9157f2c | 08a–d sketch | Bounded rank and LP. Full projected rank still open. | D3-15 |
@@ -124,7 +124,7 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Common scales | Can polynomially many one-law operations identify the relevant tail behaviour? | Conditional 14a–d, 16a–d sketches | [Coarse types and directions](attempts/D1-14.md), [order-two tests](attempts/D1-16.md), [review](attempts/D3-26.md). Construction to address the histogram scan in [D1-17](attempts/D1-17.md). One-law operation cost remains open. |
 | Bounded inputs | What does a finite moment calculation cost? | Restricted sketches | [D1-06](attempts/D1-06.md), [D1-08](attempts/D1-08.md). Construction to address growing projected rank and the unrestricted class. |
 | Discontinuity | Are the active reverse direction and joint tail information necessary? | J, K, L sketches | [D2-02](attempts/D2-02.md) through [D2-04](attempts/D2-04.md), reproduced scalar checks below. Stronger information survives. |
-| Computability | Can a program solve the problem on arbitrary computable law indices? | N, S conditional sketches | [D2-05](attempts/D2-05.md), [D4-04](attempts/D4-04.md). Formalise the family. Tests and numerical effectiveness are premises, so there is no full negative verdict. |
+| Computability | Can a program solve the problem on arbitrary computable law indices? | N sketch, S3 conditional implication proved | [D2-05](attempts/D2-05.md), [D4-04](attempts/D4-04.md). Formalise the family. Tests and numerical effectiveness are premises, so there is no full negative verdict. |
 | Complexity | Can dense instances encode a graph promise? | G conditional sketches | [D2-06](attempts/D2-06.md), [D3-17](attempts/D3-17.md). Graph promise and deterministic versus randomised hypotheses remain. No absolute lower bound. |
 | Exact linear integral queries | Can adaptive queries detect simultaneous tail changes? | Q1–4 conditional sketches | [D2-08](attempts/D2-08.md), [D3-25](attempts/D3-25.md) and [D3-26](attempts/D3-26.md). The finite linear transcript excludes neither nonlinear comparisons nor unrestricted pointwise law access. |
 | General admissibility | Do the formal obligations cover all permitted resources? | Open | [D0-01](attempts/D0-01.md), [model](MODEL.md). Scope reviewer approved the logical schema only. |
@@ -145,7 +145,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
 | G1–4 | [D3-17](attempts/D3-17.md) | [Integer inequalities](checks/D3-17.py), [independent](checks/D3-28.py), [audit](attempts/D3-28.md) | Pending | Pending | None | — | Conditional only |
-| S1–3 | [D3-14](attempts/D3-14.md) | No numerical evidence | Statement.Direct.Separation, MinimaxTesting.Direct.Separation.restricted_model at 37968fc | Local build only | None | — | Conditional result |
+| S1–3 | [D3-14](attempts/D3-14.md) | No numerical evidence | Statement.Direct.Separation, MinimaxTesting.Direct.Separation.restricted_model at 37968fc | [0, 28179 declarations](logs/S3-37968fc.log) | None | — | Conditional S3 only |
 
 ## Closure review
 

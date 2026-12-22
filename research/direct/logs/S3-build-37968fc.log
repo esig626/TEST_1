@@ -1,0 +1,18 @@
+37968fc2472f18e7460d28df43b5fea8a18f1875315bddbbfdb91a84ca1f4739
+lake build +Statement.Direct.Separation
+✔ [5432/5450] Built Statement.Imports.LinearArithmetic (9.9s)
+✔ [5436/5456] Built Statement.Imports.IntegralInequalities (5.5s)
+✔ [5444/5462] Built Statement.Imports.ExtendedRealSums (3.2s)
+✔ [5447/5474] Built Statement (7.3s)
+✔ [5453/5474] Built Statement.FormalRules (19s)
+✔ [5454/5474] Built Statement.Direct.Target (6.3s)
+✔ [5461/5474] Built Statement.FormalHolder (7.7s)
+✔ [5465/5474] Built Statement.FormalConverse (6.3s)
+⚠ [5473/5474] Built Statement.Direct.Separation (11s)
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Data.EReal.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Computability.Halting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5474/5474] Ran Statement.Direct.Separation:irArts
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Data.EReal.Inv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Direct/Separation.lean: imports `Mathlib.Computability.Halting` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5474 jobs).
+exit 0
