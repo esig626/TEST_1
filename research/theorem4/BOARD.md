@@ -41,6 +41,8 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-008](attempts/T4-008.md) | Can indistinguishable laws force loss even after optimisation for arbitrary exact adaptive plans? · Literal negation of Target | adversary | 7953903 | literature | claimed | Pending | Test a disproof preserving all quantifiers after literature and statement checks. |
 | [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | claimed | Pending | Formalise in Finite.lean after survey and statement checks. |
 | [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | claimed | Pending | Analyse the common-Q requirement and exact information after the survey and checks. |
+| [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | claimed | Pending | Independently check source locations and assumptions. |
+| [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | claimed | Pending | Read primary sources and test claimed hypotheses. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
