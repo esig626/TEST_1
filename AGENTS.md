@@ -1,19 +1,15 @@
-# Codex instructions for direct mixture tensorisation
+# Theorem 4(i) only
 
-On `research/direct-mixture-tensorisation` there is one open problem. Prove or disprove tight tensorisation of [`Experiment.mixtureConverse`](Statement.lean#L87-L118) itself. Read the [active brief](research/direct/BRIEF.md), [shared board](research/direct/BOARD.md), [attempt template](research/direct/attempts/TEMPLATE.md) and [verification instructions](README.md#verification) before working.
+On `research/theorem-4-converse`, the only assignment is to tensorise the converse condition of Theorem 4. Read the [brief](research/theorem4/BRIEF.md), [board](research/theorem4/BOARD.md), [frozen Lean statement](Statement/Theorem4/Target.lean), [attempt template](research/theorem4/attempts/TEMPLATE.md) and [checks](README.md#verification).
 
-The earlier programme under `research/strong-converse` is Plan B. Its brief, board, verdicts and theorem checks are historical records. They confer no completion status here. Do not pursue substitute converses, unrelated results or a comparison through the minimax error. A method is in scope only when it acts directly on the frozen mixture problem.
+**Inspection hold.** Setup does not authorise research. Do not claim work, start agents, attempt proofs, run experiments or draft a manuscript until the user explicitly starts the run. The coordinator then records that authorisation on the board before opening assignments.
 
-## When a research run is authorised
+## During an authorised run
 
-1. The coordinator checks the branch, frozen files and verification environment. Use the single active board. Publish each assignment and its attempt record together before work begins. Append the history of every attempt, including abandoned calculations and dead ends. Keep the mathematical labels `proved`, `sketch`, `heuristic` and `conjectural` separate from work status.
-2. Assign independent agents to the construction and its negation under the same quantifiers and permitted resources. An independent scope reviewer checks the proposed Lean formulation against the brief before it is used to judge either route. Preserve the original problem and record the agreed statement and revision on the board.
-3. Follow [all five stages](research/direct/BRIEF.md#research-procedure). No self audit. Check every claim independently, including literature and independent code for computational evidence. Only Lean verification, the transitive axiom audit and a successful independent Lean4Lean replay at the intended type qualify a proof or disproof as `proved`.
-4. Write only from verified results or explicitly certified numerical computations. Map every theorem to its Lean declaration. Each preprint needs a fresh context referee and a clean repeat of the checks by the coordinator.
-5. Enforce the [stopping rule](research/direct/BRIEF.md#persistence-and-closure). Do not settle for an easy comparison, a weak estimate, a failed method or an incomplete search. Continue all viable work on the direct problem. Before closure obtain an independent review for missed avenues and record the disposition of every avenue. Only a verified construction or a verified impossibility theorem covering the full target can close the problem.
+1. Confirm the branch and the [freeze commit](https://github.com/esig626/TEST_1/commit/006be7b71aacbb22f820b345e52a63edc265e5af4c25d6be462ec4cfd348296e). Check integrity and the statement. An independent reviewer must compare the type and computational scope with the original question. Any discrepancy is a blocker to report. Never edit the frozen statement, its dependencies or the checks to resolve it.
+2. Use only [this board](research/theorem4/BOARD.md). Publish each assignment and its attempt record in the same commit before work starts. Record every revision, failure and dead end. Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural` per claim. No self audit.
+3. Follow the six stages and the persistence rule in the brief. Independent agents must try to break each claim, rederive it, reproduce any computational evidence with separate code and check the literature. A weak answer, a restricted counterexample or a failed search leaves the problem open.
+4. Require the exact frozen type or its literal negation, standard axioms only and both kernel replays. A construction must identify the actual procedure and separately prove its evaluation, error and cost claims. A bare existence result, a formal identity or a count of integrals alone is insufficient.
+5. Every manuscript result must be mapped to its Lean proof or explicitly certified numerical evidence. Require an independent referee in a fresh context for every preprint and a clean rerun by the coordinator.
 
-## Repository boundaries
-
-Keep `main`, `research/strong-converse` and its existing review unchanged. Protect `Statement.lean`, all files listed in `FROZEN.sha256`, the checksum list and integrity checks. Put new formal work in `Statement/Direct/` importing `Statement`. Put new records, logs and manuscripts in `research/direct/`. Preserve the historical evidence. Do not weaken the target, add axioms or assume the desired decomposition through an input.
-
-Preparing this branch does not start a research run. When the user starts or resumes research, continue from the [handover](research/direct/BOARD.md#handover).
+Keep new proofs in separate modules under `Statement/Theorem4/` importing `Statement.Theorem4.Target`. Put records, logs, independent checks and any eventual manuscripts under `research/theorem4/`. Leave the other branches, their historical boards and the original formulation alone. Never start achievability or resume the two older programmes on this branch.

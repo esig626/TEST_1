@@ -1,0 +1,39 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Pivots MinimaxTesting.Theorem4.Matching.paired
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+30913548d40d4a621d831e25ef866c41e3664cc1bdbd88628b3e29cef87c2f6f
+ M research/theorem4/attempts/T4-008.md
+ M research/theorem4/attempts/T4-022.md
+ M research/theorem4/attempts/T4-024.md
+ M research/theorem4/attempts/T4-025.md
+ M research/theorem4/attempts/T4-026.md
+ M research/theorem4/attempts/T4-027.md
+ M research/theorem4/attempts/T4-028.md
+ M research/theorem4/attempts/T4-032.md
+?? Statement/Theorem4/Atoms.lean
+?? Statement/Theorem4/Labels.lean
+?? Statement/Theorem4/Leaves.lean
+?? Statement/Theorem4/Patterns.lean
+?? Statement/Theorem4/Pin.lean
+?? Statement/Theorem4/Schedule.lean
+?? Statement/Theorem4/Table.lean
+?? Statement/Theorem4/Tails.lean
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (5446 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Theorem4.Matching.paired in Statement.Theorem4.Pivots depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+[anonymous]:thmDecl _private.Init.Grind.Ring.Kronecker.0.Lean.Grind.CommRing.PPoly.norm1_combine_k._proof_1_6: lean4lean took 1036
+[anonymous]:thmDecl _private.Init.Grind.Ring.Kronecker.0.Lean.Grind.CommRing.PPoly.natAbs_coeff_le._proof_1_3: lean4lean took 2257
+[anonymous]:thmDecl _private.Init.Grind.Ring.Kronecker.0.Lean.Grind.CommRing.Expr.denote_eq_of_kron_poly._proof_1_1: lean4lean took 1222
+checked 13638 declarations
+Replayed MinimaxTesting.Theorem4.Matching.paired in both kernels. Audit its mathematical scope separately.
+Export SHA256: 36d574e56efe6dd5c7bc43c8fed3cfbb723af2822ad9ec367cd8e63ed8a73759
+exit 0

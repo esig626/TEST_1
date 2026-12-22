@@ -1,0 +1,21 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Guard MinimaxTesting.Theorem4.Guard.exists_guard
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+26af789153da33c48b8b8bb100a1da173b84098863ed30a700fd7c0cb03e44a3
+?? research/theorem4/checks/CrossCheck.py
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (5444 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Theorem4.Guard.exists_guard in Statement.Theorem4.Guard depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 13095 declarations
+Replayed MinimaxTesting.Theorem4.Guard.exists_guard in both kernels. Audit its mathematical scope separately.
+Export SHA256: db631d40fd71ff352ff12de1c847f035c571f57a65fca88863e4e33a806c4982
+exit 0

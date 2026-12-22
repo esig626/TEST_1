@@ -1,0 +1,24 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Rows MinimaxTesting.Theorem4.not_preserves_of_rows
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+99826ad54bbbd697a40ae21ea5ddacafaeffc9ddb6a968b056f2e2d1da7ee782
+ M research/theorem4/attempts/T4-042.md
+?? research/theorem4/checks/CrossCheck.py
+?? research/theorem4/logs/disproof-f6a5646.log
+?? research/theorem4/logs/inventory-f6a5646.tsv
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Build completed successfully (5446 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Theorem4.not_preserves_of_rows in Statement.Theorem4.Rows depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 25853 declarations
+Replayed MinimaxTesting.Theorem4.not_preserves_of_rows in both kernels. Audit its mathematical scope separately.
+Export SHA256: 7c7cb4ae52bac2d651d2531f1b56476eda5420c1bc66041b9007497f36cf2ece
+exit 0

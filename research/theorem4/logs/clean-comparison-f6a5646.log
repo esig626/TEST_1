@@ -1,0 +1,54 @@
++zsh:17> git rev-parse HEAD
+f6a56461e04e53512552b8025f2c404d5a324ef907142fc51658454a112ca31d
++zsh:18> git status --short
++zsh:19> git status --short
++zsh:19> test -z ''
++zsh:20> git diff --exit-code 006be7b -- Statement/Theorem4/Target.lean research/theorem4/FROZEN.sha256 scripts/theorem4.sh scripts/Theorem4Audit.lean
++zsh:21> bash scripts/theorem4.sh integrity
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
++zsh:22> lean --version
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
++zsh:23> python3 --version
+Python 3.14.10
++zsh:24> sha256sum /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.terms /home/alarm/research/TEST_1/.lake/t4-disproof-f6a5646.terms
+a2fba786ea5d854b3222667ab86c634297fbbc13e7b1394c03b15796bbc76d2a  /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.terms
+a2fba786ea5d854b3222667ab86c634297fbbc13e7b1394c03b15796bbc76d2a  /home/alarm/research/TEST_1/.lake/t4-disproof-f6a5646.terms
++zsh:25> cmp /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.terms /home/alarm/research/TEST_1/.lake/t4-disproof-f6a5646.terms
++zsh:26> lake env lean --run /home/alarm/research/TEST_1/research/theorem4/checks/Support.lean /home/alarm/research/TEST_1/research/theorem4/checks/origins.txt
++zsh:27> sha256sum /home/alarm/research/TEST_1/.lake/t4-types-clean.jsonl /home/alarm/research/TEST_1/research/theorem4/logs/types-f6a5646.jsonl
+6c30f94d42e526ec492196bd0db237d0c200a97db84e16d81925fd3993bbfc3c  /home/alarm/research/TEST_1/.lake/t4-types-clean.jsonl
+6c30f94d42e526ec492196bd0db237d0c200a97db84e16d81925fd3993bbfc3c  /home/alarm/research/TEST_1/research/theorem4/logs/types-f6a5646.jsonl
++zsh:28> cmp /home/alarm/research/TEST_1/.lake/t4-types-clean.jsonl /home/alarm/research/TEST_1/research/theorem4/logs/types-f6a5646.jsonl
++zsh:29> digest=+zsh:29> awk '/^Export SHA256:/ {print $3}' /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.log
++zsh:29> digest=a2fba786ea5d854b3222667ab86c634297fbbc13e7b1394c03b15796bbc76d2a
++zsh:30> ulimit -v 65536
++zsh:30> python3 /home/alarm/research/TEST_1/research/theorem4/checks/CrossCheck.py /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.terms a2fba786ea5d854b3222667ab86c634297fbbc13e7b1394c03b15796bbc76d2a /home/alarm/research/TEST_1/.lake/t4-types-clean.jsonl
+Export SHA256 a2fba786ea5d854b3222667ab86c634297fbbc13e7b1394c03b15796bbc76d2a
+NDJSON lines 2832898 expressions 2637221 names 166934
+Source theorems present and reachable from impossible, counting the root
+Public 51 private 61
+Support records compared 51
+Verdict shape Not (MinimaxTesting.Theorem4.Target.{u})
+Exported axioms ['Classical.choice', 'Quot.sound', 'propext']
++zsh:31> awk '-F\t' $'\nNR==FNR && NF==4 && $2~/^[0-9]+$/ { ty[$2]=$3; val[$2]=$4; next }\nNR!=FNR && (FNR in ty) {\n  if ($0!~/^\\{"thm":/ || !index($0,"\\"type\\":" ty[FNR] ",\\"value\\":" val[FNR] "}}")) bad=1\n  n++\n}\nEND { print "Offsets verified", n; exit (bad || n!=51) }\n' /home/alarm/research/TEST_1/research/theorem4/logs/inventory-f6a5646.tsv /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.terms
+Offsets verified 51
++zsh:39> set +x
++zsh:42> python3 /home/alarm/research/TEST_1/research/theorem4/checks/Inventory.py /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.terms /home/alarm/research/TEST_1/.lake/t4-clean-disproof-f6a5646.log /home/alarm/research/TEST_1/.lake/t4-types-clean.jsonl
++zsh:43> sha256sum /home/alarm/research/TEST_1/.lake/t4-inventory-clean.tsv /home/alarm/research/TEST_1/research/theorem4/logs/inventory-f6a5646.tsv
+0dd4bd09e1306f45976e9ed64d374367a76f7c18e07739a10a48e52338a55d60  /home/alarm/research/TEST_1/.lake/t4-inventory-clean.tsv
+0dd4bd09e1306f45976e9ed64d374367a76f7c18e07739a10a48e52338a55d60  /home/alarm/research/TEST_1/research/theorem4/logs/inventory-f6a5646.tsv
++zsh:44> cmp /home/alarm/research/TEST_1/.lake/t4-inventory-clean.tsv /home/alarm/research/TEST_1/research/theorem4/logs/inventory-f6a5646.tsv
++zsh:45> git status --short
++zsh:45> test -z ''
++zsh:46> echo 'exit 0'
+exit 0

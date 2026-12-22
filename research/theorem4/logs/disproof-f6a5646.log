@@ -1,0 +1,126 @@
+bash scripts/theorem4.sh disproof Statement.Theorem4.Result MinimaxTesting.Theorem4.impossible
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checking disproof Statement.Theorem4.Result MinimaxTesting.Theorem4.impossible
+f6a56461e04e53512552b8025f2c404d5a324ef907142fc51658454a112ca31d
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+⚠ [5450/5488] Replayed Statement.Theorem4.Atoms
+warning: Statement/Theorem4/Atoms.lean:155:13: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+warning: Statement/Theorem4/Atoms.lean:155:13: This simp argument is unused:
+  Set.mem_setOf_eq
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Finset.prod_div_distrib, le_div_iff₀ (Finset.prod_pos (s := Finset.univ) fun i _ => hx i)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [5458/5488] Replayed Statement.Theorem4.Schedule
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5459/5488] Ran Statement.Theorem4.Schedule:irArts
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5474/5498] Replayed Statement.Theorem4.Margins
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5475/5498] Ran Statement.Theorem4.Margins:irArts
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5476/5498] Replayed Statement.Theorem4.Tails
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5477/5498] Ran Statement.Theorem4.Tails:irArts
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5478/5498] Replayed Statement.Theorem4.Realize
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5479/5498] Ran Statement.Theorem4.Realize:irArts
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5495/5498] Built Statement.Theorem4.Witness (15s)
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5496/5498] Ran Statement.Theorem4.Witness:irArts
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5497/5498] Built Statement.Theorem4.Result (10s)
+warning: Statement/Theorem4/Result.lean: imports `Mathlib.Analysis.Real.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [5498/5498] Ran Statement.Theorem4.Result:irArts
+warning: Statement/Theorem4/Result.lean: imports `Mathlib.Analysis.Real.Cardinality` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Schedule.lean: imports `Mathlib.Analysis.SpecificLimits.Normed` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Statement/Theorem4/Margins.lean: imports `Mathlib.Data.Nat.Choose.Cast` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (5498 jobs).
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+disproof: MinimaxTesting.Theorem4.impossible in Statement.Theorem4.Result depends on [propext, Classical.choice, Quot.sound]
+Export SHA256: a2fba786ea5d854b3222667ab86c634297fbbc13e7b1394c03b15796bbc76d2a
+Lean kernel replay
+Lean default kernel accepts the solution
+Lean4Lean independent replay
+checked 28083 declarations
+research/theorem4/FROZEN.sha256: OK
+FROZEN.sha256: OK
+scripts/verify.sh: OK
+scripts/Audit.lean: OK
+.github/workflows/frozen.yml: OK
+Statement/Theorem4/Target.lean: OK
+scripts/Theorem4Audit.lean: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Replayed MinimaxTesting.Theorem4.impossible at the exact disproof type. Scope, implementation and validation gates remain separate.
+exit 0

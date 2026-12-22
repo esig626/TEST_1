@@ -1,0 +1,24 @@
+bash scripts/verify.sh theorem Statement.Theorem4.Matching MinimaxTesting.Theorem4.Matching.freeze
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+3613773eaba075b1b995ecd81e9b3641bff3bc291d0eb82bf6b8be6d215edb82
+ M research/theorem4/attempts/T4-007.md
+ M research/theorem4/attempts/T4-009.md
+?? Statement/Theorem4/Finite.lean
+Lean (version 4.37.0-rc1, aarch64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+✔ [5443/5444] Built Statement.Theorem4.Matching (6.5s)
+Build completed successfully (5444 jobs).
+FROZEN.sha256: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Theorem4.Matching.freeze in Statement.Theorem4.Matching depends on [propext, Classical.choice, Quot.sound]
+Lean default kernel accepts the solution
+checked 12884 declarations
+Replayed MinimaxTesting.Theorem4.Matching.freeze in both kernels. Audit its mathematical scope separately.
+6adc6a8fdd2c92091206ddd253f2d1a2309659eb67fa056fda4fb531115fa1c4  /home/alarm/research/TEST_1/.lake/replay.7spOU0pI/terms
+exit 0
