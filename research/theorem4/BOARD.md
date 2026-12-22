@@ -39,8 +39,8 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-006](attempts/T4-006.md) | Do the Fourier and concentration records survive an independent source and endpoint check? · T4-002 and T4-005, Pointwise | scope | 7953903 | coordinator | closed | Accepted two qualifications | Retain corrected scope |
 | [T4-007](attempts/T4-007.md) | Can a certified finite adaptive distribution approximation preserve the exact optimised guarantee? · All four clauses of Target | literature | 7953903 | adversary | active | Opening work | See attempt record |
 | [T4-008](attempts/T4-008.md) | Can indistinguishable laws force loss even after optimisation for arbitrary exact adaptive plans? · Literal negation of Target | adversary | 7953903 | literature | active | Opening work | See attempt record |
-| [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | active | Opening work | See attempt record |
-| [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | under review | Candidate full exact transcript and common-Q obstruction | Check corrected parameters in 010f and all quantifiers |
+| [T4-009](attempts/T4-009.md) | Can Pointwise alone yield the frozen finite inequality via the original decision kernel in Lean? · FiniteConverse | scope | 7953903 | coordinator | under review | Source elaborates and argument reviewed | Official replay |
+| [T4-010](attempts/T4-010.md) | Can an optimized atom obstruction or a scale-adaptive construction resolve the exact model? · Preserves and full target | coordinator | 7953903 | scope | under review | 010g repairs the all-centre event | Test the remaining steps |
 | [T4-011](attempts/T4-011.md) | Do the lower bound sources actually constrain exact adaptivity? · T4-004, negation of Target | literature | 935f712 | coordinator | under review | Lower-bound source scope | Review objections |
 | [T4-012](attempts/T4-012.md) | Are the scalar approximation source claims correct and complete? · T4-003, constructive scope | adversary | 935f712 | coordinator | under review | Approximation source scope | Review objections |
 | [T4-013](attempts/T4-013.md) | Can any constructive plan or alternative optimiser escape 010b–f? · T4-010b–f, Target | literature | 4766f33 | scope | claimed | Pending | Independently rederive all steps and attack the proposed disproof. |
@@ -65,6 +65,8 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 010e–f | Three blocks give feasible sizes | sketch | T4-010 at 297e267 | scope | Extra n in first version | 010e withdrawn, check 010f |
 | 011a, 012a–e | Cross-checks of the two surveys | sketch | T4-011 and T4-012 | coordinator | Assumptions and rounding | See records |
 | 016a | One pivot freezes an arbitrary extended integral on an uncountable family | sketch | T4-016, Matching.freeze | adversary | Must preserve prior queries under iteration | Supporting replay pending |
+| 009a | Pointwise implies FiniteConverse | sketch | Finite.finite_of_pointwise (in Theorem4 namespace), T4-009 | coordinator | Common base, exceptional sets and extremum order checked | Await replay |
+| 010g | All-centre event follows directly from z > a eventually | sketch | T4-010 | literature | 010d score comparison too weak | Supersede comparison by 010g |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -92,3 +94,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · Candidate literal disproof T4-010b–d,f. All steps still require independent challenge, Lean implementation and verification. No verdict.
 
 2026-12-22 · One-query matching step elaborates, with arbitrary infinite values. Still need iteration and all links to Target.
+
+2026-12-22 · T4-013 detected an invalid implication in the original anchor argument. Use 010g. Finite converse support ready for official verification.
