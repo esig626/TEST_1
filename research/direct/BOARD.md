@@ -98,6 +98,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D7-02](attempts/D7-02.md) | D7 | fresh avenues reviewer | 2026-12-22, 78d6540 | Pending | Challenge the current boundary between exact analytical tensorisation and numerical evaluation. Search primary literature for missed routes after D1-17 and D2-08. Identify a plausible next route and state whether the closure criteria are met. | independent of D0–D6 |
 | [D1-18](attempts/D1-18.md) | D1 | construction | 2026-12-22, 1724e42 | Pending | Pursue the D7-02 suggestion to calculate the aggregate tail decision by Fourier orthogonality and reweighted one-law scale moments. Account for local operations, precision and all polynomial interpolation costs. | independent D3 pending |
 | [D2-09](attempts/D2-09.md) | D2 | impossibility | 2026-12-22, db03b82 | Pending | Challenge the frequency count route from D7-02 for hidden scans and access costs. Determine whether auxiliary order-n moments genuinely avoid input of product calculations or the reciprocal support obstruction. | independent D3 pending |
+| [D3-31](attempts/D3-31.md) | D3 | scope | 2026-12-22, cc8eb19 | Pending | Audit the D7-02 frequency and leverage ideas and D1-18 frequency aggregation under the full one-observation contract. Check algebra, all implied precision, primary sources and any hidden work. | independent of D7 and D1 |
 
 ## Research avenues
 
