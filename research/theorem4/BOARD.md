@@ -32,6 +32,9 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | ID and record | Question and target clause | Owner | Starting revision | Independent auditor | Work status | First gap or outcome | Next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | [T4-001](attempts/T4-001.md) | Does the frozen proposition plus the brief match the supplied Theorem 4(i) question? · Target and separate cost requirements | scope | 2c93d20 | coordinator | claimed | Pending | Review every quantifier and report any discrepancy before assessing methods. |
+| [T4-002](attempts/T4-002.md) | Which checked Fourier declarations on the two previous branches transfer to this scalar tail? · Pointwise and QueryBudget | coordinator | 695d30a | scope | claimed | Pending | Trace hypotheses, replay evidence, atom handling and evaluation gaps before new mathematics. |
+| [T4-003](attempts/T4-003.md) | What do primary sources establish for scalar inversion and finite approximation of convolution tails? · Pointwise, Preserves and costs | literature | 695d30a | adversary | claimed | Pending | Check atoms, access, uniform errors and bit costs at precise source locations. |
+| [T4-004](attempts/T4-004.md) | What lower bounds in the literature apply to arbitrary adaptive nonnegative integral queries? · Negation of Target | adversary | 695d30a | literature | claimed | Pending | Test exact-reply and optimisation quantifiers in primary sources before new arguments. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
