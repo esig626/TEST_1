@@ -73,9 +73,9 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-040](attempts/T4-040.md) | Can the fixed sample space and fixed-family assembly conceal a quantifier gap? · T4-020,028,037 | literature | af95720 | coordinator | closed | Final source and quantifiers reviewed | Verification pending |
 | [T4-041](attempts/T4-041.md) | Is there a viable construction or interpretation overlooked by the proposed exact contradiction? · Complete Target, closure challenge | avenues | ddacd72 | coordinator | closed | No uncovered avenue within the frozen quantifiers | Retain the stated model limitation |
 | [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | closed | Both kernels and independent coverage check passed | T4-045 clean repeat |
-| [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | active | Verified declaration map complete | Write the scoped negative result |
-| [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | claimed | Pending | Use a fresh context after publication of the manuscript and challenge every inference and citation. |
-| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Clean project rebuild passed | Rerun cited checks after manuscript |
+| [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | under review | Theorem 1 mapped to impossible | Fresh review and clean repetition |
+| [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | active | Preprint available | Attempt to refute and check all correspondences |
+| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Preprint available | Repeat all cited gates at f6a5646 |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -134,6 +134,7 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 019–020, 022–024, 026–032, 034–036, 037a | Exact Lean types in the supporting theorem map | proved | [Map and individual records](verification.md) at f6a5646 | T4-038–042 and linked audits | Earlier variants excluded | Both kernels passed |
 | 037b | ¬ MinimaxTesting.Theorem4.Target.{u} | proved | [Result](../../Statement/Theorem4/Result.lean) at f6a5646 | T4-038–041 | Opposing Q and fixed-family quantifiers | [Both kernels](logs/disproof-f6a5646.log) |
 | 042b | All public supporting theorem records present in the checked export | proved | [Verification map](verification.md) | avenues | Omitted or disconnected records | All matched, including private helper coverage |
+| 043a | Theorem 1, literal negation with the gap used in its proof | proved | [Preprint](manuscripts/query-obstruction.md) and [proof map](verification.md) | referee | Validation pending | See T4-044 and T4-045 |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -185,3 +186,5 @@ The original stopping point was inspection, with no attempt IDs allocated. Durin
 2026-12-22 · At f6a5646 the exact verdict type and axiom check passed and Lean accepted the export. Await independent replay. [Individual type and axiom output](logs/types-f6a5646.jsonl) covers 51 named declarations in that export. [Clean worktree](logs/clean-build-f6a5646.log) built from source.
 
 2026-12-22 · The primary disproof and individual checks passed at f6a5646. Proceed to writing, independent fresh review and clean repetition. No pull request until validation.
+
+2026-12-22 · First [preprint](manuscripts/query-obstruction.md) ready for T4-044 and T4-045. The proof tree is unchanged from f6a5646.
