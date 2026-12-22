@@ -8,6 +8,24 @@ The coordinator fetched, switched the clean existing checkout and pulled with fa
 
 The only objective is to tensorise the converse probability in Theorem 4(i), preserving its lower limit guarantee. All entries below concern that question.
 
+## Disposition of the research routes
+
+Earlier labels and the dated handover entries preserve the history of each attempt. The following dispositions refer to the corresponding attempt IDs. All earlier sketches keep that status unless a specific Lean type is listed in the [proof map](verification.md).
+
+| Route | Disposition and remaining scope |
+| --- | --- |
+| T4-001 | Scope review found no discrepancy between the supplied condition and the combination of the frozen type and the implementation requirements. |
+| T4-002–006, T4-011–012 | The two previous branches supplied transforms for different functionals and tools for smooth tests. Inversion at jumps, distribution trimming, concentration and approximate query results had the documented endpoint, access or cost gaps. These observations alone exclude no method. The independent source reviews record qualifications on rounding, endpoint conventions and the bounded image assumption. |
+| T4-007, T4-025 | The conditional grid calculation required a suitable mass sacrifice and a sufficiently coarse mesh. Neither is guaranteed. The cyclic construction addresses perturbations only. The final argument covers the proposed procedure through its exact query model. |
+| T4-008, T4-025 | The first auxiliary masses and equal group proportions failed. The amended proportions still require independent control of the reserve weights and one-sided asymptotics. The variant remains unverified and unused. |
+| T4-009 | The finite converse implication was verified separately. It cannot restore the failed first preservation implication. |
+| T4-010, T4-013–015 | The original scale in 010e and the tentative score ordering in 010d were discarded. The verified argument uses the corrected powers and the direct centre bound from 010g. |
+| T4-016–024, T4-026–037 | The exact adaptive matching, probability gap, common-law constraints and fixed-family assembly give the [verified negation](verification.md). Each used theorem has its own checked proof record. |
+| T4-038–041 | Independent challenges covered singular masses, infinite replies, exact encodings, arbitrary changes of the optimiser, common index spaces and omitted recovery methods. [Fresh coverage review](attempts/T4-041.md) identified no overlooked method within the frozen model. |
+| T4-042–045 | [Verification](attempts/T4-042.md), [writing](attempts/T4-043.md), [fresh referee](attempts/T4-044.md) and [clean repetition](attempts/T4-045.md) document the evidence for the sole manuscript. |
+
+The impossibility follows from the checked negation at the full type. No claim rests on exhausting a catalogue of algorithms. No unresolved step of an unused approach is a premise of the proof.
+
 ## Setup record at inspection (historical)
 
 | Item | State |
@@ -75,7 +93,7 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-042](attempts/T4-042.md) | Do the combined and individual replay records support the exact claimed scope? · Target and all supporting declarations | coordinator | ddacd72 | avenues | closed | Both kernels and independent coverage check passed | T4-045 clean repeat |
 | [T4-043](attempts/T4-043.md) | Can the checked disproof be presented with a complete declaration map and exact computational scope? · Negation of Target after all verification gates | coordinator | 354093f | referee | closed | Preprint accepted at 977d2bb | Track clean replay in T4-045 |
 | [T4-044](attempts/T4-044.md) | Does the preprint accurately state the verified theorem and explain every necessary step? · T4-043, manuscript validation | referee | 354093f | coordinator | closed | Fresh referee accepted abstract revision and proof | No open objections |
-| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Clean export in progress | Compare proof records and replay results |
+| [T4-045](attempts/T4-045.md) | Does an independent clean checkout reproduce the exact disproof and every cited proof check? · T4-043, full validation | coordinator | 354093f | avenues | active | Clean export byte-identical, Lean accepted | Await Lean4Lean and final record comparisons |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
@@ -196,3 +214,5 @@ The original stopping point was inspection, with no attempt IDs allocated. Durin
 2026-12-22 · Source reviews and unused routes now have dispositions. The referee requested that both restrictions on the procedure appear explicitly in the abstract. Updated the abstract only. Clean repeat running against the unchanged proof tree.
 
 2026-12-22 · The [fresh referee](attempts/T4-044.md) accepted the [final manuscript](manuscripts/query-obstruction.md) at 977d2bb. The [additional row replay](logs/rows-99826ad.log) passed. T4-045 remains the last validation step.
+
+2026-12-22 · The clean proof export matches the original byte for byte. The Lean kernel accepted it. Await Lean4Lean and the individual verification comparisons. The route dispositions at the top of this board summarise the independent reviews.
