@@ -104,7 +104,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-33](attempts/D3-33.md) | D3 | independent access reviewer | 2026-12-22, bb4c7a5 | Pending | Check the fixed-kernel and exact-linear transcript theorem in D2-10 once published. Reconstruct the sparse perturbations, every oracle and excluded nonlinear operation. | independent of D2 |
 | [D1-19](attempts/D1-19.md) | D1 | coordinator | 2026-12-22, 3f15ab0 | H1 sketch | Finite order-two divergence gives a scale cutoff for all tests. Continuous density access alone is insufficient. | D3-34 |
 | [D3-34](attempts/D3-34.md) | D3 | independent horizon reviewer | 2026-12-22, d5e1903 | Pending | Check D1-19, including the two smoothing radii, singular sets, halting comparison, V5 interface and actual cost of the derived divergence. | independent of coordinator |
-| [D3-35](attempts/D3-35.md) | D3 | coordinator | 2026-12-22, 721648e | Pending | Verify A9 after publication including distinct frequencies, coefficient norms, field argument and projected versus actual support. | independent of scope |
+| [D3-35](attempts/D3-35.md) | D3 | coordinator | 2026-12-22, 721648e | A9 sketch | Independent rank argument checked. Large original alphabet and terminal-score restriction remain. | D3-31 audit |
 
 ## Research avenues
 
