@@ -2,7 +2,7 @@
 
 [Active brief](BRIEF.md) · [Frozen definition](../../Statement.lean#L87-L118) · [Attempt template](attempts/TEMPLATE.md) · [Verification](../../README.md#verification)
 
-**Open. T2 and T3 establish exact analytical tensorisation and a polynomial expression size under the stated cost convention. Full computation and closure remain open.** The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
+**Open. T2 and T3 establish exact analytical tensorisation and a polynomial expression size under the stated cost convention. The evaluation problem remains open.** See the [analytical draft](manuscripts/analytical-tensorisation.md), [verification register](#independent-checks-and-manuscript-register) and [handover](#handover). The [Plan B archive](../BOARD.md) refers to a separate question. Its completion verdict does not apply to this board.
 
 ## Claiming work
 
@@ -14,9 +14,9 @@ Use one record for each distinct attempt, including audits and failed approaches
 
 | Item | Task | Evidence needed | State |
 | --- | --- | --- | --- |
-| D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Assigned |
-| D1 | Construct a direct tensorisation of the full mixture | Derivation from the frozen constraint, tightness and complete cost accounting | Assigned |
-| D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Assigned |
+| D0 | Coordinator and independent scope reviewer agree the exact Lean target and permitted computations for both sides | Explicit quantifiers, definition of admissibility, revision and independent comparison with the brief | Schema approved. Execution semantics open |
+| D1 | Construct a direct tensorisation of the full mixture | Derivation from the frozen constraint, tightness and complete cost accounting | Analytical part proved. Evaluation open |
+| D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Restricted results only |
 | D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | In progress |
 | D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | In progress |
 | D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Analytical draft accepted by referee |
@@ -142,12 +142,19 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Computability | Can a program solve the problem on arbitrary computable law indices? | N sketch, S3 conditional implication proved | [D2-05](attempts/D2-05.md), [D4-04](attempts/D4-04.md). Formalise the family. Tests and numerical effectiveness are premises, so there is no full negative verdict. |
 | Complexity | Can dense instances encode a graph promise? | G conditional sketches | [D2-06](attempts/D2-06.md), [D3-17](attempts/D3-17.md). Graph promise and deterministic versus randomised hypotheses remain. No absolute lower bound. |
 | Exact linear integral queries | Can adaptive queries detect simultaneous tail changes? | Q1–4 conditional sketches | [D2-08](attempts/D2-08.md), [D3-25](attempts/D3-25.md) and [D3-26](attempts/D3-26.md). The finite linear transcript excludes neither nonlinear comparisons nor unrestricted pointwise law access. |
-| General admissibility | Do the formal obligations cover all permitted resources? | Open | [D0-01](attempts/D0-01.md), [model](MODEL.md). Scope reviewer approved the logical schema only. |
-| Other approaches | Which methods have been missed? | Independent interim review | [D7-01](attempts/D7-01.md). Signed tests, integer feasibility and graph reductions are active. Commission a fresh review before any closure. |
+| Finite scalar character sum | Can the boundary test avoid a table of all aggregates? | V5 and 18a–e sketches, finite type under verification | [D7-02](attempts/D7-02.md), [D1-18](attempts/D1-18.md), [D3-31](attempts/D3-31.md). [D4-06](attempts/D4-06.md) covers the finite extraction only. Construction to connect the shift and budget to 04b and verify [exact arithmetic](attempts/D1-23.md). |
+| Selecting frequencies and profiles | Is there a small list of informative one-law vectors? | V6–7 heuristic, V8 conjectural | [D7-02](attempts/D7-02.md) with [R1–4](attempts/D2-09.md), [D3-32](attempts/D3-32.md), [A9](attempts/D3-31.md) and [D3-35](attempts/D3-35.md). Selection may see every projected subset on a large input. The negative investigation still needs to distinguish this from actual sample traversal. |
+| Exact divergences of fixed kernels | Do adaptive linear tests and fixed-kernel power or KL divergences suffice? | X1–4 restricted sketches | [D2-10](attempts/D2-10.md), [D3-33](attempts/D3-33.md), [D3-37](attempts/D3-37.md). Nonlinear operations and exact total variation remain outside X3. The negative investigation still needs to test the surviving operations. |
+| One divergence for a stopping index | Can two radii bound the prefix needed? | H1 conditional sketch | [D1-19](attempts/D1-19.md), [D3-34](attempts/D3-34.md). Finite divergence of computable Lipschitz densities can still require non-effective information. Charge both scale index and precision. |
+| Total variation | Can fixed kernels test the whole range? | TV1 sketch | [D1-20](attempts/D1-20.md), [D3-36](attempts/D3-36.md). Endpoint corrected. Direct mark summation can traverse every sample index tuple. [D3-38](attempts/D3-38.md) confirms the scope. |
+| Lattice of measures | Can we avoid that Cartesian sum? | LM1–3 sketches | [D1-21](attempts/D1-21.md), [D3-38](attempts/D3-38.md), [D3-40](attempts/D3-40.md). Rational cutoffs corrected. A support flag still encodes halting. The list can require exponentially many centers on a large alphabet. |
+| Moment matrix | Does one rank suffice instead of the list? | SR1–4 sketches | [D1-22](attempts/D1-22.md), [D3-39](attempts/D3-39.md), [D3-42](attempts/D3-42.md). Construction to specify rank access and spectral conditioning independently. The success prefix spans the whole support. Rank can encode halting. |
+| General admissibility | Do the formal obligations cover all permitted resources? | Open | [D0-01](attempts/D0-01.md), [D0-02](attempts/D0-02.md), [model](MODEL.md). Coordinator to link the actual one-observation interfaces, execution and costs to T3. Logical schema only. |
+| Other approaches | Which methods have been missed? | Two independent interim reviews | [D7-01](attempts/D7-01.md) generated the compression and complexity checks. [D7-02](attempts/D7-02.md) led to the character and support investigations above. Obtain a fresh assessment before any closure. |
 
 ## Independent checks and manuscript register
 
-The [coordinator run at 4576695](logs/side-checks-4576695.log) repeats all eight scalar scripts with Python 3.14.10. Each returned 0. They check analytical side conditions only.
+The [coordinator run at 4576695](logs/side-checks-4576695.log) repeated the eight scripts then present with Python 3.14.10. [X1](logs/X1-3194822.log) subsequently checked both rational and integer versions. Each returned 0. These checks concern scalar side conditions only.
 
 Add one row per claim or numerical result. Link referee reports and check logs at the recorded revision. Link all repeat runs and corrections. A manuscript may reference only verified mathematical results or explicitly certified computations.
 
@@ -192,3 +199,13 @@ Coordinator verified T1 at 82dd235. T2 and T3 have passed scope review at their 
 Work is on [draft PR 2](https://github.com/esig626/TEST_1/pull/2). The exact schema and its negation at 9cd072a are reviewed as logical interfaces. Neither an arbitrary choice of `permitted` nor a restricted obstruction establishes the computational result. The coordinator is checking T2 at 93d07b3 and T3 at 4db1424. On the Pi see `.lake/direct/{explicit,plan,repeat-explicit,repeat-plan}.log`. Record each completed exit separately. No manuscript claim before both kernels and the scope check.
 
 For any resumed conditional evaluation use [D3-22](attempts/D3-22.md) in **every** weight-grid calculation, including F2 and the profile methods. The old aggregate loss calculation missed a factor of M. D3-21 confirms the finite Fourier approximation with tail control and precision qualifications. The one-letter profile cover still requires exceptional access (A6). Next check the D3-24 response to P3 and A6 and independently audit D2-08, including all surviving nonlinear operations. The programme remains open.
+
+### Checkpoint after cf3bf7b
+
+The [draft PR](https://github.com/esig626/TEST_1/pull/2) remains open. Both the T2 and T3 primary checks and clean repeats passed at their exact revisions. The [fresh referee](attempts/D6-03.md) accepted the analytical draft at c9d0cc3 unchanged. See the register above. S3 at 37968fc is a conditional implication only. It still assumes the hard family passes both tests and all permitted programs are numerically effective on it.
+
+**Shared scope.** Both investigations use [the same full model](MODEL.md) with quantifiers in [Target.lean](../../Statement/Direct/Target.lean) at 9cd072a159a834f13d4ec22f8c71cc2fafdc5f81be0a979d99ecf00432934905. The literal negative is `Impossible A := ¬ Target A`. [D0-02](attempts/D0-02.md) confirms that the predicate for permission and the cost fields still need to be connected to actual execution. Arbitrary specified one-observation data, including nonlinear operations, remain in scope. A computational verdict needs a trace with costs for every law reply, internal calculation, precision request, stored value and optimisation, with no hidden sample work.
+
+**Formal work.** The coordinator is checking [the finite rectangle test](attempts/D4-06.md) and its [clean repeat](attempts/D6-04.md) at bb3fabe. Scope review [D3-41](attempts/D3-41.md) accepts only the finite type. The code in [D1-23](attempts/D1-23.md) uses a separate integer calculation to implement the count. Its arithmetic and cost are not established by a complex character identity.
+
+**Surviving work.** Connect the finite cyclic encoding to 04b including the shift by n times the offset, the lower exclusion, cap and budget slack. For the conditional weight and order calculation always apply [D3-22](attempts/D3-22.md)'s corrected floor and 04c's forward slack. Charge the common weight search, F2 and F3, zero overlap, reverse absolute continuity and moment flags separately. The rank, lattice and horizon operations need explicit admissibility and access costs. X3 does not cover all these operations. No general converse about computational impossibility has been established.
