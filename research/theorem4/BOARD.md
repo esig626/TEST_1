@@ -46,14 +46,14 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-013](attempts/T4-013.md) | Can any constructive plan or alternative optimiser escape 010b–f? · T4-010b–f, Target | literature | 4766f33 | scope | closed | Corrected 010g passes informal check | Require full formal proofs |
 | [T4-014](attempts/T4-014.md) | Do the final constants, adaptive matching and fixed-family embedding work? · T4-010b–f, Target | adversary | 4766f33 | scope | closed | Corrected 010g passes informal check | Require full formal proofs |
 | [T4-015](attempts/T4-015.md) | Are all steps sufficient for the exact Lean type? · T4-010b–f, Target | scope | 4766f33 | literature | closed | Corrected 010g accepted in scope | Require formalisation |
-| [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | under review | Direct Lean passed after insertion fix | Independent review and supporting replay |
+| [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | closed | 016a accepted in both kernels | Apply to paired iteration |
 | [T4-017](attempts/T4-017.md) | Does Matching.freeze match arbitrary extended responses without a gap? · T4-016, 010b | adversary | fa409cc | scope | closed | No scalar matching issue found | Require iteration and replay |
 | [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | under review | Direct Lean passes | Independent review and replay |
 | [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | under review | Direct Lean passes | Independent review and replay |
 | [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | under review | Direct Lean passes | Independent review and replay |
 | [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | under review | Direct Lean passes | Independent review and replay |
-| [T4-022](attempts/T4-022.md) | Can one prove exact threshold signs for the bulk and both rare principal sites? · T4-010c, Pointwise | adversary | c8747c3 | literature | claimed | Pending | Formalise product inequalities in Signs.lean using the square root parametrisation. |
-| [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | claimed | Pending | Prove scalar probability separation in Margins.lean. |
+| [T4-022](attempts/T4-022.md) | Can one prove exact threshold signs for the bulk and both rare principal sites? · T4-010c, Pointwise | adversary | c8747c3 | literature | under review | Added plus-plus case | Audit and replay |
+| [T4-023](attempts/T4-023.md) | Can the required high and low event probabilities be separated by explicit elementary inequalities? · T4-010c, Preserves | literature | c8747c3 | scope | under review | Direct elaboration passed | Audit and replay |
 | [T4-024](attempts/T4-024.md) | Which formula does an arbitrary test return on a countable discrete space? · T4-010b, Plan.eval | scope | c8747c3 | adversary | claimed | Pending | Prove the discrete derivative and reply evaluation interface in Atoms.lean. |
 | [T4-025](attempts/T4-025.md) | Do the independent alternative routes and audit corrections affect the selected disproof? · T4-010, full scope | coordinator | c8747c3 | scope | claimed | Pending | Check T4-007, 008 and audit qualifications independently. |
 | [T4-026](attempts/T4-026.md) | How much mass is carried by all-bulk, one-exception and two-exception product samples? · T4-010c, Pointwise | adversary | 1226502 | literature | claimed | Pending | Prove exact counting lemmas for product probabilities in Patterns.lean. |
@@ -78,18 +78,22 @@ Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or 
 | 010e–f | Three blocks give feasible sizes | sketch | T4-010 at 297e267 | scope | Extra n in first version | 010e withdrawn, check 010f |
 | 011a, 012a–e | Cross-checks of the two surveys | sketch | T4-011 and T4-012 | coordinator | Assumptions and rounding | See records |
 | 016a | One pivot freezes an arbitrary extended integral on an uncountable family | sketch | T4-016, Matching.freeze | adversary | Must preserve prior queries under iteration | Supporting replay pending |
-| 009a | Pointwise implies FiniteConverse | sketch | Finite.finite_of_pointwise (in Theorem4 namespace), T4-009 | coordinator | Common base, exceptional sets and extremum order checked | Await replay |
+| 009a | Pointwise implies FiniteConverse | sketch | MinimaxTesting.Theorem4.finite_of_pointwise, T4-009 | coordinator | Common base, exceptional sets and extremum order checked | Await replay |
 | 010g | All-centre event follows directly from z > a eventually | sketch | T4-010 | literature | 010d score comparison too weak | Supersede comparison by 010g |
 | 007a,b,d | Conditional slack creation, grid estimate and proposed obstruction | sketch | T4-007 | adversary | No general slack or polynomial grid | Review pending |
 | 007c,e | Redistribution or single bulk anchor | heuristic | T4-007 | adversary | Can move mass to the bulk | Superseded |
-| 008a–i | Alternate guarded label and adaptive argument, see individual labels and revisions | sketch | T4-008 | literature | Type constraints and reserve sites | Keep separate from 010 |
+| 008a | Disjoint point guards | heuristic | T4-008 | literature | Too few points | Superseded |
+| 008b–i | Alternate guarded label and adaptive argument, see individual labels and revisions | sketch | T4-008 | literature | Type constraints and reserve sites | Keep separate from 010 |
 | 013a–e, 014a–e | Corrected argument survives two independent challenges | sketch | T4-013 and T4-014 | scope | Check on zero hits | Use 010g |
 | 017a | Uncountable scalar thinning handles infinite responses | sketch | T4-017 | scope | Extension to adaptive queries pending | 016a audit accepted |
-| 015a–e | Corrected 010b–g meets informal scope | sketch | T4-015 | literature | Leaf comparison replaced | Retain corrected zero-hit argument |
+| 015a–d | Corrected 010b–g meets informal scope | sketch | T4-015 | literature | Leaf comparison replaced | Retain corrected zero-hit argument |
 | 018a | Block rigidity via reciprocal Bernoulli | sketch | T4-018, Block.rigid | literature | Check displacement equality | Replay pending |
 | 019a–b | Existence and probabilities of the two-site guards | sketch | T4-019, Guard.lean | adversary | IVT interval | Replay pending |
 | 020a–b | Eventual row gaps contradict fixed-family preservation | sketch | T4-020, Rows.lean | coordinator | Counts and bounds inspected | Replay pending |
 | 021a | Paired bounded-weight iteration under arbitrary adaptive continuations | sketch | T4-021, Matching.paired | adversary | Still need discrete integral link | Audit and replay pending |
+| 016a | Single extended reply can be fixed on an uncountable subfamily | proved | 3613773, Matching.freeze | adversary | Infinite and degenerate cases checked | Both replays exit 0 |
+| 022a | Signs for up to two rare observations | sketch | T4-022, Signs.comparisons | literature | Positive double needed | Added |
+| 023a | Probability margins from zero, one and selected two-rare events | sketch | T4-023, Margins.separation | scope | Check binomial remainder | Pending |
 
 Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append changes to the history. A refutation is an outcome, and any proof of it is a separate claim subject to the same checks.
 
@@ -97,6 +101,7 @@ Use exactly one of `proved`, `sketch`, `heuristic`, `conjectural`. Append change
 
 | Claim | Lean declaration and type | Revision and commands | Axioms | Lean and Lean4Lean logs | Independent derivation, code and sources | Verdict |
 | --- | --- | --- | --- | --- | --- | --- |
+| 016a | Matching.freeze in Statement.Theorem4.Matching | 3613773, command in log | propext, Classical.choice, Quot.sound | [Both replays](logs/freeze-3613773.log) | [T4-017](attempts/T4-017.md) | proved, scalar step only |
 
 ## Writing and validation
 
@@ -123,3 +128,5 @@ The current stopping point is inspection. No attempt IDs are allocated. During a
 2026-12-22 · Conditional construction and alternate negative route preserved. Two independent reviews identified the issue addressed by 010g. No final claim.
 
 2026-12-22 · Rows, guards, rigidity and paired iteration now have Lean source. No assembled counterexample or manuscript. Check each declaration before promotion.
+
+2026-12-22 · First supporting theorem 016a accepted. This supplies only the scalar step. For 021a take the parameter type to be the interval subtype so every pivot is valid.
