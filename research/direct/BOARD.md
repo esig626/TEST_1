@@ -122,6 +122,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D3-43](attempts/D3-43.md) | D3 | independent integer arithmetic reviewer | 2026-12-22, 1573e6c | Pending | Audit D1-23 after publication and reproduce the exact finite arithmetic checks with independent code and a separate derivation without any sample loops. | independent of coordinator |
 | [D1-24](attempts/D1-24.md) | D1 | coordinator | 2026-12-22, 2c5d760 | Y1–4 sketch | Common gate mark, integer signals and determinant exchanges. No exterior spectral floor. Exact support still exceptional. | D3-44 |
 | [D3-44](attempts/D3-44.md) | D3 | independent span reviewer | 2026-12-22, 046b35e | Pending | Review the integral character lift and span search in D1-24 after publication. Recheck one-law primitives, ties, retrieval, dimensions, external work and scope. | independent of coordinator |
+| [D3-45](attempts/D3-45.md) | D3 | coordinator | 2026-12-22, c55f09b | Pending | Check the packed-integer countercheck from D3-43 separately, including the exponent inequalities and whether this forces sample enumeration under the V5 mesh. | independent of the arithmetic reviewer |
 
 ## Research avenues
 
