@@ -92,6 +92,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-16](attempts/D1-16.md) | D1 | construction | 2026-12-22, ad96f3e | 16a–d sketch | One-law order-two divergence can realise the simultaneous comparisons. Non-effective access persists. | D3-29 |
 | [D3-28](attempts/D3-28.md) | D3 | independent arithmetic reviewer | 2026-12-22, f78f4d3 | Pending | Reproduce the graph scalar certificates in D3-17 with independently written integer code derived from D2-06 first. Check every certified interval. No graph optimisation verdict. | independent of D2-06 and D3-17 |
 | [D3-29](attempts/D3-29.md) | D3 | independent tail reviewer | 2026-12-22, 277279d | Pending | Check D1-16 and both new counterchecks A8 and 26d. Test the exact cost and nonlinearity boundaries with no new model restrictions. | independent of D1 and D3-26,27 |
+| [D1-17](attempts/D1-17.md) | D1 | construction | 2026-12-22, 1fe81c4 | Pending | Eliminate coarse support enumeration in D1-14 without hiding a product optimiser in the law query. Test adaptive one-letter summaries against 26d and the scale co-occurrence constraint. | pending D3 |
 
 ## Research avenues
 
