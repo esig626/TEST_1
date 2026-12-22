@@ -19,7 +19,7 @@ Use one record for each distinct attempt, including audits and failed approaches
 | D2 | Independently try to disprove existence under the same conditions | Exact negation covering all admissible constructions and the allowed accuracy | Assigned |
 | D3 | Independently audit each claim, including failed routes | Derivation, attempted refutation, literature locations, independent computation where applicable | In progress |
 | D4 | Formalise and verify each surviving proof or disproof | Lean type, dependency audit and both kernel logs | In progress |
-| D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Awaiting verification |
+| D5 | Draft the verified results | Theorem map and numerical evidence where applicable | Verified T2 in preparation |
 | D6 | Referee each preprint in fresh context and repeat verification | Referee reports, coordinator logs and resolved objections | Clean repeats underway |
 | D7 | Independently check for missed avenues and review the final scope | Disposition of every route and a verdict against the full brief | Open |
 
@@ -106,18 +106,21 @@ Keep this list open to new methods for the same mixture. Log every distinct rout
 | Supplied diagnostics | What fails, and what survives common optimisation? | B1–3, C1–2, L1 sketches | [Fixed cells](attempts/D3-02.md), [tangents](attempts/D3-03.md), [sources](attempts/D3-01.md), [second reading](attempts/D3-04.md). No general obstruction. |
 | Outer optimisation | Can orders and weights be rounded without losing endpoint control? | Conditional 03c | [D1-03](attempts/D1-03.md) with the [corrected floor](attempts/D3-22.md). Construction to address exponential weight search and the inner estimates. |
 | Tail access | Can finite one-law tests control rare alignments? | Open | [D1-04](attempts/D1-04.md), [D1-07](attempts/D1-07.md), [D1-09](attempts/D1-09.md). Packed coefficients can still distinguish every histogram by [A4](attempts/D3-18.md). Continue via 12a–d and P3. |
-| Weighted tail profiles | Can an adaptive cover be produced effectively? | Conditional sketches | [D1-12](attempts/D1-12.md), [D3-23](attempts/D3-23.md). A6 challenges the cover itself. Construction to check A6 and [integer dimension reduction](attempts/D1-13.md) in D3-24. |
-| Finite Fourier computation | Can the analytical formula give upper enclosures without visiting sample histograms? | F2 sketch | [D1-11](attempts/D1-11.md), [D3-21](attempts/D3-21.md). Conditional error radius for the bounded part. Coordinator to address boundary support and frequency growth. |
+| Weighted tail profiles | Can an adaptive cover be produced effectively? | Conditional sketches | [D1-12](attempts/D1-12.md), [D3-23](attempts/D3-23.md). A6 challenges the cover itself. [D3-24](attempts/D3-24.md) checks A6 and [integer dimension reduction](attempts/D1-13.md). |
+| Finite Fourier computation | Can the analytical formula give upper enclosures without visiting sample histograms? | F2 sketch | [D1-11](attempts/D1-11.md), [D3-21](attempts/D3-21.md). Conditional error radius for the bounded part. [F3](attempts/D1-15.md) uses positive quantiles for small orders. [A8](attempts/D3-27.md) tests the dependence on input conditioning. |
 | Simultaneous signed tests | Can convex compression preserve the necessary scores? | Restricted sketches | [D1-10](attempts/D1-10.md), [D3-20](attempts/D3-20.md). Raw relative errors can fail. [D2-07](attempts/D2-07.md), [A5](attempts/D3-19.md) and [independent A5 check](attempts/D3-22.md) leave scores at the optimiser open. Test the order and weight choices that survive there. |
+| Common scales | Can polynomially many one-law operations identify the relevant tail behaviour? | Conditional 14a–d, 16a–d sketches | [Coarse types and directions](attempts/D1-14.md), [order-two tests](attempts/D1-16.md), [review](attempts/D3-26.md). Construction to address the histogram scan in [D1-17](attempts/D1-17.md). One-law operation cost remains open. |
 | Bounded inputs | What does a finite moment calculation cost? | Restricted sketches | [D1-06](attempts/D1-06.md), [D1-08](attempts/D1-08.md). Construction to address growing projected rank and the unrestricted class. |
 | Discontinuity | Are the active reverse direction and joint tail information necessary? | J, K, L sketches | [D2-02](attempts/D2-02.md) through [D2-04](attempts/D2-04.md), reproduced scalar checks below. Stronger information survives. |
 | Computability | Can a program solve the problem on arbitrary computable law indices? | N, S conditional sketches | [D2-05](attempts/D2-05.md), [D4-04](attempts/D4-04.md). Formalise the family. Tests and numerical effectiveness are premises, so there is no full negative verdict. |
 | Complexity | Can dense instances encode a graph promise? | G conditional sketches | [D2-06](attempts/D2-06.md), [D3-17](attempts/D3-17.md). Graph promise and deterministic versus randomised hypotheses remain. No absolute lower bound. |
-| Exact linear integral queries | Can adaptive queries detect simultaneous tail changes? | Under investigation | Impossibility agent [D2-08](attempts/D2-08.md). Ensure any obstruction accounts for nonlinear access before judging coverage. |
+| Exact linear integral queries | Can adaptive queries detect simultaneous tail changes? | Q1–4 conditional sketches | [D2-08](attempts/D2-08.md), [D3-25](attempts/D3-25.md) and [D3-26](attempts/D3-26.md). The finite linear transcript excludes neither nonlinear comparisons nor unrestricted pointwise law access. |
 | General admissibility | Do the formal obligations cover all permitted resources? | Open | [D0-01](attempts/D0-01.md), [model](MODEL.md). Scope reviewer approved the logical schema only. |
 | Other approaches | Which methods have been missed? | Independent interim review | [D7-01](attempts/D7-01.md). Signed tests, integer feasibility and graph reductions are active. Commission a fresh review before any closure. |
 
 ## Independent checks and manuscript register
+
+The [coordinator run at 4576695](logs/side-checks-4576695.log) repeats all eight scalar scripts with Python 3.14.10. Each returned 0. They check analytical side conditions only.
 
 Add one row per claim or numerical result. Link referee reports and check logs at the recorded revision. Link all repeat runs and corrections. A manuscript may reference only verified mathematical results or explicitly certified computations.
 
@@ -129,7 +132,7 @@ Add one row per claim or numerical result. Link referee reports and check logs a
 | J1–4 | [D3-06](attempts/D3-06.md) | [Rational](checks/D2-02.py), [integer](checks/D3-06.py) | Pending | Pending | None | — | Scalar checks only |
 | K1–3 | [D3-07](attempts/D3-07.md) | [Original](checks/D2-03.py), [independent](checks/D3-07.py) | Pending | Pending | None | — | Scalar checks only |
 | L1–3 | [D3-09](attempts/D3-09.md) | [Original](checks/D2-04.py), [independent](checks/D3-09.py) | Pending | Pending | None | — | Scalar checks only |
-| G1–4 | [D3-17](attempts/D3-17.md) | [Integer inequalities](checks/D3-17.py) | Pending | Pending | None | — | Conditional only |
+| G1–4 | [D3-17](attempts/D3-17.md) | [Integer inequalities](checks/D3-17.py), [independent](checks/D3-28.py), [audit](attempts/D3-28.md) | Pending | Pending | None | — | Conditional only |
 | S1–3 | [D3-14](attempts/D3-14.md) | No numerical evidence | Statement.Direct.Separation, MinimaxTesting.Direct.Separation.restricted_model at 37968fc | Local build only | None | — | Conditional result |
 
 ## Closure review
