@@ -47,6 +47,11 @@ The first assignment checks the frozen scope. Construction and attempts to refut
 | [T4-014](attempts/T4-014.md) | Do the final constants, adaptive matching and fixed-family embedding work? · T4-010b–f, Target | adversary | 4766f33 | scope | claimed | Pending | Independently seek a counterexample to every step including hidden cost and representation issues. |
 | [T4-015](attempts/T4-015.md) | Are all steps sufficient for the exact Lean type? · T4-010b–f, Target | scope | 4766f33 | literature | claimed | Pending | Check the corrected argument, including singularities, feasible events, and arbitrary universe. |
 | [T4-016](attempts/T4-016.md) | Can one freeze an arbitrary exact adaptive reply by mixing in one pivot? · T4-010b, negation of Target | coordinator | 4766f33 | adversary | under review | Direct Lean passed after insertion fix | Independent review and supporting replay |
+| [T4-017](attempts/T4-017.md) | Does Matching.freeze match arbitrary extended responses without a gap? · T4-016, 010b | adversary | fa409cc | scope | claimed | Pending | Independently check source, including infinite replies. |
+| [T4-018](attempts/T4-018.md) | Can the sharp mass inequality and equality conditions for a labelled block be formalised? · T4-010d, common Q | adversary | fa409cc | literature | claimed | Pending | Prove the block rigidity lemma in Block.lean. |
+| [T4-019](attempts/T4-019.md) | Can one solve the one-leaf equality with the required probabilities and check zero-hit success? · T4-010f–g, common Q | literature | fa409cc | adversary | claimed | Pending | Prove the scalar guard existence and probability bounds in Guard.lean. |
+| [T4-020](attempts/T4-020.md) | Can fixed-family preservation be contradicted by eventual gaps on a single space? · T4-010f, Preserves | scope | fa409cc | coordinator | claimed | Pending | Prove the abstract fixed-row embedding in Rows.lean. |
+| [T4-021](attempts/T4-021.md) | Can the one-step pivot lemma be iterated under arbitrary adaptive continuations with controlled weights? · T4-010b, Plan.within | coordinator | fa409cc | adversary | claimed | Pending | Prove the paired distribution induction in Pivots.lean. |
 
 Use work statuses `claimed`, `active`, `blocked`, `dead end`, `under review` or `closed`. Retain every dead end and explain what it rules out. Work status is independent of the mathematical label.
 
