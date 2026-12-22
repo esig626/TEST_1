@@ -95,6 +95,7 @@ At launch, start D1 and D2 with different agents in parallel. Use D0 to keep the
 | [D1-17](attempts/D1-17.md) | D1 | construction | 2026-12-22, 1fe81c4 | 17a–d sketch | Adaptive scale signatures can cover every support at different scales. Check whether this conflicts with evaluation costs. | D3-30 |
 | [D6-03](attempts/D6-03.md) | D6 | fresh referee | 2026-12-22, c9d0cc3 | Pending | Review the exact published analytical manuscript, its scope, sources, conventions, proof map and primary kernel evidence. Check the two independent repeat records separately. | independent of derivation and initial reviews |
 | [D3-30](attempts/D3-30.md) | D3 | independent profile reviewer | 2026-12-22, 8ffd139 | Pending | Review D1-17 against the permitted computations, handling non-effective scale queries, arbitrary supports and the finite-alphabet counts. Identify which costs remain unpriced. | independent of D1 |
+| [D7-02](attempts/D7-02.md) | D7 | fresh avenues reviewer | 2026-12-22, 78d6540 | Pending | Challenge the current boundary between exact analytical tensorisation and numerical evaluation. Search primary literature for missed routes after D1-17 and D2-08. Identify a plausible next route and state whether the closure criteria are met. | independent of D0–D6 |
 
 ## Research avenues
 
