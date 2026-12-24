@@ -1,0 +1,47 @@
+Started 2026-12-24T06:42:41Z
+bash scripts/verify-exact.sh theorem Statement.Products MinimaxTesting.Exact.Products.q_measurable
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Build completed successfully (5520 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.Products.q_measurable in Statement.Products depends on [propext, Classical.choice, Quot.sound]
+88d495b9b6911cba01b8c01aa1328125297d5580de375de282f05b1ce3cbfc4d  /workspace/scratch/eb75257f0656/helper-b/.lake/exact-replay.eeA8v6X7/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/helper-b/.lake/exact-replay.eeA8v6X7/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 17732 declarations
+/workspace/scratch/eb75257f0656/helper-b/.lake/exact-replay.eeA8v6X7/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checked supporting theorem MinimaxTesting.Exact.Products.q_measurable. This is not a verdict on the target.
+Exit status 0
+Ended 2026-12-24T06:45:38Z

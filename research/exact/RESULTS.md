@@ -30,3 +30,13 @@ C002.2 (proved). [MinimaxTesting.Exact.scalar_series](../../Statement/Scalar.lea
 ## Verified witness
 
 C002.1 (proved). [Statement.Construction](../../Statement/Construction.lean), `MinimaxTesting.Exact.correct : MinimaxTesting.Exact.Realises.{u} MinimaxTesting.Exact.construction`. Source `60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea`. [Independent audit A001.8](attempts/A001.md) and [witness check](logs/witness.log), SHA256 `2bf82b60800f812abb9e28f107b671a0cac591e00828adb82d617edf2b2db61a`. Existence at the frozen verdict type is checked separately.
+
+## Preprint map · Exact tensorisation of Rényi divergence against a mixture of product measures
+
+[PDF](manuscript/Exact_Renyi_Tensorisation.pdf) · [LaTeX](manuscript/Exact_Renyi_Tensorisation.tex) · [individual declarations, exact source types and replay logs](reviews/ProofChecks.md) · [independent review of the mathematics](attempts/A001.md) · [literature comparison](attempts/L001.md)
+
+| Preprint and location | Claim and label | Exact Lean declaration and type | Module and proof revision | Axioms | SHA256 and both kernel logs | Independent audit |
+| --- | --- | --- | --- | --- | --- | --- |
+| Theorem 1, equations (1) to (4), including the order two specialisation in the proof | C002.1, proved | `MinimaxTesting.Exact.correct : MinimaxTesting.Exact.Realises.{u} MinimaxTesting.Exact.construction` | [Statement.Construction, 60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea](https://github.com/esig626/TEST_1/blob/60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea/Statement/Construction.lean) | propext, Classical.choice, Quot.sound | [2bf82b60800f812abb9e28f107b671a0cac591e00828adb82d617edf2b2db61a](logs/witness.log) | [A001.4 to A001.8](attempts/A001.md) |
+
+Theorem 1 is the sole labelled mathematical result. Definitions (1) and (2) use `Expan.recipe`, `Expan.entry`, `Expan.scalar` and `binCoeff`. The finite identity (3) is `Expan.eval`. The integral representation (4) is the local equality `hz` with `hpoint` and `hg` in `correct`. Nonnegativity of each group is `hg0` there. The endpoint is `scalar_series`, and the independent definition of divergence is connected by `density_formula`. The order two identity uses `Expan.benchmark` with the coefficient supplied by `scalar_series`. These statements are all in the witness export. Links to separate checks are in the individual index. There are no computations, other theorems, propositions, lemmas or corollaries in the preprint.

@@ -1,0 +1,47 @@
+Started 2026-12-24T06:42:07Z
+bash scripts/verify-exact.sh theorem Statement.Expansion MinimaxTesting.Exact.Expan.benchmark
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+c2eeb9a2dacceb195f8a37c493c05c65c737c840f2d75715071bc6b95b1205b2
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Build completed successfully (5518 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.Expan.benchmark in Statement.Expansion depends on [propext, Classical.choice, Quot.sound]
+a843f0d8870888b181e6e2d65d6fc19122d2bd8f190106e14edd59fcaae7efad  /workspace/scratch/eb75257f0656/formal-check/.lake/exact-replay.oaa3MmZB/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/formal-check/.lake/exact-replay.oaa3MmZB/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 25006 declarations
+/workspace/scratch/eb75257f0656/formal-check/.lake/exact-replay.oaa3MmZB/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checked supporting theorem MinimaxTesting.Exact.Expan.benchmark. This is not a verdict on the target.
+Exit status 0
+Ended 2026-12-24T06:44:55Z

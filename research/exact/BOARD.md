@@ -119,3 +119,15 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 | 2026-12-24 06:43 UTC | [V001](attempts/V001.md) | coordinator | The clean checkout reproduces the submitted theorem and the branch preserves every frozen input. | conjectural | reserved | 9d4eeac46c94 | fresh referee · Repeat the statement, mapped result and verdict checks independently at the proof revision. Check the final manuscript and disposition of every approach. |
 
 2026-12-24 06:43 UTC · C002.1 (proved) for the named witness MinimaxTesting.Exact.correct at 60d810fe5720. [Witness output](logs/witness.log) and [independent audit](attempts/A001.md). Separate claim C002.3 (sketch), MinimaxTesting.Exact.resolution of the exact Target, is in positive mode. Remaining supporting checks, fresh reproduction and manuscript review still block closure.
+
+## Reservations · 2026-12-24 06:46 UTC
+
+Research open. Stage 2 authorised. Earlier entries record the state at their original revision.
+
+| UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:46 UTC | [R001](attempts/R001.md) | referee | The preprint accurately states and proves the frozen identity, uses permitted dependencies and reports attribution and verification accurately. | conjectural | reserved | 4c4bfa583ff1 | coordinator · Review the frozen definitions, manuscript, result map, proof, citations and avenues independently. Record boundary tests, any objections and their disposition. |
+
+2026-12-24 06:46 UTC · C001.4 (proved). [Benchmark](logs/exp_benchmark.log) and [entry comparison](logs/entry_two.log) succeeded, with C002.2 and audit A001.4. K001 is complete. W001.1 (sketch) is ready for review. The sole theorem in the preprint is mapped to the verified named witness. R001 is reserved for the fresh referee. Positive mode, further individual checks, a fresh statement and verdict reproduction are still pending.
+
+2026-12-24 06:47 UTC · C002.3 (sketch) first positive run interrupted with exit 137 before export finished. [Full log](logs/positive_interrupted.log). Retry with fewer simultaneous processes. No negative conclusion follows.

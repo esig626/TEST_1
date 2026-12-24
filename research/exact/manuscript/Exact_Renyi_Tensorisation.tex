@@ -1,0 +1,205 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=26mm,top=24mm,bottom=25mm]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Exact tensorisation of Renyi divergence against a mixture of product measures}}
+\newcommand{\dd}{\,d}
+\newcommand{\X}{\mathcal X}
+\newcommand{\la}{\lambda}
+\newcommand{\Rn}{R_c^{\otimes n}}
+\newcommand{\mn}{\mu^{\otimes n}}
+\newcommand{\rev}{60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea}
+\newcommand{\repo}{https://github.com/esig626/TEST_1}
+\theoremstyle{definition}
+\newtheorem{theorem}{Theorem}
+\setlength{\parindent}{1.2em}
+\setlength{\parskip}{2pt}
+\pagestyle{plain}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Exact tensorisation of R\'enyi divergence\\[3pt]
+against a mixture of product measures\par}
+\medskip
+{\small 24 December 2026}
+\end{center}
+
+\begin{abstract}
+A mixture of product measures uses the same component throughout a sample.
+For every real order $\la>1$ we express the divergence from a product
+measure to this mixture as a series in which the sample size occurs only
+as a power of integrals over one observation. The key is to divide each
+density by the pointwise maximum before expanding the denominator.
+Every complete group is nonnegative. The series includes infinite divergence
+and recovers the supplied order two identity group by group.
+\end{abstract}
+
+\section{The identity}
+Let $R_1,\ldots,R_M$ be probability measures on a measurable space
+$(\X,\mathcal F)$, where $M\ge2$. Write $[M]=\{1,\ldots,M\}$.
+For $n\ge1$, $c\in[M]$ and $w_j\ge0$ with $\sum_jw_j=1$, put
+$$
+ P_n=\Rn,\qquad Q_n=\sum_{j=1}^M w_jR_j^{\otimes n}.
+$$
+For $\la>1$ use $D_\la(P\Vert Q)=(\la-1)^{-1}\log\int(dP/dQ)^\la\dd Q$
+when $P\ll Q$ and $+\infty$ otherwise, with $\log(+\infty)=+\infty$.
+
+Choose any common $\sigma$ finite dominating measure $\mu$ and any finite
+nonnegative measurable versions $r_j=dR_j/d\mu$. Define
+$$
+ h(x)=\max_j r_j(x),\qquad
+ u_j(x)=\begin{cases}r_j(x)/h(x)&h(x)>0,\\0&h(x)=0,\end{cases}
+ \qquad b_k=\frac{1}{k!}\prod_{t=0}^{k-1}(\la-1+t).
+$$
+For an ordered tuple $J=(j_1,\ldots,j_\ell)\in[M]^\ell$ set
+$$
+ w_J=\prod_{t=1}^{\ell} w_{j_t}, \qquad
+ I_J=\int_\X h(x)u_c(x)^\la \prod_{t=1}^{\ell}u_{j_t}(x)\dd\mu(x).
+$$
+There is one empty tuple, and empty products equal one.
+
+\begin{theorem}[Exact tensorisation, proved]\label{thm:main}
+For every such choice and every real $\la>1$, define the finite group
+\begin{equation}\label{eq:group}
+ G_k=b_k\sum_{\ell=0}^{k}(-1)^\ell\binom{k}{\ell}
+             \sum_{J\in[M]^\ell} w_J\, I_J^{\,n}.
+\end{equation}
+All the integrands defining $I_J$ are integrable. Each $G_k$ is
+nonnegative, and the sum $Z=\sum_{k=0}^\infty G_k$ belongs to $[1,+\infty]$.
+Then
+\begin{equation}\label{eq:main}
+ \boxed{\displaystyle D_\la(P_n\Vert Q_n)
+       =\frac{1}{\la-1}\log\!\left(\sum_{k=0}^\infty G_k\right).}
+\end{equation}
+At $\la=2$ every $G_k$ equals the corresponding bracket in
+\cite[Lemma 1, equation (1)]{supplied}. The summation convention is to
+evaluate each complete group before summing over $k$.
+\end{theorem}
+
+\newpage
+\section{Proof}
+\begin{proof}[Proof of Theorem \ref{thm:main}]
+Since $0\le u_j\le1$, the integrand of $I_J$ is bounded by
+$h u_c=r_c$ and is nonnegative and measurable. This proves integrability
+even for tuples whose coefficient vanishes.
+
+\medskip\noindent\textit{A finite group.}
+For the proof only, on $\X^n$ put
+$$
+ H=\prod_{i=1}^n h(x_i),\qquad
+ U_j=\prod_{i=1}^n u_j(x_i),\qquad
+ Y=\sum_j w_j U_j,\qquad A=H U_c^\la .
+$$
+The densities of $P_n$ and $Q_n$ relative to $\mn$ are respectively
+$p=H U_c$ and $q=H Y$. Indeed $H U_j=\prod_i r_j(x_i)$, including at
+$H=0$. Integrating this product on measurable rectangles gives the
+values of $R_j^{\otimes n}$ there, which determine the probability measure.
+Taking the weighted sum gives the stated $q$. In particular $0\le Y\le1$.
+
+Product integration yields $I_J^n=\int A\prod_{t=1}^{\ell}U_{j_t}\dd\mn$.
+The sum over tuples of length $\ell$ therefore gives $\int A Y^\ell\dd\mn$
+after multiplication by their respective weights. The finite binomial
+theorem now gives
+\begin{equation}\label{eq:whole}
+ G_k=\int_{\X^n} b_k A(1-Y)^k\dd\mn .
+\end{equation}
+Here $0^0=1$ for natural powers. Every group is nonnegative and finite,
+since $A\le p$ and $b_k$ is finite. All signed sums so far are finite.
+
+\medskip\noindent\textit{The endpoint of the series.}
+For $0<y\le1$ the binomial expansion \cite[4.6.7]{dlmf} gives
+$$
+ \sum_{k=0}^\infty b_k(1-y)^k=y^{1-\la}.
+$$
+Each term is at most $b_k$. Thus $\sum_k b_k\ge y^{1-\la}$ for every
+$y>0$ up to one. Letting $y$ decrease to zero gives $\sum_k b_k=+\infty$.
+The same formula therefore holds at zero with the extended power
+$0^{1-\la}=+\infty$.
+
+\medskip\noindent\textit{Summing the groups.}
+Use $0\cdot(+\infty)=0$ for nonnegative extended quantities. Pointwise,
+$$
+ \sum_{k=0}^{\infty} b_k A(1-Y)^k
+   =A Y^{1-\la}=p^\la q^{1-\la}.
+$$
+For $H>0$ the last equality follows by combining the powers of $H$.
+When $H=0$ both sides vanish. The value is infinite at $q=0<p$ and
+zero at $p=q=0$. By monotone convergence applied to \eqref{eq:whole},
+\begin{equation}\label{eq:Z}
+ Z=\int_{\X^n}p^\la q^{1-\la}\dd\mn .
+\end{equation}
+Thus the ordered partial sums of the real groups converge in the
+extended reals, even when the integral diverges. This argument never
+interchanges two infinite sums of signed entries.
+
+\newpage
+\noindent\textit{Identification of the divergence.}
+If $P_n\ll Q_n$, write $L=dP_n/dQ_n$. The identity $p=Lq$ holds
+$\mn$ almost everywhere by uniqueness of densities. On $q>0$ the
+integrand of \eqref{eq:Z} becomes $qL^\la$, and both expressions
+vanish almost everywhere on $q=0$. Consequently
+$$
+ Z=\int L^\la\dd Q_n,\qquad
+ 1=\int L\dd Q_n\le Z^{1/\la}
+$$
+by H\"older's inequality, including the case $Z=+\infty$.
+If $P_n\not\ll Q_n$, a measurable set of positive $P_n$ mass and zero
+$Q_n$ mass contains a subset of positive $\mn$ measure on which $q=0<p$.
+Equation \eqref{eq:Z} then gives $Z=+\infty$. Both cases give
+\eqref{eq:main}.
+
+\medskip\noindent\textit{Recovery at order two.}
+When $\la=2$, $b_k=1$ for every $k$. For $h>0$ the integrand of $I_J$
+becomes
+$$
+ h u_c^2\prod_{t=1}^{\ell}u_{j_t}
+ =\frac{r_c^2\prod_{t=1}^{\ell}r_{j_t}}{h^{\ell+1}} .
+$$
+At $h=0$ it vanishes. This also gives the prescribed empty tuple term
+and proves equality of the complete brackets.
+\end{proof}
+
+\section{Relation to earlier formulas}
+The order two formula \cite{supplied} supplies the normalisation and
+grouping. The extension uses the general binomial coefficients and
+replaces the square of the distinguished ratio by its real power.
+The additivity theorem of van Erven and Harremo\"es
+\cite[Theorem 28]{vEH} treats two product laws. Nielsen and Hadjeres
+\cite[Theorem 1]{NH} expand integer powers of a mixture in their analysis
+of power chi quantities for affine exponential families. In the sampled
+Gaussian model, Mironov, Talwar and Zhang \cite[Sections 3.1 and 3.3]{MTZ}
+compare the moment with the mixture in the denominator to the reverse
+moment and expand the latter. Here the binomial argument is $1-Y$,
+and the separate factor $A$ retains the distinguished density.
+No priority claim is intended.
+
+\smallskip\noindent\textbf{Formal proof.}
+Theorem \ref{thm:main} uses
+\href{\repo/blob/\rev/Statement/Construction.lean}{\texttt{MinimaxTesting.Exact.correct}}
+at revision \texttt{60d810fe5720}. Its recipe enumerates the finite
+disjoint union of the tuple sets in \eqref{eq:group}. Any ordering within
+the group gives the same sum. The
+\href{\repo/blob/research/exact-renyi-all-orders/research/exact/RESULTS.md}{result map}
+links the declarations and verification records.
+
+\begingroup\small
+\begin{thebibliography}{5}
+\setlength{\itemsep}{1pt}
+\bibitem{supplied} \emph{Exact tensorisation of the R\'enyi mixture converse at order two}.
+Supplied manuscript, Lemma 1, equation (1). \href{\repo/blob/\rev/research/exact/QUESTION.md}{Source identification and group formula}.
+\bibitem{dlmf} NIST Digital Library of Mathematical Functions.
+\href{https://dlmf.nist.gov/4.6.E7}{Section 4.6(ii), Binomial expansion}.
+\bibitem{vEH} T. van Erven and P. Harremo\"es.
+\href{https://arxiv.org/abs/1206.2459}{R\'enyi divergence and Kullback--Leibler divergence}.
+\emph{IEEE Transactions on Information Theory} 60 (2014), 3797--3820.
+\bibitem{NH} F. Nielsen and G. Hadjeres.
+\href{https://arxiv.org/abs/1903.05818}{On power chi expansions of $f$ divergences}.
+arXiv:1903.05818 (2019).
+\bibitem{MTZ} I. Mironov, K. Talwar and L. Zhang.
+\href{https://arxiv.org/abs/1908.10530}{R\'enyi differential privacy of the sampled Gaussian mechanism}.
+arXiv:1908.10530 (2019).
+\end{thebibliography}
+\endgroup
+\end{document}
