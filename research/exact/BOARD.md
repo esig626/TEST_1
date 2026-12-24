@@ -35,3 +35,15 @@ Fourier methods are excluded by the research scope. This exclusion is not an imp
 ## Handover
 
 The branch is prepared for the coordinator to check the pinned inputs, replay the statement, reserve independent C, I and S attempts and start the authorised run. Append handovers here with the current revision, state of the checks, outstanding gaps and exact next tasks.
+
+## Reservations · 2026-12-24 06:27 UTC
+
+Research open. Stage 2 authorised. Earlier entries record the state at their original revision.
+
+| UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:27 UTC | [C001](attempts/C001.md) | construction | The normalised real binomial recipe satisfies Realises for all orders. | conjectural | reserved | b1ab911c29a3 | audit · Give the formula and Lean finite group, admissibility and order two proofs in Statement/Expansion.lean. Coordinate with C002. |
+| 2026-12-24 06:27 UTC | [I001](attempts/I001.md) | obstruction | Impossible via indistinguishable inputs for any countable list of kernels. | conjectural | reserved | b1ab911c29a3 | audit · Test separation for the full class including singular inputs and varying sample size. Record the obstruction or precise failure. |
+| 2026-12-24 06:27 UTC | [S001](attempts/S001.md) | audit | The formal quantifiers and definitions match the intended scope subject to an explicitness and methods review. | conjectural | reserved | b1ab911c29a3 | coordinator · Independently map each quantifier and definition to the question. |
+| 2026-12-24 06:27 UTC | [A001](attempts/A001.md) | audit | Candidate arguments withstand independent derivation and adverse inputs. | conjectural | reserved | b1ab911c29a3 | coordinator · Rederive first, then compare with C001, C002 and I001. Record objections and counterexamples. |
+| 2026-12-24 06:27 UTC | [C002](attempts/C002.md) | coordinator | The real coefficient series has the required extended limit including zero denominator and yields the required integral after summation. | conjectural | reserved | b1ab911c29a3 | audit · Prove the scalar identity, convergence, and assembly in Lean using C001 and the density change of measure. |
