@@ -106,3 +106,5 @@ The [independent audit](attempts/A001.md) at 60d810fe5720 found no outstanding m
 | A001.4 to A001.9 | sketch | reviewed | Independent source and method review, including I001 disposition. No mathematical objection remains. |
 | L001.1, L001.2 | sketch | reviewed | Search limitations recorded, avoid an unqualified originality claim. |
 | C002.1 | sketch | awaiting both verdicts | Check witness and positive modes from 60d810fe5720. Keep the overall question open. |
+
+2026-12-24 06:40 UTC · C002.2 (proved) after K001 and A001.6. The coordinator checked the order two bracket against the original supplied source. C001.4 (sketch) awaits its separate benchmark check. Follow [individual checks](reviews/ProofChecks.md) for each submitted declaration. The named witness passed the exact type and axiom audit and is awaiting the kernel verdicts. The project remains open.

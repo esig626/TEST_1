@@ -1,0 +1,54 @@
+Started 2026-12-24T06:33:30Z
+bash scripts/verify-exact.sh theorem Statement.Scalar MinimaxTesting.Exact.scalar_series
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+c2eeb9a2dacceb195f8a37c493c05c65c737c840f2d75715071bc6b95b1205b2
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 2707 file(s)
+✔ [5887/5892] Built Statement (2.4s)
+✔ [5889/5892] Built Statement.Exact (1.7s)
+✔ [5891/5892] Built Statement.Scalar (1.8s)
+Build completed successfully (5892 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.scalar_series in Statement.Scalar depends on [propext, Classical.choice, Quot.sound]
+4046701c510c05063a916be1db79a907c83fc0b426313f8fcebbfe9760ce9490  /workspace/scratch/eb75257f0656/formal-check/.lake/exact-replay.MtPitPsE/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/formal-check/.lake/exact-replay.MtPitPsE/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 46910 declarations
+/workspace/scratch/eb75257f0656/formal-check/.lake/exact-replay.MtPitPsE/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checked supporting theorem MinimaxTesting.Exact.scalar_series. This is not a verdict on the target.
+Exit status 0
+Ended 2026-12-24T06:39:09Z
