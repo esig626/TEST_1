@@ -82,3 +82,15 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 | 2026-12-24 06:33 UTC | [K001](attempts/K001.md) | formal | The submitted C001 and C002 proofs pass the required transitive audit and independent replay. | conjectural | reserved | e515610ca64c | coordinator · Verify the supporting declarations individually in clean detached worktrees and record all outputs. |
 
 2026-12-24 06:33 UTC · F001.1 and C002.2 (sketch) submitted in Statement/Density.lean and Statement/Scalar.lean. Finite expansion C001.1 (sketch) at e515610ca64c. Supporting checks have begun. The claim of a complete witness C002.1 remains conjectural pending assembly.
+
+## 2026-12-24 06:35 UTC · Full candidate submitted
+
+C003.1 and C002.1 (sketch). Product densities, weight normalisation and pointwise comparison are in Statement/Products.lean and Statement/Construction.lean. The exact declarations are MinimaxTesting.Exact.construction, MinimaxTesting.Exact.correct and MinimaxTesting.Exact.resolution. Lean build succeeded. The formal verdict, auditor assessment, mapped results and fresh validation remain open. Do not close I001 on the strength of a build.
+
+## Reservations · 2026-12-24 06:35 UTC
+
+Research open. Stage 2 authorised. Earlier entries record the state at their original revision.
+
+| UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:35 UTC | [K002](attempts/K002.md) | coordinator | The named witness, frozen target and all supporting results pass the specified checks. | conjectural | reserved | c2eeb9a2dacc | audit · Reproduce checks in detached worktrees, record all logs, investigate discrepancies and submit to independent review. |
