@@ -72,3 +72,13 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 | 2026-12-24 06:30 UTC | [C003](attempts/C003.md) | coordinator | The product and mixture have the respective real product and weighted sum densities against the product reference. | conjectural | reserved | d300f77c761b | audit · Prove the measure identities in Lean and relate the normalised integrand to F001 without assuming positivity. |
 
 2026-12-24 06:31 UTC · C003.1 (conjectural), construction now owns the real density identities for product and mixture via measurable rectangles in Statement/Products.lean. Coordinator retains rescaling and assembly. C001.1 (sketch), finite expansion submitted for independent review. Audit to check integrability and the finite indexing as well as the complete order two groups.
+
+## Reservations · 2026-12-24 06:33 UTC
+
+Research open. Stage 2 authorised. Earlier entries record the state at their original revision.
+
+| UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:33 UTC | [K001](attempts/K001.md) | formal | The submitted C001 and C002 proofs pass the required transitive audit and independent replay. | conjectural | reserved | e515610ca64c | coordinator · Verify the supporting declarations individually in clean detached worktrees and record all outputs. |
+
+2026-12-24 06:33 UTC · F001.1 and C002.2 (sketch) submitted in Statement/Density.lean and Statement/Scalar.lean. Finite expansion C001.1 (sketch) at e515610ca64c. Supporting checks have begun. The claim of a complete witness C002.1 remains conjectural pending assembly.
