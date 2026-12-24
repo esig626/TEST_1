@@ -94,3 +94,15 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 | UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-24 06:35 UTC | [K002](attempts/K002.md) | coordinator | The named witness, frozen target and all supporting results pass the specified checks. | conjectural | reserved | c2eeb9a2dacc | audit · Reproduce checks in detached worktrees, record all logs, investigate discrepancies and submit to independent review. |
+
+## 2026-12-24 06:38 UTC · Audit and initial proof checks
+
+The [independent audit](attempts/A001.md) at 60d810fe5720 found no outstanding mathematical objection. I checked its derivation with the finite reference hμ against the raw densities in the proof. The factor H is restored exactly once, including zero, and the integer powers are taken only after integrating a single observation. The singleton cancellation test, support loss on mixed pairs, and the countable example with infinite moment all behave as claimed. The [literature comparison](attempts/L001.md) distinguishes earlier mixture expansions, reciprocal moments and the reversed orientation. No priority claim is made.
+
+| ID | Label | State | Evidence and next action |
+| --- | --- | --- | --- |
+| F001.1 | proved | supporting result | [Independent proof check](logs/density_formula.log), [audit A001.7](attempts/A001.md). Fresh reproduction pending. |
+| C001.3 | sketch | partly replayed | [Finite evaluation](logs/exp_eval.log), further individual checks in progress |
+| A001.4 to A001.9 | sketch | reviewed | Independent source and method review, including I001 disposition. No mathematical objection remains. |
+| L001.1, L001.2 | sketch | reviewed | Search limitations recorded, avoid an unqualified originality claim. |
+| C002.1 | sketch | awaiting both verdicts | Check witness and positive modes from 60d810fe5720. Keep the overall question open. |

@@ -18,3 +18,7 @@ There are no verified results yet. The freeze checks concern propositions alone.
 | --- | --- | --- | --- | --- | --- |
 
 No manuscript claim may outrun its evidence. Record the exact extent of any impossibility result. No final ruling is possible without a complete result, independent review, proof replay and a documented disposition of every outstanding avenue.
+
+## Supporting check at 2026-12-24 06:38 UTC
+
+F001.1 (proved). [MinimaxTesting.Exact.density_formula](../../Statement/Density.lean) gives the extended density integral, its lower bound one and equality with the frozen divergence for probability measures represented by the stated real functions. Source revision `c2eeb9a2dacceb195f8a37c493c05c65c737c840f2d75715071bc6b95b1205b2`. [Audit A001.7](attempts/A001.md) and [axioms, digest and replays](logs/density_formula.log). No manuscript or final verdict recorded at this stage.

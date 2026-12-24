@@ -1,0 +1,54 @@
+Started 2026-12-24T06:36:20Z
+bash scripts/verify-exact.sh theorem Statement.Expansion MinimaxTesting.Exact.Expan.high_nonneg
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 2707 file(s)
+✔ [5513/5518] Built Statement (2.1s)
+✔ [5515/5518] Built Statement.Exact (1.0s)
+✔ [5517/5518] Built Statement.Expansion (2.1s)
+Build completed successfully (5518 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.Expan.high_nonneg in Statement.Expansion depends on [propext, Classical.choice, Quot.sound]
+d9281425fbe9df2c6f96583a6c7fe72088cb5ea5f7bae6d9ba2a6d27775c99a4  /workspace/scratch/eb75257f0656/helper-a/.lake/exact-replay.8T37SnWm/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/helper-a/.lake/exact-replay.8T37SnWm/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 7547 declarations
+/workspace/scratch/eb75257f0656/helper-a/.lake/exact-replay.8T37SnWm/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checked supporting theorem MinimaxTesting.Exact.Expan.high_nonneg. This is not a verdict on the target.
+Exit status 0
+Ended 2026-12-24T06:37:29Z
