@@ -56,3 +56,7 @@ C002.3 (proved). [Statement.Construction](https://github.com/esig626/TEST_1/blob
 | Preprint revision | Fresh context referee | Objections and corrections | Coordinator | Remaining validation |
 | --- | --- | --- | --- | --- |
 | [e54ba7b6661bbba02ac19062af0b9aa3c4faefa05e785a119a302b6f9c6ffa9b](https://github.com/esig626/TEST_1/tree/e54ba7b6661bbba02ac19062af0b9aa3c4faefa05e785a119a302b6f9c6ffa9b/research/exact/manuscript) | [R001](attempts/R001.md), accepted | Two editorial points in this register resolved at 659ef5d9ea1d. No preprint change. | [V001](attempts/V001.md) | Finish individual checks, clean reproductions and referee log review. |
+
+### Supporting verification · 2026-12-24 06:56 UTC
+
+All 29 supporting declarations and both exact declarations passed individual checks. The [declaration index](reviews/ProofChecks.md) gives a source link to the type, revision, axioms, digest and log for each. [Reproduction commands](reviews/Reproduction.md) use the protected scripts unchanged. The [full record](attempts/K002.md) preserves the first interrupted positive run and the successful retry.
