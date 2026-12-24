@@ -1,5 +1,9 @@
 # Shared board · Exact Rényi tensorisation
 
+See the [current research record](#current-research-record) and [proof index](reviews/ProofChecks.md). The opening entry below is retained as the historical record of the freeze.
+
+## Stage 1 record · 24 December 2026
+
 [Question](QUESTION.md) · [Protocol](../../AGENTS.md) · [Attempt template](attempts/TEMPLATE.md) · [Checks](VERIFY.md) · [Result map](RESULTS.md)
 
 **Open. Stage 1 only.** No attempt claimed, no proof or disproof submitted, no manuscript drafted. The [frozen revision](https://github.com/esig626/TEST_1/commit/3690fdd415084fe62127b54ecb93b8ee35610d9fb22b29faf88501bb6f865f76) is the reference for every entry.
@@ -131,3 +135,7 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 2026-12-24 06:46 UTC · C001.4 (proved). [Benchmark](logs/exp_benchmark.log) and [entry comparison](logs/entry_two.log) succeeded, with C002.2 and audit A001.4. K001 is complete. W001.1 (sketch) is ready for review. The sole theorem in the preprint is mapped to the verified named witness. R001 is reserved for the fresh referee. Positive mode, further individual checks, a fresh statement and verdict reproduction are still pending.
 
 2026-12-24 06:47 UTC · C002.3 (sketch) first positive run interrupted with exit 137 before export finished. [Full log](logs/positive_interrupted.log). Retry with fewer simultaneous processes. No negative conclusion follows.
+
+## Current research record
+
+2026-12-24 06:50 UTC · V001.1 (sketch). Fresh statement check passed at 60d810fe5720 with the original digest. R001 requested a date for the historical result status and correction of the description of equation (2). See the [dated clarification](RESULTS.md#validation-record). No manuscript change. The positive retry, five individual supporting checks and final reproduction are pending. See [individual proof checks](reviews/ProofChecks.md). The temporary scheduler now allows a single large export alongside at most two smaller drivers.

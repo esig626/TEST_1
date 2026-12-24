@@ -1,5 +1,9 @@
 # Verified results and manuscript register
 
+See the [preprint map](#preprint-map--exact-tensorisation-of-rényi-divergence-against-a-mixture-of-product-measures), [individual proof checks](reviews/ProofChecks.md) and [latest validation entries](#validation-record). The opening entry below is retained as the historical record of the freeze.
+
+## Stage 1 record · 24 December 2026
+
 There are no verified results yet. The freeze checks concern propositions alone. Preserve superseded rows and record the cause of any retraction.
 
 ## Mathematical results
@@ -40,3 +44,7 @@ C002.1 (proved). [Statement.Construction](../../Statement/Construction.lean), `M
 | Theorem 1, equations (1) to (4), including the order two specialisation in the proof | C002.1, proved | `MinimaxTesting.Exact.correct : MinimaxTesting.Exact.Realises.{u} MinimaxTesting.Exact.construction` | [Statement.Construction, 60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea](https://github.com/esig626/TEST_1/blob/60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea/Statement/Construction.lean) | propext, Classical.choice, Quot.sound | [2bf82b60800f812abb9e28f107b671a0cac591e00828adb82d617edf2b2db61a](logs/witness.log) | [A001.4 to A001.8](attempts/A001.md) |
 
 Theorem 1 is the sole labelled mathematical result. Definitions (1) and (2) use `Expan.recipe`, `Expan.entry`, `Expan.scalar` and `binCoeff`. The finite identity (3) is `Expan.eval`. The integral representation (4) is the local equality `hz` with `hpoint` and `hg` in `correct`. Nonnegativity of each group is `hg0` there. The endpoint is `scalar_series`, and the independent definition of divergence is connected by `density_formula`. The order two identity uses `Expan.benchmark` with the coefficient supplied by `scalar_series`. These statements are all in the witness export. Links to separate checks are in the individual index. There are no computations, other theorems, propositions, lemmas or corollaries in the preprint.
+
+## Validation record
+
+**2026-12-24 06:50 UTC · Editorial clarification following R001.** The opening record describes the freeze. For the map of [the preprint at e54ba7b6661b](https://github.com/esig626/TEST_1/tree/e54ba7b6661bbba02ac19062af0b9aa3c4faefa05e785a119a302b6f9c6ffa9b/research/exact/manuscript), equation (1) defines the group and equation (2) states the divergence identity. Read the phrase “Definitions (1) and (2)” in the original map accordingly. The mathematical statement, source and PDF are unchanged. [Fresh statement check](logs/fresh_statement.log) at 60d810fe5720 repeated the original digest and 24,999 declarations.
