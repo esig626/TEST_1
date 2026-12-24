@@ -1,3 +1,5 @@
+> **24 December 2026 · Proved for every real order above one.** The named [construction](Statement/Construction.lean) and the frozen positive target passed both kernels and independent clean reproduction. The [referee](research/exact/attempts/R001.md) accepted the [preprint](research/exact/manuscript/Exact_Renyi_Tensorisation.pdf). See the [result map](research/exact/RESULTS.md), [paired checks](research/exact/reviews/ProofChecks.md) and [reproduction commands](research/exact/reviews/Reproduction.md). The original Stage 1 description and launch instructions below are preserved as a historical record.
+
 # Exact Rényi tensorisation for every real order above one
 
 [Question](research/exact/QUESTION.md) · [Frozen Lean 4 statement](https://github.com/esig626/TEST_1/blob/3690fdd415084fe62127b54ecb93b8ee35610d9fb22b29faf88501bb6f865f76/Statement/Exact.lean) · [Agent instructions](AGENTS.md) · [Board](research/exact/BOARD.md) · [Verification](research/exact/VERIFY.md)

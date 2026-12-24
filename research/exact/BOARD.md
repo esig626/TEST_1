@@ -1,5 +1,7 @@
 # Shared board · Exact Rényi tensorisation
 
+**Closed · constructive resolution proved · 24 December 2026.** [Final disposition](#current-research-record) · [Preprint](manuscript/Exact_Renyi_Tensorisation.pdf) · [All kernel checks](reviews/ProofChecks.md)
+
 See the [current research record](#current-research-record) and [proof index](reviews/ProofChecks.md). The opening entry below is retained as the historical record of the freeze.
 
 ## Stage 1 record · 24 December 2026
@@ -149,3 +151,18 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 2026-12-24 07:16 UTC · V001.1 (sketch) 28 pairs of repeated checks agree including the witness and frozen positive verdict. The three final fresh supporting checks and the referee's log review remain. The proof and preprint files are unchanged.
 
 2026-12-24 07:19 UTC · V001.1 (proved) all 31 checks reproduced with matching export digests plus the original statement in new clones. See [coordinator assessment and disposition of all attempts](attempts/V001.md) and [paired checks](reviews/ProofChecks.md). Await independent final review of the complete evidence.
+
+### 2026-12-24 07:22 UTC · Closed with a constructive resolution
+
+**Proved.** The named recipe `MinimaxTesting.Exact.construction` satisfies the full `Realises` contract by `MinimaxTesting.Exact.correct`. The declaration `MinimaxTesting.Exact.resolution` proves the frozen `MinimaxTesting.Exact.Target` at an arbitrary universe. The [proof revision](https://github.com/esig626/TEST_1/commit/60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea) descends from the freeze with all protected paths unchanged.
+
+| Work | Resolution | Evidence |
+| --- | --- | --- |
+| C001, C002, C003, F001 | Proved. Finite groups, all real orders, endpoint, arbitrary density versions, mixture, singularity and infinite integrals. | [Theorem 1](manuscript/Exact_Renyi_Tensorisation.pdf), [Lean implementation](../../Statement/Construction.lean) |
+| I001 | Superseded. The collision premise failed. I001.2 and I001.3 remain diagnostic sketches. No negative verdict is claimed. | [Attempt](attempts/I001.md), [independent comparison](attempts/A001.md) |
+| S001, A001 | Independent scope, method and proof checks accepted. | [Formal scope](attempts/S001.md), [mathematical audit](attempts/A001.md) |
+| K001, K002, V001 | All declarations checked twice, statement reproduced separately. The earlier interruption was resolved without changing any proof or check. | [Paired index](reviews/ProofChecks.md), [reproduction](reviews/Reproduction.md), [clean clones](attempts/V001.md) |
+| L001, W001 | Attribution reviewed. No priority claim and no numerical claims. | [Literature](attempts/L001.md), [result map](RESULTS.md), [LaTeX](manuscript/Exact_Renyi_Tensorisation.tex) |
+| R001 | Fresh referee accepted the manuscript, resolved the two register comments and confirmed every final check and avenue. | [Final report](attempts/R001.md) |
+
+The coordinator and referee have accounted for every reservation. All six stages are complete. No open objection remains. Earlier status entries below the opening notice are historical.

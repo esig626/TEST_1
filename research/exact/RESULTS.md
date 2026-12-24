@@ -1,5 +1,7 @@
 # Verified results and manuscript register
 
+**Closed · constructive resolution proved · 24 December 2026.** [Final review](#validation-record) · [Preprint](manuscript/Exact_Renyi_Tensorisation.pdf) · [All kernel checks](reviews/ProofChecks.md)
+
 See the [preprint map](#preprint-map--exact-tensorisation-of-rényi-divergence-against-a-mixture-of-product-measures), [individual proof checks](reviews/ProofChecks.md) and [latest validation entries](#validation-record). The opening entry below is retained as the historical record of the freeze.
 
 ## Stage 1 record · 24 December 2026
@@ -73,3 +75,7 @@ The full revision, export digests and allowed axioms appear in the linked logs. 
 ### Complete coordinator reproduction · 2026-12-24 07:19 UTC
 
 The [index](reviews/ProofChecks.md) contains both successful runs for each of the 31 proof declarations, including the two exact declarations and all 29 auxiliary results. All 31 pairs agree on the exported digest, permitted axioms and Lean4Lean count. Both kernels accepted every export and both comparisons of each export succeeded. The frozen statement also reproduced independently. [V001](attempts/V001.md) records the four clean clones, pins, checks and disposition of every avenue. The proof revision and the submitted preprint have not changed.
+
+### Final validation · 2026-12-24 07:22 UTC
+
+**Theorem 1 and the frozen positive target are proved.** The [fresh referee](attempts/R001.md) accepted the preprint and inspected the complete [evidence revision](https://github.com/esig626/TEST_1/commit/c389f1d6f34c5d410ff54f812e4bbcea67d8edeafbb6ac0fdaefd560d5cccaf8). All 62 proof rows and both statement runs agree in their respective pairs. The report confirms the four fresh clones, unaltered inputs, permitted axioms and matching digests. An additional timing message in the pointwise log was checked and has no effect on the successful result. Both register comments are resolved. [Disposition of all avenues](BOARD.md#current-research-record). No further verification, manuscript correction or referee action is outstanding.
