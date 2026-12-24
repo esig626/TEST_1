@@ -1,0 +1,54 @@
+Started 2026-12-24T06:55:55Z
+bash scripts/verify-exact.sh theorem Statement.Density MinimaxTesting.Exact.density_formula
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 2707 file(s)
+✔ [5439/5444] Built Statement (1.8s)
+✔ [5441/5444] Built Statement.Exact (1.8s)
+✔ [5443/5444] Built Statement.Density (1.8s)
+Build completed successfully (5444 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.density_formula in Statement.Density depends on [propext, Classical.choice, Quot.sound]
+98f11cf126e13eb8eed19b7d619fa542c6789b57f85dda0d6725a09b83e43b65  /workspace/scratch/eb75257f0656/fresh-measures/.lake/exact-replay.DJxMyEnW/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/fresh-measures/.lake/exact-replay.DJxMyEnW/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 23956 declarations
+/workspace/scratch/eb75257f0656/fresh-measures/.lake/exact-replay.DJxMyEnW/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checked supporting theorem MinimaxTesting.Exact.density_formula. This is not a verdict on the target.
+Exit status 0
+Ended 2026-12-24T06:58:14Z

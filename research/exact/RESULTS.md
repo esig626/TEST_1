@@ -60,3 +60,12 @@ C002.3 (proved). [Statement.Construction](https://github.com/esig626/TEST_1/blob
 ### Supporting verification · 2026-12-24 06:56 UTC
 
 All 29 supporting declarations and both exact declarations passed individual checks. The [declaration index](reviews/ProofChecks.md) gives a source link to the type, revision, axioms, digest and log for each. [Reproduction commands](reviews/Reproduction.md) use the protected scripts unchanged. The [full record](attempts/K002.md) preserves the first interrupted positive run and the successful retry.
+
+### Fresh verdict checks · 2026-12-24 07:07 UTC
+
+| Declaration | Proof revision | Initial run | Fresh clone | Result |
+| --- | --- | --- | --- | --- |
+| `MinimaxTesting.Exact.correct` | 60d810fe5720 | [witness](logs/witness.log) | [witness](logs/fresh_witness.log) | Same digest, both kernels accepted, 47,313 declarations |
+| `MinimaxTesting.Exact.resolution` | 60d810fe5720 | [positive](logs/positive_retry.log) | [positive](logs/fresh_positive.log) | Same digest, both kernels accepted, 47,315 declarations |
+
+The full revision, export digests and allowed axioms appear in the linked logs. The [fresh statement](logs/fresh_statement.log) also has the original digest. Intermediate results are recorded separately in the [index](reviews/ProofChecks.md).
