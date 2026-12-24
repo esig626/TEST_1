@@ -48,3 +48,11 @@ Theorem 1 is the sole labelled mathematical result. Definitions (1) and (2) use 
 ## Validation record
 
 **2026-12-24 06:50 UTC · Editorial clarification following R001.** The opening record describes the freeze. For the map of [the preprint at e54ba7b6661b](https://github.com/esig626/TEST_1/tree/e54ba7b6661bbba02ac19062af0b9aa3c4faefa05e785a119a302b6f9c6ffa9b/research/exact/manuscript), equation (1) defines the group and equation (2) states the divergence identity. Read the phrase “Definitions (1) and (2)” in the original map accordingly. The mathematical statement, source and PDF are unchanged. [Fresh statement check](logs/fresh_statement.log) at 60d810fe5720 repeated the original digest and 24,999 declarations.
+
+### Verdict and referee review · 2026-12-24 06:54 UTC
+
+C002.3 (proved). [Statement.Construction](https://github.com/esig626/TEST_1/blob/60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea/Statement/Construction.lean), `MinimaxTesting.Exact.resolution : MinimaxTesting.Exact.Target.{u}`. The existential witness is the definition used in Theorem 1. [Axiom list and both replays](logs/positive_retry.log), export `de7b23fc2bd891238341b8a55fa207a23b7c7fbda4ae29f71614e65d506e09b6`, exit 0. [Earlier interruption](logs/positive_interrupted.log) and [retry record](attempts/K002.md). [Independent source audit](attempts/A001.md).
+
+| Preprint revision | Fresh context referee | Objections and corrections | Coordinator | Remaining validation |
+| --- | --- | --- | --- | --- |
+| [e54ba7b6661bbba02ac19062af0b9aa3c4faefa05e785a119a302b6f9c6ffa9b](https://github.com/esig626/TEST_1/tree/e54ba7b6661bbba02ac19062af0b9aa3c4faefa05e785a119a302b6f9c6ffa9b/research/exact/manuscript) | [R001](attempts/R001.md), accepted | Two editorial points in this register resolved at 659ef5d9ea1d. No preprint change. | [V001](attempts/V001.md) | Finish individual checks, clean reproductions and referee log review. |

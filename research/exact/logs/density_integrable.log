@@ -1,0 +1,47 @@
+Started 2026-12-24T06:50:17Z
+bash scripts/verify-exact.sh theorem Statement.Expansion MinimaxTesting.Exact.Expan.density_integrable
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+60d810fe5720da3f942b88b403f013964eb9154d1c00bf8f76dd01e2b283baea
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Build completed successfully (5518 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.Expan.density_integrable in Statement.Expansion depends on [propext, Classical.choice, Quot.sound]
+ecb3c742f983d9c3d4f39be2fcc140ab34ba077d1da2b4227d081e33c4779c35  /workspace/scratch/eb75257f0656/helper-a/.lake/exact-replay.0mSUbO78/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/helper-a/.lake/exact-replay.0mSUbO78/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 18696 declarations
+/workspace/scratch/eb75257f0656/helper-a/.lake/exact-replay.0mSUbO78/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Checked supporting theorem MinimaxTesting.Exact.Expan.density_integrable. This is not a verdict on the target.
+Exit status 0
+Ended 2026-12-24T06:51:56Z
