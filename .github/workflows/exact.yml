@@ -1,0 +1,31 @@
+name: Check exact Renyi freeze
+on:
+  push:
+    branches: [research/exact-renyi-all-orders]
+  pull_request:
+    branches: [research/exact-renyi-all-orders]
+permissions:
+  contents: read
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compare frozen inputs with revision 3690fdd41508
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          # Read data only. Never execute code from a proposed change.
+          for f in AGENTS.md FROZEN.sha256 Statement.lean Statement/Exact.lean \
+            lean-toolchain lakefile.toml lake-manifest.json research/exact/QUESTION.md \
+            research/exact/FROZEN.sha256 scripts/ExactAudit.lean scripts/verify-exact.sh; do
+            mkdir -p "$(dirname "$f")"
+            gh api -H 'Accept: application/vnd.github.raw+json' \
+              "repos/$GITHUB_REPOSITORY/contents/$f?ref=$GITHUB_SHA" > "$f"
+          done
+          echo '6db8467e8ae16c26de85fb9207a358062eef060ed6dfde66bf663739e0db67bd  scripts/verify-exact.sh' | sha256sum -c -
+          echo '849a10a6df0948a89618d0115349a014a11e9af516f1108eda10925786504b7d  research/exact/FROZEN.sha256' | sha256sum -c -
+          sha256sum -c research/exact/FROZEN.sha256
+          sha256sum -c FROZEN.sha256

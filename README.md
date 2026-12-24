@@ -1,71 +1,22 @@
-# The Rényi mixture converse for minimax hypothesis testing
+# Exact Rényi tensorisation for every real order above one
 
-[Research brief](research/BRIEF.md) · [Shared board](research/BOARD.md) · [Agent instructions](AGENTS.md) · [Verification](#verification)
+[Question](research/exact/QUESTION.md) · [Frozen Lean 4 statement](https://github.com/esig626/TEST_1/blob/3690fdd415084fe62127b54ecb93b8ee35610d9fb22b29faf88501bb6f865f76/Statement/Exact.lean) · [Agent instructions](AGENTS.md) · [Board](research/exact/BOARD.md) · [Verification](research/exact/VERIFY.md)
 
-The research asks when the optimal error tends to zero or one under exponential and linear growth of the number of hypotheses. It also asks how tightly the mixture bound can be tensorised and what follows for finite sample complexity.
+**Stage 1 complete. Research open.** This branch is dedicated to the divergence from one product law to a mixture of product laws. The two possible verdicts are a verified exact formula for the full range of orders or a verified impossibility theorem for the frozen class. No solution is supplied here.
 
-**Formal starting point.** Prove [`MinimaxTesting.MixtureTheorem`](Statement.lean#L122-L129) as stated. The [original informal proof](research/reference/mixture_proof.tex) is supplied as a reference for F1. It retains the original LaTeX comments and references to the error definition and parts 1 to 3 below. Treat it as a `sketch` until verified.
+$$
+D_\lambda\!\left(R_c^{\otimes n}\,\middle\Vert\,\sum_{j=1}^M w_j R_j^{\otimes n}\right),
+\qquad 1<\lambda<\infty .
+$$
 
-## The problem in plain language
+Find one explicit series in which the only occurrence of the sample size on the right is as an exponent of integrals over **one observation**. At order two recover each complete group of the supplied series. The weights, laws and measurable space are arbitrary. A bound, a partial range of orders or a Fourier argument cannot settle this question.
 
-One of $M$ known laws generates $n$ independent observations. We must select one label. We may randomise, but we must use the same decision rule whichever label is true. How small can we make the largest error probability across all labels?
+The [freeze commit](https://github.com/esig626/TEST_1/commit/3690fdd415084fe62127b54ecb93b8ee35610d9fb22b29faf88501bb6f865f76) is the permanent reference. Use the commit, even if a later branch head disagrees. [Statement.lean](Statement.lean) supplies the existing definitions of the experiment and divergence. [Statement/Exact.lean](Statement/Exact.lean) specifies the new question. The original project's tasks are inactive here.
 
-The theorem asks us to compare every possible law of the sample with one common mixture. Each label may use whichever Rényi order and direction give the stronger constraint. Prove that the resulting lower bound captures at least half of the optimal worst case error, for every sample size and every number of labels.
+## Start a Codex research run
 
-## What the statement requires
+Use the following prompt on this branch when ready.
 
-Let $n\geq 1$ and $M\geq 2$. The $R_c$ are arbitrary probability measures on a common measurable space. The true $c\in C_M$ is fixed and unknown. There is no prior. The laws may coincide or be mutually singular. The infimum ranges over all measurable randomised decision rules with nonnegative coordinates summing to one at every sample.
+> Work only on `research/exact-renyi-all-orders` in `esig626/TEST_1`. Read `AGENTS.md`, `research/exact/QUESTION.md`, `Statement/Exact.lean`, `research/exact/VERIFY.md` and `research/exact/BOARD.md`. Check the freeze against commit `3690fdd415084fe62127b54ecb93b8ee35610d9fb22b29faf88501bb6f865f76`. Begin stage 2 or resume the open work. Coordinate independent agents, claim each attempt on the shared board and record all failures. Resolve the exact product against mixture identity for every real order above one. Fourier methods are excluded. Do not stop at a bound, a plausible shortcut or a partial result. Follow stages 2 to 6 through a verified theorem or a verified impossibility result, independent audit and final validation. Never change the frozen problem.
 
-$$e_n^\star=\inf_{K_{\widehat c\mid X^n}}\max_{c\in C_M}\sum_{c'\ne c}\mathbb E_{R_c^{\otimes n}}\!\left[K_{\widehat c\mid X^n}(c'\mid X^n)\right].$$
-
-**1. Dual minimax representation.** For every probability measure $\mu$ dominating all $R_c$, write $r_c^{(n)}(x^n)=\prod_{i=1}^n\frac{dR_c}{d\mu}(x_i)$. In every optimisation below, $w_c\geq 0$ and $\sum_{c\in C_M}w_c=1$. Prove that the minimum is attained and
-
-$$e_n^\star=1-\min_w\int_{\mathcal X^n}\max_{c\in C_M}\left\{w_c r_c^{(n)}(x^n)\right\}\,d\mu^{\otimes n}(x^n).$$
-
-**2. Mixture converse.** Use $Q_n=\sum_{c\in C_M}w_c R_c^{\otimes n}$. The mixture bound is the infimum of all $\varepsilon\in(0,1]$ satisfying
-
-$$\sup_w\sum_{c\in C_M}\sup_{\lambda>1}\max\left\{\begin{aligned}&(1-\varepsilon)^{\frac{\lambda}{\lambda-1}}\exp\left(-D_\lambda(R_c^{\otimes n}\Vert Q_n)\right),\\&1-\varepsilon^{\frac{\lambda-1}{\lambda}}\exp\left(\frac{\lambda-1}{\lambda}D_\lambda(Q_n\Vert R_c^{\otimes n})\right)\end{aligned}\right\}\leq 1.$$
-
-Prove that $e_n^\star$ is at least this infimum. One $w$ serves the entire sum. It need not minimise the integral in part 1. If the forward divergence is infinite, its term is zero. If the reverse divergence is infinite, its term is $-\infty$. The infimum can be zero.
-
-**3. Accuracy.** Prove both inequalities
-
-$$\text{mixture bound}\ \geq\ 1-\sqrt{1-e_n^\star}\ \geq\ \frac{e_n^\star}{2}.$$
-
-## What is known
-
-* The dual formula follows from Sion's minimax theorem applied to the simplex and the attainable vectors of correct identification probabilities. For fixed weights, a measurable rule can select the first maximiser in a fixed ordering.
-* [Polyanskiy and Verdú, equations (34) and (35)](https://arxiv.org/pdf/1309.0141) compare each decision with a binary test against a common auxiliary law and sum the resulting inequalities. [Bruno, Vandenbroucque and Esposito, Theorem 1](https://arxiv.org/pdf/2601.09550) give the two binary Rényi bounds under mutual absolute continuity. Here each finite direction can be handled separately by Hölder's inequality.
-* The supplied proof argues for the accuracy claim using a minimising vector from part 1. With its mixture, Hölder's inequality and a bound on the largest normalised weighted likelihood give $(1-\varepsilon)^\lambda\leq(1-e_n^\star)^{\min\{\lambda-1,1\}}$ for every admissible $\varepsilon$ and every $\lambda>1$. Optimising yields part 3. The Lean proof remains open.
-
-## Frozen statement
-
-[Statement.lean](Statement.lean) contains the [experiment and decision rule](Statement.lean#L28-L75), [weighted integral and mixture](Statement.lean#L77-L91), [Rényi divergence and both contributions](Statement.lean#L93-L110), [infimum](Statement.lean#L112-L118) and [complete proposition](Statement.lean#L120-L129). `Fin M` labels the hypotheses. `Measure.pi` forms the sample law. The divergence and the two contributions use extended real values.
-
-The original commit containing [FROZEN.sha256](FROZEN.sha256) fixes the statement, Lean version, Lake configuration and exact dependencies. Later proofs must import `Statement` and prove `MinimaxTesting.MixtureTheorem` at arbitrary universe level in a separate file. Any change to a frozen file defines a different problem. The original commit remains the reference.
-
-## Verification
-
-Use Bash, Git and the Lean toolchain pinned in [lean-toolchain](lean-toolchain). From the repository root run
-
-```sh
-bash scripts/verify.sh statement
-```
-
-On first use, Lake needs access to the pinned dependencies and the Mathlib cache, or a prepared local copy. This check verifies the frozen files, builds `Statement`, audits the axioms of the proposition and replays its definition and dependencies in Lean and Lean4Lean. **It cannot prove F1.** The [GitHub workflow](.github/workflows/frozen.yml) checks file integrity only.
-
-### Checking a proof
-
-Put a proof in a separate module importing `Statement`. The frozen Lake configuration already supports files under `Statement/`. The default build target covers only the root module. Use the relevant command below with the actual module and declaration names. The names here are examples for future work.
-
-```sh
-# For a theorem in Statement/Results.lean
-bash scripts/verify.sh theorem Statement.Results MinimaxTesting.result
-
-# For a complete proof in Statement/Mixture.lean
-bash scripts/verify.sh f1 Statement.Mixture MinimaxTesting.mixtureProof
-```
-
-The [script](scripts/verify.sh) builds the named module explicitly. The [audit](scripts/Audit.lean) checks that the declaration originates there and is a theorem. It rejects proof placeholders and any axiom outside `propext`, `Classical.choice` and `Quot.sound` anywhere in the dependencies. Mode `f1` also checks that the type is exactly `MinimaxTesting.MixtureTheorem.{u}` for an arbitrary universe, without extra premises. For other claims the independent auditor compares the theorem type with the mathematical claim.
-
-Both kernels check the same exported declaration and its dependencies. Each run covers only that declaration and what it uses. Check every theorem cited in a manuscript. For a final verdict, rerun on a clean checkout of the recorded revision. Save the command, output and exit status in the [attempt record](research/attempts/TEMPLATE.md). A missing tool, incomplete replay or failed check leaves the claim unverified.
+[Setup checks](research/exact/SETUP.md) only establish that the definitions can be checked and replayed. A research run begins separately. Use the [result map](research/exact/RESULTS.md) for verified claims.
