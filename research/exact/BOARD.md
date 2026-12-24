@@ -47,3 +47,26 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 | 2026-12-24 06:27 UTC | [S001](attempts/S001.md) | audit | The formal quantifiers and definitions match the intended scope subject to an explicitness and methods review. | conjectural | reserved | b1ab911c29a3 | coordinator · Independently map each quantifier and definition to the question. |
 | 2026-12-24 06:27 UTC | [A001](attempts/A001.md) | audit | Candidate arguments withstand independent derivation and adverse inputs. | conjectural | reserved | b1ab911c29a3 | coordinator · Rederive first, then compare with C001, C002 and I001. Record objections and counterexamples. |
 | 2026-12-24 06:27 UTC | [C002](attempts/C002.md) | coordinator | The real coefficient series has the required extended limit including zero denominator and yields the required integral after summation. | conjectural | reserved | b1ab911c29a3 | audit · Prove the scalar identity, convergence, and assembly in Lean using C001 and the density change of measure. |
+
+## 2026-12-24 06:30 UTC · Coordinator
+
+Checked out this branch and pulled with `git pull --ff-only`. Work began at `b1ab911c29a3a1a4168f915ba5d368c18bff44207c7557df2fc28f21fc3f6ce4`. The ancestry and protected diff commands in VERIFY.md, `bash scripts/verify-exact.sh integrity`, and `bash scripts/verify-exact.sh statement` all exited 0. See [pins and integrity](logs/init.log) and [statement log](logs/statement.log). Pinned toolchain and package cache reused. All nine package HEADs matched the manifest and tracked files were clean. The check covers the definitions only. The initial Git transport accepted fetch but rejected push for lack of credentials. Published via the authenticated GitHub connection with expected parent and identical Git tree. Local reservation copy dd0ea7215281 and published d300f77c761b have identical tree bdda817adcf0737c3cfff76b86bf2ebb4cc2e9abac6e1d82a02f81354e802483. Use the latter commit for all reservations.
+
+| ID | Label | State | Action |
+| --- | --- | --- | --- |
+| C001.1 | conjectural | active | Finite expansion and benchmark |
+| C002.1 | conjectural | active | Extended series limit and assembly |
+| I001.1 | conjectural | dead end | The collision premise is challenged by I001.2 and I001.3 |
+| I001.2, I001.3 | sketch | awaiting audit | Check determining rectangles and whole groups separately |
+| S001.1 | sketch | reviewed by coordinator | I compared the binders, measure equalities, group types and convergence with QUESTION.md. No discrepancy found. Explicitness and restrictions still need source review. |
+| A001.2, A001.3 | sketch | independent derivation recorded | Compare to submitted formula and later formal declarations |
+
+## Reservations · 2026-12-24 06:30 UTC
+
+Research open. Stage 2 authorised. Earlier entries record the state at their original revision.
+
+| UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:30 UTC | [F001](attempts/F001.md) | formal | The integral of p^a q^(1−a) gives the extended moment at least one and the stated divergence for real probability densities under any sigma finite reference. | conjectural | reserved | d300f77c761b | audit · Formalise density_formula in Statement/Density.lean, checking both singularity and infinity under absolute continuity. |
+| 2026-12-24 06:30 UTC | [L001](attempts/L001.md) | literature | The exact grouped all orders identity is distinguishable from related series in the literature. | conjectural | reserved | d300f77c761b | coordinator · Record searches, primary locations, hypotheses, equivalences and limits of any priority claim. |
+| 2026-12-24 06:30 UTC | [C003](attempts/C003.md) | coordinator | The product and mixture have the respective real product and weighted sum densities against the product reference. | conjectural | reserved | d300f77c761b | audit · Prove the measure identities in Lean and relate the normalised integrand to F001 without assuming positivity. |

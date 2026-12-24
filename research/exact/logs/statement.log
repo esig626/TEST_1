@@ -1,0 +1,50 @@
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+b1ab911c29a3a1a4168f915ba5d368c18bff44207c7557df2fc28f21fc3f6ce4
+Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)
+Lake version 5.0.0-src+0b77e12 (Lean version 4.37.0-rc1)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 2707 file(s)
+✔ [5439/5442] Built Statement (3.2s)
+✔ [5441/5442] Built Statement.Exact (919ms)
+Build completed successfully (5442 jobs).
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+MinimaxTesting.Exact.Target in Statement.Exact depends on [propext, Classical.choice, Quot.sound]
+MinimaxTesting.Exact.Impossible in Statement.Exact depends on [propext, Classical.choice, Quot.sound]
+47554c45f3218119f8ec3ce72ef3cf73977256a970d175c4cd88b1c61a885411  /workspace/scratch/eb75257f0656/TEST_1/.lake/exact-replay.BlTjKtWp/terms
+Replaying the exported declarations in leanchecker
+Lean default kernel accepts the solution
+/workspace/scratch/eb75257f0656/TEST_1/.lake/exact-replay.BlTjKtWp/terms: OK
+Replaying the identical export independently in Lean4Lean
+checked 24999 declarations
+/workspace/scratch/eb75257f0656/TEST_1/.lake/exact-replay.BlTjKtWp/terms: OK
+research/exact/FROZEN.sha256: OK
+FROZEN.sha256: OK
+Statement/Exact.lean: OK
+scripts/ExactAudit.lean: OK
+research/exact/QUESTION.md: OK
+AGENTS.md: OK
+Statement.lean: OK
+lean-toolchain: OK
+lakefile.toml: OK
+lake-manifest.json: OK
+Statement and definitions checked. Neither a proof nor a disproof.
