@@ -108,3 +108,14 @@ The [independent audit](attempts/A001.md) at 60d810fe5720 found no outstanding m
 | C002.1 | sketch | awaiting both verdicts | Check witness and positive modes from 60d810fe5720. Keep the overall question open. |
 
 2026-12-24 06:40 UTC · C002.2 (proved) after K001 and A001.6. The coordinator checked the order two bracket against the original supplied source. C001.4 (sketch) awaits its separate benchmark check. Follow [individual checks](reviews/ProofChecks.md) for each submitted declaration. The named witness passed the exact type and axiom audit and is awaiting the kernel verdicts. The project remains open.
+
+## Reservations · 2026-12-24 06:43 UTC
+
+Research open. Stage 2 authorised. Earlier entries record the state at their original revision.
+
+| UTC | ID and record | Agent | Scope or claim | Claim label | State | Revision | Reviewer and next action |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-24 06:43 UTC | [W001](attempts/W001.md) | coordinator | The preprint accurately states the verified witness, including the order two benchmark and all exceptional cases. | conjectural | reserved | 9d4eeac46c94 | fresh referee · Write from the verified declaration correct only, map the theorem and its evidence, and obtain referee review. No priority assertion. |
+| 2026-12-24 06:43 UTC | [V001](attempts/V001.md) | coordinator | The clean checkout reproduces the submitted theorem and the branch preserves every frozen input. | conjectural | reserved | 9d4eeac46c94 | fresh referee · Repeat the statement, mapped result and verdict checks independently at the proof revision. Check the final manuscript and disposition of every approach. |
+
+2026-12-24 06:43 UTC · C002.1 (proved) for the named witness MinimaxTesting.Exact.correct at 60d810fe5720. [Witness output](logs/witness.log) and [independent audit](attempts/A001.md). Separate claim C002.3 (sketch), MinimaxTesting.Exact.resolution of the exact Target, is in positive mode. Remaining supporting checks, fresh reproduction and manuscript review still block closure.
