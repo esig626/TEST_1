@@ -69,3 +69,7 @@ All 29 supporting declarations and both exact declarations passed individual che
 | `MinimaxTesting.Exact.resolution` | 60d810fe5720 | [positive](logs/positive_retry.log) | [positive](logs/fresh_positive.log) | Same digest, both kernels accepted, 47,315 declarations |
 
 The full revision, export digests and allowed axioms appear in the linked logs. The [fresh statement](logs/fresh_statement.log) also has the original digest. Intermediate results are recorded separately in the [index](reviews/ProofChecks.md).
+
+### Complete coordinator reproduction · 2026-12-24 07:19 UTC
+
+The [index](reviews/ProofChecks.md) contains both successful runs for each of the 31 proof declarations, including the two exact declarations and all 29 auxiliary results. All 31 pairs agree on the exported digest, permitted axioms and Lean4Lean count. Both kernels accepted every export and both comparisons of each export succeeded. The frozen statement also reproduced independently. [V001](attempts/V001.md) records the four clean clones, pins, checks and disposition of every avenue. The proof revision and the submitted preprint have not changed.

@@ -147,3 +147,5 @@ Research open. Stage 2 authorised. Earlier entries record the state at their ori
 2026-12-24 07:07 UTC · V001.1 (sketch) both exact declarations have been independently reproduced in fresh clones with matching digests. See [fresh witness](logs/fresh_witness.log), [fresh positive](logs/fresh_positive.log) and the [validation record](attempts/V001.md). Complete the remaining duplicate runs of supporting declarations, send the full index to the fresh referee and record final dispositions.
 
 2026-12-24 07:16 UTC · V001.1 (sketch) 28 pairs of repeated checks agree including the witness and frozen positive verdict. The three final fresh supporting checks and the referee's log review remain. The proof and preprint files are unchanged.
+
+2026-12-24 07:19 UTC · V001.1 (proved) all 31 checks reproduced with matching export digests plus the original statement in new clones. See [coordinator assessment and disposition of all attempts](attempts/V001.md) and [paired checks](reviews/ProofChecks.md). Await independent final review of the complete evidence.
